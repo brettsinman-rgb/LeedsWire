@@ -1,0 +1,95 @@
+
+> leedswire@0.1.0 test:e2e
+> node scripts/run-isolated-regression.mjs tests/e2e/audio.spec.ts tests/e2e/fixture-popup-animation.spec.ts --project=mobile --grep real WAV playback|analytics follows|mobile popup enters
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-1iozYk
+
+added 383 packages in 3s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+
+Running 3 tests using 1 worker
+
+  ✘  1 [mobile] › tests/e2e/audio.spec.ts:11:5 › real WAV playback, seek, replay, metadata and responsive layout (8.9s)
+  ✘  2 [mobile] › tests/e2e/audio.spec.ts:81:5 › analytics follows playback transitions and navigation stops audio (7.6s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  3 [mobile] › tests/e2e/fixture-popup-animation.spec.ts:213:5 › mobile popup enters from above and exits upward (2.6s)
+
+
+  1) [mobile] › tests/e2e/audio.spec.ts:11:5 › real WAV playback, seek, replay, metadata and responsive layout 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeGreaterThan[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected: > [32m0.021333[39m
+    Received:   [31m0.021333[39m
+
+    Call Log:
+    - Timeout 8000ms exceeded while waiting on the predicate
+
+      26 |   const pausedAt = await audio.evaluate((el: HTMLAudioElement) => el.currentTime);
+      27 |   await page.getByRole("button", { name: "Play", exact: true }).click();
+    > 28 |   await expect.poll(() => audio.evaluate((el: HTMLAudioElement) => el.currentTime)).toBeGreaterThan(pausedAt);
+         |                                                                                     ^
+      29 |   await page.getByRole("button", { name: "Pause", exact: true }).click();
+      30 |   const seek = page.getByRole("slider", { name: "Playback position" });
+      31 |   await seek.fill("30");
+        at /private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-1iozYk/tests/e2e/audio.spec.ts:28:85
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/audio-real-WAV-playback-se-c6fae-adata-and-responsive-layout-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/audio-real-WAV-playback-se-c6fae-adata-and-responsive-layout-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/audio-real-WAV-playback-se-c6fae-adata-and-responsive-layout-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/audio-real-WAV-playback-se-c6fae-adata-and-responsive-layout-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › tests/e2e/audio.spec.ts:81:5 › analytics follows playback transitions and navigation stops audio 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeGreaterThan[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected: > [32m1[39m
+    Received:   [31m0.021333[39m
+
+    Call Log:
+    - Timeout 8000ms exceeded while waiting on the predicate
+
+      88 |   await page.goto("/audio");
+      89 |   await page.getByRole("button", { name: "Play", exact: true }).click();
+    > 90 |   await expect.poll(() => page.locator("audio").evaluate((el: HTMLAudioElement) => el.currentTime)).toBeGreaterThan(1);
+         |                                                                                                     ^
+      91 |   await page.getByRole("button", { name: "Pause", exact: true }).click();
+      92 |   await expect.poll(() => page.evaluate(() => (window as typeof window & { audioEvents: string[] }).audioEvents.filter((name) => name.startsWith("audio_")))).toEqual(["audio_page_view", "audio_play", "audio_pause"]);
+      93 |   await page.getByRole("button", { name: "Play", exact: true }).click();
+        at /private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-1iozYk/tests/e2e/audio.spec.ts:90:101
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/audio-analytics-follows-pl-eb070--and-navigation-stops-audio-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/audio-analytics-follows-pl-eb070--and-navigation-stops-audio-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/audio-analytics-follows-pl-eb070--and-navigation-stops-audio-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/audio-analytics-follows-pl-eb070--and-navigation-stops-audio-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [mobile] › tests/e2e/audio.spec.ts:11:5 › real WAV playback, seek, replay, metadata and responsive layout 
+    [mobile] › tests/e2e/audio.spec.ts:81:5 › analytics follows playback transitions and navigation stops audio 
+  1 passed (23.3s)

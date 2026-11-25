@@ -1,0 +1,10 @@
+
+> leedswire@0.1.0 lint
+> eslint
+
+
+/Users/brettinman/Desktop/Clubwire_Leeds/leedswire-phase5b/tests/matchday/matchday.test.mjs
+  7:10  warning  'hash' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 1 problem (0 errors, 1 warning)
+

@@ -1,0 +1,632 @@
+
+> leedswire@0.1.0 test:stabilisation
+> node scripts/run-isolated-regression.mjs --all
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-yhX6X5
+
+added 383 packages in 3s
+news-filter regression tests passed
+article-url regression tests passed
+Missing ad asset: /ads/broken.jpg {
+  campaign: 'broken-campaign',
+  placement: 'homepage-top',
+  slot: 'desktop'
+}
+ad-fallback priority tests passed
+ad breakpoint tests passed
+ad campaign status tests passed
+ad creatives tests passed
+ad settings Supabase tests passed
+admin auth tests passed
+news freshness tests passed
+fixture parser tests passed
+RSS date parsing and ordering tests passed
+RSS parser regression tests passed
+text entity decoding tests passed
+push foundation tests passed
+daily brief tests passed
+PWA install CTA tests passed
+media channel navigation tests passed
+daily brief click tests passed (mocked clients and tracking; no push sent)
+full-time tests passed (all providers, stores and deliveries mocked; no real push)
+full-time adapter tests passed (network fully mocked)
+daily brief service tests passed (53 fake recipients, pagination, concurrency, expiry, duplicate/race/disabled/dry-run; no network)
+Security boundary tests: 51 checks passed (no external network)
+Database security and isolated snapshot restore: 335 checks passed
+
+/private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-yhX6X5/tests/matchday/matchday.test.mjs
+  7:10  warning  'hash' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 1 problem (0 errors, 1 warning)
+
+LeedsWire ad asset validation passed (10 configured, 20 available).
+▲ Next.js 16.4.5 (Turbopack)
+✓ Running next.config.ts took 893ms
+⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.3s
+  Running TypeScript ...
+  Finished TypeScript in 1993ms ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/17) ...
+  Generating static pages using 11 workers (4/17) 
+  Generating static pages using 11 workers (8/17) 
+  Generating static pages using 11 workers (12/17) 
+✓ Generating static pages using 11 workers (17/17) in 124ms
+  Finalizing page optimization ...
+
+Route (app)                                Revalidate  Expire
+┌ ƒ /
+├ ○ /_not-found
+├ ○ /ad-preview                                   45s      1y
+├ ƒ /admin/ads
+├ ƒ /admin/games
+├ ƒ /admin/login
+├ ƒ /api/admin/ads/creatives/update
+├ ƒ /api/admin/ads/creatives/upload
+├ ƒ /api/admin/ads/update
+├ ƒ /api/admin/games
+├ ƒ /api/admin/matchday
+├ ƒ /api/ads/html5/[creativeId]/[...path]
+├ ƒ /api/article-ratings
+├ ƒ /api/cron/daily-brief
+├ ƒ /api/cron/full-time-monitor
+├ ƒ /api/cron/games
+├ ƒ /api/cron/matchday
+├ ƒ /api/debug/api-football
+├ ƒ /api/debug/footballdata-io
+├ ƒ /api/debug/push/daily-brief
+├ ƒ /api/debug/push/full-time
+├ ƒ /api/debug/push/full-time/test
+├ ƒ /api/debug/push/test
+├ ƒ /api/debug/sources
+├ ƒ /api/fixtures/next
+├ ƒ /api/matchday
+├ ƒ /api/play/answer
+├ ƒ /api/play/daily
+├ ƒ /api/push/daily-brief/click
+├ ƒ /api/push/full-time/click
+├ ƒ /api/push/status
+├ ƒ /api/push/subscribe
+├ ƒ /api/push/unsubscribe
+├ ƒ /audio
+├ ○ /manifest.webmanifest
+├ ○ /matchday
+├ ƒ /matchday/[id]
+├ ƒ /media
+├ ƒ /news
+├ ○ /play
+├ ○ /play/guess-the-player
+├ ƒ /premier-league-news
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+└ ƒ /transfers
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+Production smoke passed: 16 checks; external requests intercepted, no live analytics or notifications.
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+
+Running 138 tests using 1 worker
+
+  ✓    1 [desktop] › tests/e2e/audio.spec.ts:11:5 › real WAV playback, seek, replay, metadata and responsive layout (1.9s)
+  ✓    2 [desktop] › tests/e2e/audio.spec.ts:57:5 › share payload and unsupported fallback (466ms)
+  ✓    3 [desktop] › tests/e2e/audio.spec.ts:71:5 › audio load failure is recoverable (489ms)
+  ✓    4 [desktop] › tests/e2e/audio.spec.ts:81:5 › analytics follows playback transitions and navigation stops audio (2.9s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓    5 [desktop] › tests/e2e/fixture-popup-animation.spec.ts:126:5 › desktop popup enters from the right and exits to the right (2.6s)
+  -    6 [desktop] › tests/e2e/fixture-popup-animation.spec.ts:213:5 › mobile popup enters from above and exits upward
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓    7 [desktop] › tests/e2e/fixture-popup-animation.spec.ts:269:5 › reduced motion uses opacity without directional movement (1.6s)
+  ✓    8 [desktop] › tests/e2e/game.spec.ts:14:5 › daily card hides its answer, supports keyboard play and preserves one official attempt (3.4s)
+  ✓    9 [desktop] › tests/e2e/game.spec.ts:35:5 › incorrect answer, unavailable data and anonymous browser storage limits are handled (757ms)
+  ✓   10 [desktop] › tests/e2e/game.spec.ts:43:5 › public game and admin endpoints reject forged, oversized, cross-site and duplicate abuse (502ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   11 [desktop] › tests/e2e/game.spec.ts:53:5 › Play navigation, homepage promotion and administration preserve other site routes (1.1s)
+  ✓   12 [desktop] › tests/e2e/game.spec.ts:60:5 › admin withdrawal and safe replacement preserve an existing player result (795ms)
+  ✓   13 [desktop] › tests/e2e/game.spec.ts:69:5 › easy, medium and hard cards render from scheduled real records with accessible controls (996ms)
+  ✓   14 [desktop] › tests/e2e/game.spec.ts:84:5 › copy and native share contain branding, result and streak without the player identity (562ms)
+  ✓   15 [desktop] › tests/e2e/game.spec.ts:95:5 › countdown rolls into the next London day and unavailable browser storage remains playable (570ms)
+  ✓   16 [desktop] › tests/e2e/game.spec.ts:105:5 › refined cards fit the required screens and respect reduced motion in every result state (9.1s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire fixtures] No valid men's fixtures found { error: [90mundefined[39m }
+  ✓   17 [desktop] › tests/e2e/hydration.spec.ts:3:5 › video dates hydrate identically across server and browser time zones (1.3s)
+  ✓   18 [desktop] › tests/e2e/matchday-design.spec.ts:14:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (2.0s)
+  ✓   19 [desktop] › tests/e2e/matchday-design.spec.ts:26:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (1.7s)
+  ✓   20 [desktop] › tests/e2e/matchday-design.spec.ts:36:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.2s)
+  ✓   21 [desktop] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (409ms)
+  ✓   22 [desktop] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (708ms)
+  ✓   23 [desktop] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (690ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   24 [desktop] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (1.4s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   25 [desktop] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit / (1.3s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   26 [desktop] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /news (1.2s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   27 [desktop] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /transfers (1.3s)
+  ✓   28 [desktop] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /premier-league-news (1.2s)
+  ✓   29 [desktop] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /media (1.2s)
+  ✓   30 [desktop] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /audio (1.1s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   31 [desktop] › tests/e2e/private-beta.spec.ts:110:7 › LeedsWire private beta QA › navigation and old redirects (1.7s)
+  ✓   32 [desktop] › tests/e2e/private-beta.spec.ts:130:7 › LeedsWire private beta QA › advertising admin requires login and accepts valid password (672ms)
+  ✓   33 [desktop] › tests/e2e/private-beta.spec.ts:147:7 › LeedsWire private beta QA › advertising admin update API blocks unauthenticated writes (512ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   34 [desktop] › tests/e2e/private-beta.spec.ts:173:7 › LeedsWire private beta QA › ad placements render at expected responsive sizes (1.1s)
+  ✓   35 [desktop] › tests/e2e/private-beta.spec.ts:261:7 › LeedsWire private beta QA › media modal opens and exposes YouTube CTA (550ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   36 [desktop] › tests/e2e/private-beta.spec.ts:276:7 › LeedsWire private beta QA › popup click-through, close, and session dismissal (4.0s)
+[WebServer] [36m[browser][39m [33mImage with src "/ads/side-skin-left.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+[WebServer] [36m[browser][39m [33mImage with src "/ads/side-skin-right.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+  ✓   37 [desktop] › tests/e2e/public-preview.spec.ts:2:5 › existing public advertising preview remains available (741ms)
+  ✓   38 [desktop] › tests/e2e/security.spec.ts:3:5 › administrative APIs reject missing and forged sessions (855ms)
+  ✓   39 [desktop] › tests/e2e/security.spec.ts:10:5 › public mutations reject malformed, oversized, cross-site and unsafe push inputs (176ms)
+  ✓   40 [desktop] › tests/e2e/security.spec.ts:19:5 › push preferences and removal require subscription proof (80ms)
+  ✓   41 [desktop] › tests/e2e/security.spec.ts:32:5 › logout revokes a copied cookie and administrator writes reject cross-site requests (610ms)
+  ✓   42 [desktop] › tests/e2e/security.spec.ts:48:5 › public subscription throttling returns 429 with retry guidance (70ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   43 [desktop] › tests/e2e/stabilisation.spec.ts:3:5 › mock provider content reaches news, transfers, BBC and YouTube pages (1.2s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   44 [desktop] › tests/e2e/stabilisation.spec.ts:14:5 › public metadata, manifest and worker retain existing contracts (206ms)
+  ✓   45 [desktop] › tests/e2e/stabilisation.spec.ts:33:5 › cron routes reject missing and invalid tokens; push remains disabled (142ms)
+  ✓   46 [desktop] › tests/e2e/stabilisation.spec.ts:42:5 › authenticated ad setting writes and validation use only the mock store (603ms)
+  ✓   47 [tablet] › tests/e2e/audio.spec.ts:11:5 › real WAV playback, seek, replay, metadata and responsive layout (2.0s)
+  ✓   48 [tablet] › tests/e2e/audio.spec.ts:57:5 › share payload and unsupported fallback (551ms)
+  ✓   49 [tablet] › tests/e2e/audio.spec.ts:71:5 › audio load failure is recoverable (587ms)
+  ✓   50 [tablet] › tests/e2e/audio.spec.ts:81:5 › analytics follows playback transitions and navigation stops audio (2.9s)
+  -   51 [tablet] › tests/e2e/fixture-popup-animation.spec.ts:126:5 › desktop popup enters from the right and exits to the right
+  -   52 [tablet] › tests/e2e/fixture-popup-animation.spec.ts:213:5 › mobile popup enters from above and exits upward
+  -   53 [tablet] › tests/e2e/fixture-popup-animation.spec.ts:269:5 › reduced motion uses opacity without directional movement
+  ✓   54 [tablet] › tests/e2e/game.spec.ts:14:5 › daily card hides its answer, supports keyboard play and preserves one official attempt (2.2s)
+  ✓   55 [tablet] › tests/e2e/game.spec.ts:35:5 › incorrect answer, unavailable data and anonymous browser storage limits are handled (805ms)
+  ✓   56 [tablet] › tests/e2e/game.spec.ts:43:5 › public game and admin endpoints reject forged, oversized, cross-site and duplicate abuse (702ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   57 [tablet] › tests/e2e/game.spec.ts:53:5 › Play navigation, homepage promotion and administration preserve other site routes (937ms)
+  ✓   58 [tablet] › tests/e2e/game.spec.ts:60:5 › admin withdrawal and safe replacement preserve an existing player result (1.0s)
+  ✓   59 [tablet] › tests/e2e/game.spec.ts:69:5 › easy, medium and hard cards render from scheduled real records with accessible controls (1.3s)
+  ✓   60 [tablet] › tests/e2e/game.spec.ts:84:5 › copy and native share contain branding, result and streak without the player identity (775ms)
+  ✓   61 [tablet] › tests/e2e/game.spec.ts:95:5 › countdown rolls into the next London day and unavailable browser storage remains playable (750ms)
+  ✓   62 [tablet] › tests/e2e/game.spec.ts:105:5 › refined cards fit the required screens and respect reduced motion in every result state (4.1s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   63 [tablet] › tests/e2e/hydration.spec.ts:3:5 › video dates hydrate identically across server and browser time zones (2.7s)
+  ✓   64 [tablet] › tests/e2e/matchday-design.spec.ts:14:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (550ms)
+  ✓   65 [tablet] › tests/e2e/matchday-design.spec.ts:26:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (30.0s)
+  ✓   66 [tablet] › tests/e2e/matchday-design.spec.ts:36:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.1s)
+  ✓   67 [tablet] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (451ms)
+  ✓   68 [tablet] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (774ms)
+  ✓   69 [tablet] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (718ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   70 [tablet] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (2.0s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   71 [tablet] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit / (1.6s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   72 [tablet] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /news (1.2s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   73 [tablet] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /transfers (1.4s)
+  ✓   74 [tablet] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /premier-league-news (1.2s)
+  ✓   75 [tablet] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /media (1.4s)
+  ✓   76 [tablet] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /audio (1.2s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   77 [tablet] › tests/e2e/private-beta.spec.ts:110:7 › LeedsWire private beta QA › navigation and old redirects (1.9s)
+  ✓   78 [tablet] › tests/e2e/private-beta.spec.ts:130:7 › LeedsWire private beta QA › advertising admin requires login and accepts valid password (731ms)
+  ✓   79 [tablet] › tests/e2e/private-beta.spec.ts:147:7 › LeedsWire private beta QA › advertising admin update API blocks unauthenticated writes (444ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   80 [tablet] › tests/e2e/private-beta.spec.ts:173:7 › LeedsWire private beta QA › ad placements render at expected responsive sizes (1.5s)
+  ✓   81 [tablet] › tests/e2e/private-beta.spec.ts:261:7 › LeedsWire private beta QA › media modal opens and exposes YouTube CTA (815ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   82 [tablet] › tests/e2e/private-beta.spec.ts:276:7 › LeedsWire private beta QA › popup click-through, close, and session dismissal (4.1s)
+  ✓   83 [tablet] › tests/e2e/public-preview.spec.ts:2:5 › existing public advertising preview remains available (717ms)
+  ✓   84 [tablet] › tests/e2e/security.spec.ts:3:5 › administrative APIs reject missing and forged sessions (609ms)
+  ✓   85 [tablet] › tests/e2e/security.spec.ts:10:5 › public mutations reject malformed, oversized, cross-site and unsafe push inputs (61ms)
+  ✓   86 [tablet] › tests/e2e/security.spec.ts:19:5 › push preferences and removal require subscription proof (38ms)
+  ✓   87 [tablet] › tests/e2e/security.spec.ts:32:5 › logout revokes a copied cookie and administrator writes reject cross-site requests (613ms)
+  ✓   88 [tablet] › tests/e2e/security.spec.ts:48:5 › public subscription throttling returns 429 with retry guidance (71ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   89 [tablet] › tests/e2e/stabilisation.spec.ts:3:5 › mock provider content reaches news, transfers, BBC and YouTube pages (1.5s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   90 [tablet] › tests/e2e/stabilisation.spec.ts:14:5 › public metadata, manifest and worker retain existing contracts (100ms)
+  ✓   91 [tablet] › tests/e2e/stabilisation.spec.ts:33:5 › cron routes reject missing and invalid tokens; push remains disabled (34ms)
+  ✓   92 [tablet] › tests/e2e/stabilisation.spec.ts:42:5 › authenticated ad setting writes and validation use only the mock store (611ms)
+  ✘   93 [mobile] › tests/e2e/audio.spec.ts:11:5 › real WAV playback, seek, replay, metadata and responsive layout (8.9s)
+  ✓   94 [mobile] › tests/e2e/audio.spec.ts:57:5 › share payload and unsupported fallback (522ms)
+  ✓   95 [mobile] › tests/e2e/audio.spec.ts:71:5 › audio load failure is recoverable (683ms)
+  ✘   96 [mobile] › tests/e2e/audio.spec.ts:81:5 › analytics follows playback transitions and navigation stops audio (7.6s)
+  -   97 [mobile] › tests/e2e/fixture-popup-animation.spec.ts:126:5 › desktop popup enters from the right and exits to the right
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✘   98 [mobile] › tests/e2e/fixture-popup-animation.spec.ts:213:5 › mobile popup enters from above and exits upward (15.1m)
+  -   99 [mobile] › tests/e2e/fixture-popup-animation.spec.ts:269:5 › reduced motion uses opacity without directional movement
+  ✓  100 [mobile] › tests/e2e/game.spec.ts:14:5 › daily card hides its answer, supports keyboard play and preserves one official attempt (2.8s)
+  ✓  101 [mobile] › tests/e2e/game.spec.ts:35:5 › incorrect answer, unavailable data and anonymous browser storage limits are handled (845ms)
+  ✓  102 [mobile] › tests/e2e/game.spec.ts:43:5 › public game and admin endpoints reject forged, oversized, cross-site and duplicate abuse (665ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  103 [mobile] › tests/e2e/game.spec.ts:53:5 › Play navigation, homepage promotion and administration preserve other site routes (947ms)
+  ✓  104 [mobile] › tests/e2e/game.spec.ts:60:5 › admin withdrawal and safe replacement preserve an existing player result (1.1s)
+  ✓  105 [mobile] › tests/e2e/game.spec.ts:69:5 › easy, medium and hard cards render from scheduled real records with accessible controls (1.6s)
+  ✓  106 [mobile] › tests/e2e/game.spec.ts:84:5 › copy and native share contain branding, result and streak without the player identity (625ms)
+  ✓  107 [mobile] › tests/e2e/game.spec.ts:95:5 › countdown rolls into the next London day and unavailable browser storage remains playable (769ms)
+  ✓  108 [mobile] › tests/e2e/game.spec.ts:105:5 › refined cards fit the required screens and respect reduced motion in every result state (3.3s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  109 [mobile] › tests/e2e/hydration.spec.ts:3:5 › video dates hydrate identically across server and browser time zones (1.7s)
+  ✓  110 [mobile] › tests/e2e/matchday-design.spec.ts:14:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (1.8s)
+  ✓  111 [mobile] › tests/e2e/matchday-design.spec.ts:26:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (1.6s)
+  ✓  112 [mobile] › tests/e2e/matchday-design.spec.ts:36:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.1s)
+  ✓  113 [mobile] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (422ms)
+  ✓  114 [mobile] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (769ms)
+  ✓  115 [mobile] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (696ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  116 [mobile] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (1.1s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  117 [mobile] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit / (1.5s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  118 [mobile] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /news (1.3s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  119 [mobile] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /transfers (1.3s)
+  ✓  120 [mobile] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /premier-league-news (1.2s)
+  ✓  121 [mobile] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /media (1.3s)
+  ✓  122 [mobile] › tests/e2e/private-beta.spec.ts:86:9 › LeedsWire private beta QA › layout and console audit /audio (1.2s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  123 [mobile] › tests/e2e/private-beta.spec.ts:110:7 › LeedsWire private beta QA › navigation and old redirects (1.5s)
+  ✓  124 [mobile] › tests/e2e/private-beta.spec.ts:130:7 › LeedsWire private beta QA › advertising admin requires login and accepts valid password (659ms)
+  ✓  125 [mobile] › tests/e2e/private-beta.spec.ts:147:7 › LeedsWire private beta QA › advertising admin update API blocks unauthenticated writes (333ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  126 [mobile] › tests/e2e/private-beta.spec.ts:173:7 › LeedsWire private beta QA › ad placements render at expected responsive sizes (1.2s)
+  ✓  127 [mobile] › tests/e2e/private-beta.spec.ts:261:7 › LeedsWire private beta QA › media modal opens and exposes YouTube CTA (711ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  128 [mobile] › tests/e2e/private-beta.spec.ts:276:7 › LeedsWire private beta QA › popup click-through, close, and session dismissal (4.1s)
+  ✓  129 [mobile] › tests/e2e/public-preview.spec.ts:2:5 › existing public advertising preview remains available (671ms)
+  ✓  130 [mobile] › tests/e2e/security.spec.ts:3:5 › administrative APIs reject missing and forged sessions (427ms)
+  ✓  131 [mobile] › tests/e2e/security.spec.ts:10:5 › public mutations reject malformed, oversized, cross-site and unsafe push inputs (61ms)
+  ✓  132 [mobile] › tests/e2e/security.spec.ts:19:5 › push preferences and removal require subscription proof (43ms)
+  ✓  133 [mobile] › tests/e2e/security.spec.ts:32:5 › logout revokes a copied cookie and administrator writes reject cross-site requests (825ms)
+  ✓  134 [mobile] › tests/e2e/security.spec.ts:48:5 › public subscription throttling returns 429 with retry guidance (92ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  135 [mobile] › tests/e2e/stabilisation.spec.ts:3:5 › mock provider content reaches news, transfers, BBC and YouTube pages (1.3s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  136 [mobile] › tests/e2e/stabilisation.spec.ts:14:5 › public metadata, manifest and worker retain existing contracts (101ms)
+  ✓  137 [mobile] › tests/e2e/stabilisation.spec.ts:33:5 › cron routes reject missing and invalid tokens; push remains disabled (30ms)
+  ✓  138 [mobile] › tests/e2e/stabilisation.spec.ts:42:5 › authenticated ad setting writes and validation use only the mock store (640ms)
+
+
+  1) [mobile] › tests/e2e/audio.spec.ts:11:5 › real WAV playback, seek, replay, metadata and responsive layout 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Track finished', { exact: true })
+    Expected: visible
+    Timeout: 8000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 8000ms[22m
+    [2m  - waiting for getByText('Track finished', { exact: true })[22m
+
+
+      39 |   await seek.fill((duration - 0.5).toFixed(1));
+      40 |   await page.getByRole("button", { name: "Play", exact: true }).click();
+    > 41 |   await expect(page.getByText("Track finished", { exact: true })).toBeVisible();
+         |                                                                   ^
+      42 |   await page.getByRole("button", { name: "Replay", exact: true }).click();
+      43 |   await expect.poll(() => audio.evaluate((el: HTMLAudioElement) => el.currentTime)).toBeLessThan(5);
+      44 |   await page.getByRole("button", { name: "Pause", exact: true }).click();
+        at /private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-yhX6X5/tests/e2e/audio.spec.ts:41:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/audio-real-WAV-playback-se-c6fae-adata-and-responsive-layout-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/audio-real-WAV-playback-se-c6fae-adata-and-responsive-layout-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/audio-real-WAV-playback-se-c6fae-adata-and-responsive-layout-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/audio-real-WAV-playback-se-c6fae-adata-and-responsive-layout-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › tests/e2e/audio.spec.ts:81:5 › analytics follows playback transitions and navigation stops audio 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeGreaterThan[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected: > [32m1[39m
+    Received:   [31m0[39m
+
+    Call Log:
+    - Timeout 8000ms exceeded while waiting on the predicate
+
+      88 |   await page.goto("/audio");
+      89 |   await page.getByRole("button", { name: "Play", exact: true }).click();
+    > 90 |   await expect.poll(() => page.locator("audio").evaluate((el: HTMLAudioElement) => el.currentTime)).toBeGreaterThan(1);
+         |                                                                                                     ^
+      91 |   await page.getByRole("button", { name: "Pause", exact: true }).click();
+      92 |   await expect.poll(() => page.evaluate(() => (window as typeof window & { audioEvents: string[] }).audioEvents.filter((name) => name.startsWith("audio_")))).toEqual(["audio_page_view", "audio_play", "audio_pause"]);
+      93 |   await page.getByRole("button", { name: "Play", exact: true }).click();
+        at /private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-yhX6X5/tests/e2e/audio.spec.ts:90:101
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/audio-analytics-follows-pl-eb070--and-navigation-stops-audio-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/audio-analytics-follows-pl-eb070--and-navigation-stops-audio-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/audio-analytics-follows-pl-eb070--and-navigation-stops-audio-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/audio-analytics-follows-pl-eb070--and-navigation-stops-audio-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [mobile] › tests/e2e/fixture-popup-animation.spec.ts:213:5 › mobile popup enters from above and exits upward 
+
+    [31mTest timeout of 45000ms exceeded.[39m
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByTestId('next-fixture-popup')
+    Expected: visible
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 8000ms[22m
+    [2m  - waiting for getByTestId('next-fixture-popup')[22m
+
+
+      219 |
+      220 |   const popup = page.getByTestId("next-fixture-popup");
+    > 221 |   await expect(popup).toBeVisible();
+          |                       ^
+      222 |   await page.waitForFunction(() =>
+      223 |     (window as typeof window & { __fixtureQa: FixtureQa }).__fixtureQa.frames.at(-1)?.opacity === 1,
+      224 |   );
+        at /private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-yhX6X5/tests/e2e/fixture-popup-animation.spec.ts:221:23
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/fixture-popup-animation-mo-c1271-from-above-and-exits-upward-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/fixture-popup-animation-mo-c1271-from-above-and-exits-upward-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/fixture-popup-animation-mo-c1271-from-above-and-exits-upward-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/fixture-popup-animation-mo-c1271-from-above-and-exits-upward-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [mobile] › tests/e2e/audio.spec.ts:11:5 › real WAV playback, seek, replay, metadata and responsive layout 
+    [mobile] › tests/e2e/audio.spec.ts:81:5 › analytics follows playback transitions and navigation stops audio 
+    [mobile] › tests/e2e/fixture-popup-animation.spec.ts:213:5 › mobile popup enters from above and exits upward 
+  6 skipped
+  129 passed (18.4m)

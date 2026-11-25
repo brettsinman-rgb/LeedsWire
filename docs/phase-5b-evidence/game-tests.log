@@ -1,0 +1,25 @@
+
+> leedswire@0.1.0 test:game
+> node --test tests/game/*.test.mjs
+
+✔ 400-day simulation: first 104 unique answers, 90-day exclusion, balanced difficulty and positions (560.823875ms)
+✔ London calendar changes at UK midnight including both DST boundaries (8.612833ms)
+✔ progress handles missed days, wrong answers, withdrawal, duplicates and tomorrow rollover (0.292ms)
+✔ pre-answer DTO and share text cannot disclose private answer metadata (1.729916ms)
+✔ invalid, incomplete, disputed and synthetic records are excluded; exhausted pool fails closed (4.49575ms)
+▶ SQL scheduling, concurrency, recovery, scoring and withdrawal preserve immutable results
+  ✔ partial generation failure leaves valid days and recovers without duplicate publication (48.360542ms)
+  ✔ wrong/invalid options, concurrent submissions and server scoring (3.627459ms)
+  ✔ disable remains disabled across jobs; replacement preserves and voids earlier attempts (12.560875ms)
+  ✔ anonymous/authenticated roles cannot read answers, results or execute service RPC (1.770542ms)
+  ✔ 100 consecutive days publish to PostgreSQL and retries preserve every snapshot (1226.44475ms)
+  ✔ local snapshot recovery preserves results; bounded attempt storage is measured (780.702708ms)
+✔ SQL scheduling, concurrency, recovery, scoring and withdrawal preserve immutable results (3170.175958ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3837.464208

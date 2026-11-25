@@ -1,0 +1,26 @@
+
+> leedswire@0.1.0 test:e2e
+> node scripts/run-isolated-regression.mjs tests/e2e/matchday-summary.spec.ts
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-OrzSqT
+
+added 383 packages in 3s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+
+Running 9 tests using 1 worker
+
+  ✓  1 [desktop] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (2.7s)
+  ✓  2 [desktop] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (1.5s)
+  ✓  3 [desktop] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (319ms)
+  ✓  4 [tablet] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (675ms)
+  ✓  5 [tablet] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (893ms)
+  ✓  6 [tablet] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (362ms)
+  ✓  7 [mobile] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (661ms)
+  ✓  8 [mobile] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (708ms)
+  ✓  9 [mobile] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (350ms)
+
+  9 passed (12.6s)

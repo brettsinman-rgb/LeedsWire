@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-25",
+  "baseline": "dd38bc0",
+  "scope": "Matchday design and owner-requested read-only administrator summary presentation",
+  "runtimeFiles": {
+    "src/components/matchday/MatchdayCentre.tsx": "0660aa68464f3a0ac4e0daddd0767b3c82fec0e00ffb9795da900516e4f93b05",
+    "src/components/matchday/matchday.module.css": "6780d0a3544b77d1cf8faab28fea41e19c5fc457d57b535290966c11fd879230",
+    "src/components/matchday/MatchdaySummaries.tsx": "fcbc5272418b5957e24dd7689a3a28858a13aaf44d7f85f9f394805a07cf3d7b",
+    "src/app/admin/matchday/page.tsx": "26486f67659af845f85f48d98f4989590b2c547e1a92efa2aa64afa7129809df"
+  },
+  "runtimeMatchesSuccessfulBuild": true,
+  "build": "PASS",
+  "lint": "PASS; one existing unused-import warning in unchanged tests/matchday/matchday.test.mjs",
+  "matchdayBrowserChecks": 30,
+  "finalDesignBrowserChecks": 9,
+  "combinedUniqueBrowserPassed": 139,
+  "unresolvedBaselineReproducibleAudioFailures": 2,
+  "intentionalViewportSkips": 6,
+  "matchdayLogicTestsPassed": 16,
+  "gameTestsPassed": 12,
+  "securityChecksPassed": 51,
+  "databaseChecksPassed": 335,
+  "productionSmokeChecksPassed": 16,
+  "screenshots": 38,
+  "summaryPresentation": "Authenticated read-only administrator screen using the existing private API; no writes or generation controls",
+  "extraSpendAUD": 0,
+  "productionChanges": false,
+  "newProviderCalls": 0,
+  "preview": "http://localhost:3304/matchday",
+  "administratorSummaryChecks": 9,
+  "summaryPreview": "http://localhost:3304/admin/matchday"
+}

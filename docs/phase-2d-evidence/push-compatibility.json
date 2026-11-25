@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "records": 2,
+  "check": "Existing stored endpoints and key formats accepted; endpoint tokens and keys withheld"
+}

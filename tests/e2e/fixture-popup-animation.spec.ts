@@ -1,4 +1,5 @@
-import { expect, test, type Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import { expect, test } from "./isolated-test";
 
 const fixtureResponse = {
   fixture: {
@@ -122,7 +123,7 @@ async function readFixtureQa(page: Page) {
   );
 }
 
-test("desktop popup enters diagonally from above-right and exits above-right", async ({
+test("desktop popup enters from the right and exits to the right", async ({
   page,
 }, testInfo) => {
   test.skip(testInfo.project.name !== "desktop");
@@ -147,19 +148,16 @@ test("desktop popup enters diagonally from above-right and exits above-right", a
 
   expect(first.time - qa.loadAt).toBeGreaterThanOrEqual(550);
   expect(first.left).toBeGreaterThanOrEqual(1920);
-  expect(first.bottom).toBeLessThanOrEqual(0);
   expect(first.opacity).toBe(0);
   expect(first.translate).not.toBe("none");
   expect(final.left).toBeLessThan(1920);
   expect(final.opacity).toBeGreaterThanOrEqual(0.999);
-  expect(first.top).toBeLessThan(final.top);
+  expect(Math.abs(first.top - final.top)).toBeLessThan(1);
   expect(
     qa.frames.some(
       (frame) =>
         frame.left < first.left &&
-        frame.left > final.left &&
-        frame.top > first.top &&
-        frame.top < final.top,
+        frame.left > final.left,
     ),
   ).toBe(true);
   expect(qa.frames.some((frame) => frame.opacity > first.opacity)).toBe(true);
@@ -194,13 +192,13 @@ test("desktop popup enters diagonally from above-right and exits above-right", a
     );
     if (!element) return false;
     const rect = element.getBoundingClientRect();
-    return rect.left > settledLeft + 1 && rect.top < settledTop - 1;
+    return rect.left > settledLeft + 1 && Math.abs(rect.top - settledTop) < 1;
   }, { settledLeft: settledBox!.x, settledTop: settledBox!.y });
 
   const exitingBox = await popup.boundingBox();
   expect(exitingBox).not.toBeNull();
   expect(exitingBox!.x).toBeGreaterThan(settledBox!.x);
-  expect(exitingBox!.y).toBeLessThan(settledBox!.y);
+  expect(Math.abs(exitingBox!.y - settledBox!.y)).toBeLessThan(1);
 
   await expect(popup).toHaveCount(0);
   const afterExit = await readFixtureQa(page);
@@ -208,7 +206,7 @@ test("desktop popup enters diagonally from above-right and exits above-right", a
   const lastExitFrame = exitFrames.at(-1);
 
   expect(lastExitFrame?.left).toBeGreaterThanOrEqual(1920);
-  expect(lastExitFrame?.bottom).toBeLessThanOrEqual(0);
+  expect(Math.abs(lastExitFrame!.top - settledBox!.y)).toBeLessThan(1);
   expect(lastExitFrame?.opacity).toBeLessThanOrEqual(0.02);
 });
 
@@ -221,7 +219,9 @@ test("mobile popup enters from above and exits upward", async ({
 
   const popup = page.getByTestId("next-fixture-popup");
   await expect(popup).toBeVisible();
-  await page.waitForTimeout(250);
+  await page.waitForFunction(() =>
+    (window as typeof window & { __fixtureQa: FixtureQa }).__fixtureQa.frames.at(-1)?.opacity === 1,
+  );
 
   const qa = await readFixtureQa(page);
   const first = qa.frames[0];

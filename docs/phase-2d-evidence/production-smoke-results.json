@@ -1,0 +1,80 @@
+[
+  {
+    "route": "/",
+    "width": 1920,
+    "status": "PASS"
+  },
+  {
+    "route": "/news",
+    "width": 1920,
+    "status": "PASS"
+  },
+  {
+    "route": "/transfers",
+    "width": 1920,
+    "status": "PASS"
+  },
+  {
+    "route": "/media",
+    "width": 1920,
+    "status": "PASS"
+  },
+  {
+    "route": "/premier-league-news",
+    "width": 1920,
+    "status": "PASS"
+  },
+  {
+    "route": "/audio",
+    "width": 1920,
+    "status": "PASS"
+  },
+  {
+    "check": "Production GA event creation and both analytics script requests (intercepted)",
+    "width": 1920,
+    "status": "PASS"
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "route": "/news",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "route": "/transfers",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "route": "/media",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "route": "/premier-league-news",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "route": "/audio",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "check": "Production GA event creation and both analytics script requests (intercepted)",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "check": "Next image optimizer / Sharp",
+    "status": "PASS"
+  },
+  {
+    "check": "PWA worker registration and activation on local origin",
+    "status": "PASS"
+  }
+]

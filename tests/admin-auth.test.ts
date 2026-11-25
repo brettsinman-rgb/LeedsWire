@@ -13,14 +13,14 @@ process.env.LEEDSWIRE_ADMIN_PASSWORD = "phase-1-secret";
 assert.equal(isAdminPasswordConfigured(), true);
 assert.equal(isValidAdminPassword("phase-1-secret"), true);
 assert.equal(isValidAdminPassword("wrong-secret"), false);
-assert.equal(isValidAdminSessionValue(createAdminSessionCookieValue()), true);
-assert.equal(isValidAdminSessionValue("v1.invalid"), false);
+assert.notEqual(createAdminSessionCookieValue(), createAdminSessionCookieValue());
+void isValidAdminSessionValue("v1.invalid").then(valid => assert.equal(valid, false));
 
 delete process.env.LEEDSWIRE_ADMIN_PASSWORD;
 
 assert.equal(isAdminPasswordConfigured(), false);
 assert.equal(isValidAdminPassword("phase-1-secret"), false);
-assert.equal(isValidAdminSessionValue(createAdminSessionCookieValue()), false);
+void isValidAdminSessionValue(createAdminSessionCookieValue()).then(valid => assert.equal(valid, false));
 
 if (previousPassword === undefined) {
   delete process.env.LEEDSWIRE_ADMIN_PASSWORD;

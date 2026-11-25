@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { isAdminPasswordConfigured } from "@/lib/admin/auth";
+import { adminAuthMode, isAdminPasswordConfigured } from "@/lib/admin/auth";
 import { loginAction } from "./actions";
 
 export const metadata: Metadata = {
@@ -21,9 +21,10 @@ type LoginPageProps = {
 
 export default async function AdminLoginPage({ searchParams }: LoginPageProps) {
   const params = await searchParams;
+  const supabaseLogin = adminAuthMode() === "supabase";
   const missingPassword =
     params?.error === "missing" ||
-    (process.env.NODE_ENV === "production" && !isAdminPasswordConfigured());
+    (!supabaseLogin && process.env.NODE_ENV === "production" && !isAdminPasswordConfigured());
   const invalidPassword = params?.error === "invalid";
 
   return (
@@ -36,7 +37,7 @@ export default async function AdminLoginPage({ searchParams }: LoginPageProps) {
           Advertising Login
         </h1>
         <p className="mt-4 text-sm leading-6 text-zinc-400">
-          Enter the admin password to view Phase 1 advertising controls.
+          {supabaseLogin ? "Sign in with your administrator account." : "Enter the admin password to view advertising controls."}
         </p>
 
         <form
@@ -45,15 +46,17 @@ export default async function AdminLoginPage({ searchParams }: LoginPageProps) {
         >
           {missingPassword ? (
             <div className="mb-4 rounded-lg bg-red-500/10 p-3 text-sm font-semibold text-red-100 ring-1 ring-red-400/30">
-              Admin access is unavailable because LEEDSWIRE_ADMIN_PASSWORD is not
-              configured.
+              Administrator sign-in is temporarily unavailable.
             </div>
           ) : null}
           {invalidPassword ? (
             <div className="mb-4 rounded-lg bg-red-500/10 p-3 text-sm font-semibold text-red-100 ring-1 ring-red-400/30">
-              Invalid password.
+              {supabaseLogin ? "Sign-in failed. Check your credentials and authenticator code." : "Invalid password."}
             </div>
           ) : null}
+          {params?.error === "limited" ? <p role="alert" className="mb-4 text-sm text-red-100">Too many attempts. Please try again in 15 minutes.</p> : null}
+          {params?.error === "logout" ? <p role="alert" className="mb-4 text-sm text-red-100">Sign-out could not be completed. Please retry when the service is available.</p> : null}
+          {supabaseLogin ? <label className="mb-5 block text-sm">Email<input name="email" type="email" autoComplete="username" required maxLength={254} className="mt-2 h-12 w-full rounded-lg bg-[#071827] px-4" /></label> : null}
           {params?.loggedOut ? (
             <div className="mb-4 rounded-lg bg-[#ffdd00]/10 p-3 text-sm font-semibold text-[#ffdd00] ring-1 ring-[#ffdd00]/30">
               You have been logged out.
@@ -70,10 +73,13 @@ export default async function AdminLoginPage({ searchParams }: LoginPageProps) {
             id="password"
             name="password"
             type="password"
+            autoComplete="current-password"
+            maxLength={1024}
             required
             disabled={missingPassword}
             className="mt-3 h-12 w-full rounded-lg border border-white/[0.14] bg-[#071827] px-4 text-white outline-none transition focus:border-[#ffdd00] focus:ring-2 focus:ring-[#ffdd00]/30 disabled:cursor-not-allowed disabled:opacity-50"
           />
+          {supabaseLogin ? <label className="mt-5 block text-sm">Authenticator code<input name="code" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6}" maxLength={6} className="mt-2 h-12 w-full rounded-lg bg-[#071827] px-4" /></label> : null}
           <button
             type="submit"
             disabled={missingPassword}

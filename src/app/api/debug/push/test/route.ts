@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
-import { hasAdminSession } from "@/lib/admin/auth";
+import { requireAdminRequest } from "@/lib/admin/request";
+import { readBoundedJson, securityErrorResponse } from "@/lib/security";
 import { getPushConfig } from "@/lib/pushConfig";
 import { sendPushToSubscription } from "@/lib/pushService";
 import { getPushSubscriptionById } from "@/lib/pushStore";
@@ -7,12 +8,11 @@ import { getPushSubscriptionById } from "@/lib/pushStore";
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 export async function POST(request: Request) {
-  if (!(await hasAdminSession())) {
-    return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
-  }
+  try { await requireAdminRequest(request); }
+  catch (error) { return securityErrorResponse(error); }
   let body: unknown;
-  try { body = await request.json(); } catch {
-    return NextResponse.json({ ok: false, error: "Invalid JSON" }, { status: 400 });
+  try { body = await readBoundedJson(request); } catch (error) {
+    return securityErrorResponse(error);
   }
   const input = body && typeof body === "object" ? body as Record<string, unknown> : {};
   const subscriptionId = typeof input.subscriptionId === "string" ? input.subscriptionId : "";

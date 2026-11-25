@@ -73,6 +73,7 @@ export function PushNotificationDiagnostics() {
         Date.now() - startedAt >= PUSH_PROMPT_ENGAGEMENT_DELAY_MS;
       let existingSubscription = false;
       let subscriptionEndpoint: string | null = null;
+      let subscriptionProof = "";
       let serviceWorkerRegistered = false;
       if (serviceWorker && pushManager) {
         try {
@@ -81,6 +82,7 @@ export function PushNotificationDiagnostics() {
           const subscription = await registration?.pushManager.getSubscription();
           existingSubscription = Boolean(subscription);
           subscriptionEndpoint = subscription?.endpoint ?? null;
+          subscriptionProof = subscription?.toJSON().keys?.auth ?? "";
         } catch {}
       }
       let vapidPublicKeyAvailable = false;
@@ -89,7 +91,7 @@ export function PushNotificationDiagnostics() {
         const query = subscriptionEndpoint
           ? `?endpoint=${encodeURIComponent(subscriptionEndpoint)}`
           : "";
-        const response = await fetch(`/api/push/status${query}`, { cache: "no-store" });
+        const response = await fetch(`/api/push/status${query}`, { cache: "no-store", headers: { "x-leedswire-push-auth": subscriptionProof } });
         const result = await response.json() as { configured?: boolean; subscribed?: boolean };
         vapidPublicKeyAvailable = response.ok && result.configured === true;
         databaseActiveSubscription = subscriptionEndpoint

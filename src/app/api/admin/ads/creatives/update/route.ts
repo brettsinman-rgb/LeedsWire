@@ -4,7 +4,8 @@ import {
   deleteAdCreative,
   setCreativeActive,
 } from "@/lib/adCreatives";
-import { hasAdminSession } from "@/lib/admin/auth";
+import { requireAdminRequest } from "@/lib/admin/request";
+import { readBoundedJson, RequestSecurityError, securityErrorResponse } from "@/lib/security";
 
 type CreativeAction = "activate" | "deactivate" | "delete";
 
@@ -13,21 +14,19 @@ function isCreativeAction(value: string): value is CreativeAction {
 }
 
 export async function POST(request: Request) {
-  if (!(await hasAdminSession())) {
-    return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
-  }
+  let session;
+  try { session = await requireAdminRequest(request); }
+  catch (error) { return securityErrorResponse(error); }
 
   try {
-    const body = (await request.json()) as {
-      creativeId?: string;
-      action?: string;
-    };
-    const creativeId = body.creativeId?.trim();
-    const action = body.action?.trim() ?? "";
+    const value = await readBoundedJson(request);
+    const body = value && typeof value === "object" ? value as Record<string, unknown> : {};
+    const creativeId = typeof body.creativeId === "string" ? body.creativeId.trim() : "";
+    const action = typeof body.action === "string" ? body.action.trim() : "";
 
-    if (!creativeId) {
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(creativeId)) {
       return NextResponse.json(
-        { ok: false, error: "Creative ID is required." },
+        { ok: false, error: "A valid creative ID is required." },
         { status: 400 },
       );
     }
@@ -42,7 +41,7 @@ export async function POST(request: Request) {
     if (action === "delete") {
       const deleted = await deleteAdCreative({
         creativeId,
-        performedBy: "LeedsWire Admin",
+        performedBy: session.actor,
       });
 
       return NextResponse.json({ ok: true, deleted });
@@ -51,11 +50,12 @@ export async function POST(request: Request) {
     const creative = await setCreativeActive({
       creativeId,
       active: action === "activate",
-      performedBy: "LeedsWire Admin",
+      performedBy: session.actor,
     });
 
     return NextResponse.json({ ok: true, creative });
   } catch (error) {
+    if (error instanceof RequestSecurityError) return securityErrorResponse(error);
     if (process.env.NODE_ENV === "development") {
       console.warn("[LeedsWire creatives] update failed", error);
     }
@@ -66,7 +66,7 @@ export async function POST(request: Request) {
           ok: false,
           error: error.message,
           code: error.code,
-          details: error.details,
+          ...(process.env.NODE_ENV === "development" ? { details: error.details } : {}),
         },
         { status: error.code === "INVALID_CREATIVE" ? 400 : 503 },
       );

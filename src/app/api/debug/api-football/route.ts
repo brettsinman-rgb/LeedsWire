@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 const DIAGNOSTIC_SEASON = 2024;
 
 export async function GET() {
-  if (process.env.NODE_ENV === "production" && !(await hasAdminSession())) {
+  if (!(await hasAdminSession())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 

@@ -6,7 +6,7 @@ import { Hero } from "@/components/Hero";
 import { MediaChannelNav } from "@/components/MediaChannelNav";
 import { PageShell } from "@/components/PageShell";
 import { SectionHeader } from "@/components/SectionHeader";
-import { VideoChannelRows } from "@/components/VideoModal";
+import { VideoChannelRows } from "@/components/VideoChannelRows";
 import { getHomepageStories } from "@/lib/topStory";
 import { getVideoChannelRows } from "@/lib/youtube";
 

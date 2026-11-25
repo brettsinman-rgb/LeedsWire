@@ -53,6 +53,9 @@
     "tests/media-channel-nav.test.ts",
     "tests/daily-brief-click.test.ts",
     "tests/full-time.test.ts",
-    "tests/full-time-adapters.test.ts"
+    "tests/full-time-adapters.test.ts",
+    "src/lib/admin/supabaseIdentity.ts",
+    "src/lib/ratingVisitor.ts",
+    "src/lib/pushOwnership.ts"
   ]
 }

@@ -11,8 +11,8 @@ import { endpointFilter, pushSubscriptionRow } from "../src/lib/pushStoreRequest
 import { PUSH_PROMPT_ENGAGEMENT_DELAY_MS } from "../src/config/pushPrompt";
 
 const valid = validatePushSubscription({
-  endpoint: "https://push.example.test/subscription/1",
-  keys: { p256dh: "public-key", auth: "auth-secret" },
+  endpoint: "https://fcm.googleapis.com/fcm/send/fixture",
+  keys: { p256dh: Buffer.concat([Buffer.from([4]), Buffer.alloc(64, 1)]).toString("base64url"), auth: Buffer.alloc(16, 2).toString("base64url") },
 });
 assert.ok(valid);
 assert.deepEqual(valid.preferences, { dailyBrief: false, matchAlerts: true, fullTimeResults: true });
@@ -22,7 +22,7 @@ const row = pushSubscriptionRow(valid, { userAgent: "Browser", platform: "Androi
 assert.equal(row.endpoint, valid.endpoint);
 assert.equal(row.notification_match_alerts, true);
 assert.equal(row.notification_daily_brief, false);
-assert.equal(endpointFilter(valid.endpoint), "endpoint=eq.https%3A%2F%2Fpush.example.test%2Fsubscription%2F1");
+assert.equal(endpointFilter(valid.endpoint), "endpoint=eq.https%3A%2F%2Ffcm.googleapis.com%2Ffcm%2Fsend%2Ffixture");
 
 assert.equal(envFlag("true"), true);
 assert.equal(envFlag("TRUE"), true);

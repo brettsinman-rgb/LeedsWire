@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AdPlacementSet } from "@/components/AdPlacementSet";
 import { MediaChannelNav } from "@/components/MediaChannelNav";
 import { PageShell } from "@/components/PageShell";
-import { VideoChannelRows } from "@/components/VideoModal";
+import { VideoChannelRows } from "@/components/VideoChannelRows";
 import { absoluteUrl, socialSharingImageUrl } from "@/config/site";
 import { getVideoChannelRows } from "@/lib/youtube";
 

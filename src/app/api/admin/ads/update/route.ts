@@ -4,20 +4,19 @@ import {
   isAllowedAdSettingKey,
   updateAdvertisingSetting,
 } from "@/lib/adSettings";
-import { hasAdminSession } from "@/lib/admin/auth";
+import { requireAdminRequest } from "@/lib/admin/request";
+import { readBoundedJson, RequestSecurityError, securityErrorResponse } from "@/lib/security";
 
 export async function POST(request: Request) {
-  if (!(await hasAdminSession())) {
-    return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
-  }
+  let session;
+  try { session = await requireAdminRequest(request); }
+  catch (error) { return securityErrorResponse(error); }
 
   let body: unknown;
 
   try {
-    body = await request.json();
-  } catch {
-    return NextResponse.json({ ok: false, error: "Invalid JSON" }, { status: 400 });
-  }
+    body = await readBoundedJson(request);
+  } catch (error) { return securityErrorResponse(error); }
 
   const settingKey =
     body && typeof body === "object" && "settingKey" in body
@@ -46,11 +45,12 @@ export async function POST(request: Request) {
     const updated = await updateAdvertisingSetting({
       key: settingKey,
       value: settingValue,
-      updatedBy: "LeedsWire Admin",
+      updatedBy: session.actor,
     });
 
     return NextResponse.json({ ok: true, updated });
   } catch (error) {
+    if (error instanceof RequestSecurityError) return securityErrorResponse(error);
     if (process.env.NODE_ENV === "development") {
       console.warn("[LeedsWire ads] admin setting update failed", error);
     }
@@ -61,7 +61,7 @@ export async function POST(request: Request) {
           ok: false,
           error: error.message,
           code: error.code,
-          details: error.details,
+          ...(process.env.NODE_ENV === "development" ? { details: error.details } : {}),
         },
         { status: 503 },
       );

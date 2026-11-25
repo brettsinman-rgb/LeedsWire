@@ -3,17 +3,19 @@
 import { useState, useSyncExternalStore } from "react";
 import { getYouTubeSource } from "@/config/youtubeSources";
 import type { VideoChannelRow } from "@/lib/youtube";
-import { formatDuration, formatRelativeTime } from "@/lib/format";
+import { formatDuration } from "@/lib/format";
 import { getMediaChannelAnchorId } from "@/lib/mediaChannels";
 import type { Video } from "@/types/content";
 import { SafeImage } from "@/components/SafeImage";
 
 type VideoModalProps = {
   videos: Video[];
+  timeLabels: Record<string, string>;
 };
 
 type VideoChannelRowsProps = {
   rows: VideoChannelRow[];
+  timeLabels: Record<string, string>;
 };
 
 const mobileMediaQuery = "(max-width: 767px)";
@@ -45,9 +47,11 @@ function useIsMobileViewport() {
 
 function VideoCard({
   video,
+  timeLabel,
   onSelect,
 }: {
   video: Video;
+  timeLabel: string;
   onSelect: (video: Video) => void;
 }) {
   const source = getYouTubeSource(video.channelId);
@@ -85,7 +89,7 @@ function VideoCard({
         </h3>
         <p className="mt-3 text-xs font-semibold uppercase tracking-[0.1em] text-zinc-500">
           {source?.name} <span className="px-2 text-zinc-600">•</span>{" "}
-          {formatRelativeTime(video.publishedAt)}
+          {timeLabel}
         </p>
         <p className="mt-auto inline-flex items-center pt-4 text-xs font-bold uppercase tracking-[0.12em] text-zinc-400 transition group-hover:text-[#ffdd00]">
           Play <span className="ml-2 text-base">→</span>
@@ -150,7 +154,7 @@ function VideoModal({
   );
 }
 
-export function VideoChannelRows({ rows }: VideoChannelRowsProps) {
+export function VideoChannelRows({ rows, timeLabels }: VideoChannelRowsProps) {
   const [activeVideo, setActiveVideo] = useState<Video | null>(null);
   const isMobile = useIsMobileViewport();
   const videosToShow = isMobile ? 2 : 4;
@@ -191,6 +195,7 @@ export function VideoChannelRows({ rows }: VideoChannelRowsProps) {
                     <VideoCard
                       key={video.id}
                       video={video}
+                      timeLabel={timeLabels[video.id]}
                       onSelect={setActiveVideo}
                     />
                   ))}
@@ -213,9 +218,10 @@ export function VideoChannelRows({ rows }: VideoChannelRowsProps) {
   );
 }
 
-export function VideoGrid({ videos }: VideoModalProps) {
+export function VideoGrid({ videos, timeLabels }: VideoModalProps) {
   return (
     <VideoChannelRows
+      timeLabels={timeLabels}
       rows={[
         {
           source: getYouTubeSource("leeds-united-official")!,

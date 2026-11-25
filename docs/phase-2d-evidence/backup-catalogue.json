@@ -1,0 +1,50 @@
+{
+  "backups": [
+    {
+      "id": 2366484175,
+      "inserted_at": "2026-11-24T18:00:46.518Z",
+      "is_physical_backup": true,
+      "status": "COMPLETED"
+    },
+    {
+      "id": 2356556777,
+      "inserted_at": "2026-11-23T18:00:47.550Z",
+      "is_physical_backup": true,
+      "status": "COMPLETED"
+    },
+    {
+      "id": 2346615134,
+      "inserted_at": "2026-11-22T18:00:43.898Z",
+      "is_physical_backup": true,
+      "status": "COMPLETED"
+    },
+    {
+      "id": 2336730354,
+      "inserted_at": "2026-11-21T18:00:44.184Z",
+      "is_physical_backup": true,
+      "status": "COMPLETED"
+    },
+    {
+      "id": 2326763869,
+      "inserted_at": "2026-11-20T18:00:50.584Z",
+      "is_physical_backup": true,
+      "status": "COMPLETED"
+    },
+    {
+      "id": 2316649888,
+      "inserted_at": "2026-11-19T18:00:54.472Z",
+      "is_physical_backup": true,
+      "status": "COMPLETED"
+    },
+    {
+      "id": 2306391726,
+      "inserted_at": "2026-11-18T18:00:45.872Z",
+      "is_physical_backup": true,
+      "status": "COMPLETED"
+    }
+  ],
+  "physical_backup_data": {},
+  "pitr_enabled": false,
+  "region": "ap-southeast-1",
+  "walg_enabled": true
+}

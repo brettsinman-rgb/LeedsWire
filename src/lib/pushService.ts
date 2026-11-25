@@ -2,7 +2,7 @@ import "server-only";
 import webPush from "web-push";
 import { getPushConfig, hasVapidConfig } from "@/lib/pushConfig";
 import { recordPushResult, type StoredPushSubscription } from "@/lib/pushStore";
-import { isPermanentPushFailure, shapePushPayload, type SafePushPayload } from "@/lib/pushValidation";
+import { isAllowedPushEndpoint, isPermanentPushFailure, shapePushPayload, type SafePushPayload } from "@/lib/pushValidation";
 
 export type PushFailureCategory =
   | "expired"
@@ -30,6 +30,11 @@ export async function sendPushToSubscription(
   payload: Partial<SafePushPayload>,
   options?: { timeout: number },
 ) {
+  // Check stored records too: registrations may predate destination validation.
+  // web-push uses https.request and rejects non-2xx; it does not follow redirects.
+  if (!isAllowedPushEndpoint(subscription.endpoint)) {
+    return { sent: false as const, permanent: false, statusCode: 0, failureCategory: "payload" as const };
+  }
   const config = getPushConfig();
   if (!hasVapidConfig(config)) {
     return { sent: false as const, permanent: false, statusCode: 0, failureCategory: "vapid_configuration" as const };
@@ -40,7 +45,7 @@ export async function sendPushToSubscription(
     await webPush.sendNotification(
       { endpoint: subscription.endpoint, keys: { p256dh: subscription.p256dh, auth: subscription.auth } },
       JSON.stringify(shapePushPayload(payload)),
-      { TTL: 60, ...(options ? { timeout: options.timeout } : {}) },
+      { TTL: 60, timeout: options?.timeout ?? 10000 },
     );
     await recordPushResult(subscription.id, true);
     return { sent: true as const };

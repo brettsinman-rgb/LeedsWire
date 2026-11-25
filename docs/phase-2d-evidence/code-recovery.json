@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "commit": "68192825f19d704ed274af8cac4a017a27ff8b66",
+  "bundleVerify": "PASS",
+  "restoredCloneFsck": "PASS",
+  "privateDirectory": "../phase2d-backups/production-6819282",
+  "codeChecksums": {
+    "repository-recovery.bundle": "3e6ae052447370185b1a8d243dcb1a16e1219ecfa08369beb32de9022faf761b",
+    "application.tar.gz": "25a84be61dca84395bd7c702fab3bcdeb9a79bc998cc1b7bf20d7cb331f48f0c"
+  },
+  "olderBaselinePreserved": "../phase2a-backups/baseline-ddf1691"
+}

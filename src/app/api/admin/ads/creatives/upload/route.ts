@@ -6,15 +6,17 @@ import {
   isUploadedCreativeType,
   uploadAdCreative,
 } from "@/lib/adCreatives";
-import { hasAdminSession } from "@/lib/admin/auth";
+import { requireAdminRequest } from "@/lib/admin/request";
+import { readBoundedBody, RequestSecurityError, securityErrorResponse } from "@/lib/security";
 
 export async function POST(request: Request) {
-  if (!(await hasAdminSession())) {
-    return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
-  }
+  let session;
+  try { session = await requireAdminRequest(request); }
+  catch (error) { return securityErrorResponse(error); }
 
   try {
-    const formData = await request.formData();
+    const bytes = await readBoundedBody(request, 12 * 1024 * 1024);
+    const formData = await new Request(request.url, { method: "POST", headers: request.headers, body: new Blob([bytes.buffer as ArrayBuffer]) }).formData();
     const placement = String(formData.get("placement") ?? "");
     const creativeVariant = String(formData.get("creativeVariant") ?? "default");
     const creativeType = String(formData.get("creativeType") ?? "image");
@@ -57,11 +59,12 @@ export async function POST(request: Request) {
       clickUrl: String(formData.get("clickUrl") ?? ""),
       startDate: String(formData.get("startDate") ?? ""),
       endDate: String(formData.get("endDate") ?? ""),
-      uploadedBy: "LeedsWire Admin",
+      uploadedBy: session.actor,
     });
 
     return NextResponse.json({ ok: true, creative });
   } catch (error) {
+    if (error instanceof RequestSecurityError) return securityErrorResponse(error);
     if (process.env.NODE_ENV === "development") {
       console.warn("[LeedsWire creatives] upload failed", error);
     }
@@ -72,7 +75,7 @@ export async function POST(request: Request) {
           ok: false,
           error: error.message,
           code: error.code,
-          details: error.details,
+          ...(process.env.NODE_ENV === "development" ? { details: error.details } : {}),
         },
         {
           status:

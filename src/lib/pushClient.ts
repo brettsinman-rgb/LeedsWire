@@ -9,7 +9,7 @@ export async function removeCurrentPushSubscription() {
 
   const response = await fetch("/api/push/unsubscribe", {
     method: "POST",
-    headers: { "content-type": "application/json" },
+    headers: { "content-type": "application/json", "x-leedswire-push-auth": subscription.toJSON().keys?.auth ?? "" },
     body: JSON.stringify({ endpoint: subscription.endpoint }),
   });
   if (!response.ok) throw new Error("Unable to remove push subscription");

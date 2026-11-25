@@ -1,18 +1,26 @@
 import { NextResponse } from "next/server";
-import { upsertPushSubscription } from "@/lib/pushStore";
+import { getPushSubscriptionByEndpoint, upsertPushSubscription } from "@/lib/pushStore";
+import { ownsPushSubscription } from "@/lib/pushOwnership";
+import { clientAddress, enforceRateLimit, readBoundedJson, requireSameOrigin, securityErrorResponse } from "@/lib/security";
 import { validatePushSubscription } from "@/lib/pushValidation";
 
 export async function POST(request: Request) {
   let body: unknown;
-  try { body = await request.json(); } catch {
-    return NextResponse.json({ ok: false, error: "Invalid JSON" }, { status: 400 });
-  }
+  try {
+    requireSameOrigin(request);
+    await enforceRateLimit("push-subscribe", clientAddress(request.headers), 20, 900);
+    body = await readBoundedJson(request);
+  } catch (error) { return securityErrorResponse(error); }
   const subscription = validatePushSubscription(body);
   if (!subscription) {
     return NextResponse.json({ ok: false, error: "Invalid push subscription" }, { status: 400 });
   }
 
   try {
+    const existing = await getPushSubscriptionByEndpoint(subscription.endpoint);
+    if (existing && (!ownsPushSubscription(subscription.keys.auth, existing.auth) || subscription.keys.p256dh !== existing.p256dh)) {
+      return NextResponse.json({ ok: false, error: "Subscription proof required" }, { status: 403 });
+    }
     const result = await upsertPushSubscription(subscription, {
       userAgent: request.headers.get("user-agent") ?? undefined,
       platform: request.headers.get("sec-ch-ua-platform")?.replaceAll('"', "") ?? undefined,

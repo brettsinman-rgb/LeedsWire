@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "capturedAt": "2026-11-25T00:45:26.455Z",
+  "objects": 41,
+  "bytes": 12147454,
+  "checks": "Authenticated read-only downloads; metadata byte lengths; SHA-256 comparison against a second local restored copy.",
+  "limitations": "No hosted storage restore or ACL recreation was performed. Local copies contain private operational data and require encrypted off-device backup."
+}

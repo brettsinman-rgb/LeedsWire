@@ -1,0 +1,1931 @@
+{
+  "authSessionColumns": [
+    "id",
+    "user_id",
+    "created_at",
+    "updated_at",
+    "factor_id",
+    "aal",
+    "not_after",
+    "refreshed_at",
+    "user_agent",
+    "ip",
+    "tag",
+    "oauth_client_id",
+    "refresh_token_hmac_key",
+    "refresh_token_counter",
+    "scopes"
+  ],
+  "authUserCount": 0,
+  "buckets": [
+    {
+      "allowed_mime_types": null,
+      "file_size_limit": null,
+      "id": "ads",
+      "public": true
+    }
+  ],
+  "functions": [
+    {
+      "acl": null,
+      "arguments": "target_article_id text",
+      "config": null,
+      "definer": false,
+      "name": "refresh_article_rating_aggregate"
+    },
+    {
+      "acl": null,
+      "arguments": "",
+      "config": null,
+      "definer": false,
+      "name": "article_ratings_refresh_aggregate_trigger"
+    },
+    {
+      "acl": null,
+      "arguments": "",
+      "config": null,
+      "definer": false,
+      "name": "set_push_subscription_updated_at"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "arguments": "subscription_id uuid",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "name": "increment_push_failure"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "arguments": "input_article_id text, input_canonical_url text, input_canonical_url_hash text, input_headline text, input_source_id text, input_detected_at timestamp with time zone, input_dispatch_date date",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "name": "reserve_daily_brief_event"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "arguments": "input_event_id uuid",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "name": "record_daily_brief_click"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "arguments": "",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "name": "claim_full_time_poll"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "arguments": "input_event_id uuid",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "name": "record_full_time_click"
+    }
+  ],
+  "grants": [
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_settings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_settings_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_creative_audit",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "push_full_time_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "push_full_time_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "push_full_time_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "push_full_time_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "push_full_time_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "push_full_time_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "push_full_time_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "ad_creatives",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_rating_aggregates",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_most_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_highest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_lowest_rated",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_by_source",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings_by_team",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "INSERT",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "UPDATE",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "INSERT",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "UPDATE",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_rating_articles",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "INSERT",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "UPDATE",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "INSERT",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "UPDATE",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "article_ratings",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "s3_multipart_uploads_parts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "s3_multipart_uploads",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "INSERT",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "UPDATE",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "DELETE",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "INSERT",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "UPDATE",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "DELETE",
+      "table_name": "objects",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "INSERT",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "UPDATE",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "DELETE",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "INSERT",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "UPDATE",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "DELETE",
+      "table_name": "buckets_analytics",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "buckets_vectors",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "buckets_vectors",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "buckets_vectors",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "vector_indexes",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "vector_indexes",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "vector_indexes",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "push_subscriptions",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "push_subscriptions",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "push_subscriptions",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "push_subscriptions",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "push_subscriptions",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "push_subscriptions",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "push_subscriptions",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "push_notification_events",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "push_notification_events",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "push_notification_events",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "push_notification_events",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "push_notification_events",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "push_notification_events",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "push_notification_events",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "bucket_lifecycle_states",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "bucket_lifecycle_states",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "bucket_lifecycle_states",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "bucket_lifecycle_states",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "bucket_lifecycle_states",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "bucket_lifecycle_states",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "bucket_lifecycle_states",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "push_daily_brief_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "push_daily_brief_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "push_daily_brief_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "push_daily_brief_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "push_daily_brief_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "push_daily_brief_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "push_daily_brief_status",
+      "table_schema": "public"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "INSERT",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "SELECT",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "UPDATE",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "authenticated",
+      "privilege_type": "DELETE",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "INSERT",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "SELECT",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "UPDATE",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "anon",
+      "privilege_type": "DELETE",
+      "table_name": "buckets",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "INSERT",
+      "table_name": "lifecycle_abandoned_artifacts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "SELECT",
+      "table_name": "lifecycle_abandoned_artifacts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "UPDATE",
+      "table_name": "lifecycle_abandoned_artifacts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "DELETE",
+      "table_name": "lifecycle_abandoned_artifacts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRUNCATE",
+      "table_name": "lifecycle_abandoned_artifacts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "REFERENCES",
+      "table_name": "lifecycle_abandoned_artifacts",
+      "table_schema": "storage"
+    },
+    {
+      "grantee": "service_role",
+      "privilege_type": "TRIGGER",
+      "table_name": "lifecycle_abandoned_artifacts",
+      "table_schema": "storage"
+    }
+  ],
+  "policies": [
+    {
+      "cmd": "SELECT",
+      "policyname": "article_rating_articles_select",
+      "qual": "true",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "schemaname": "public",
+      "tablename": "article_rating_articles",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "policyname": "article_rating_articles_insert",
+      "qual": null,
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "schemaname": "public",
+      "tablename": "article_rating_articles",
+      "with_check": "true"
+    },
+    {
+      "cmd": "UPDATE",
+      "policyname": "article_rating_articles_update",
+      "qual": "true",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "schemaname": "public",
+      "tablename": "article_rating_articles",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "policyname": "article_ratings_select",
+      "qual": "true",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "schemaname": "public",
+      "tablename": "article_ratings",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "policyname": "article_ratings_insert",
+      "qual": null,
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "schemaname": "public",
+      "tablename": "article_ratings",
+      "with_check": "((rating = ANY (ARRAY['worth_reading'::text, 'must_read'::text, 'skip'::text])) AND (article_id IS NOT NULL) AND (visitor_id IS NOT NULL))"
+    },
+    {
+      "cmd": "UPDATE",
+      "policyname": "article_ratings_update",
+      "qual": "true",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "schemaname": "public",
+      "tablename": "article_ratings",
+      "with_check": "((rating = ANY (ARRAY['worth_reading'::text, 'must_read'::text, 'skip'::text])) AND (article_id IS NOT NULL) AND (visitor_id IS NOT NULL))"
+    },
+    {
+      "cmd": "SELECT",
+      "policyname": "article_rating_aggregates_select",
+      "qual": "true",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "schemaname": "public",
+      "tablename": "article_rating_aggregates",
+      "with_check": null
+    }
+  ],
+  "tables": [
+    {
+      "forceRls": false,
+      "name": "ad_settings",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "ad_settings_audit",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "ad_creative_audit",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "push_full_time_status",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "ad_creatives",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "migrations",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "article_rating_aggregates",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_most_rated",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_highest_rated",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_lowest_rated",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_by_source",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_by_team",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_rating_articles",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "s3_multipart_uploads_parts",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "s3_multipart_uploads",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "objects",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "buckets_analytics",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "buckets_vectors",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "vector_indexes",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "push_subscriptions",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "push_notification_events",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "bucket_lifecycle_states",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "push_daily_brief_status",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "buckets",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    },
+    {
+      "forceRls": false,
+      "name": "lifecycle_abandoned_artifacts",
+      "options": null,
+      "rls": true,
+      "schema": "storage"
+    }
+  ]
+}

@@ -198,6 +198,23 @@ const creativeSlotMap = new Map(
 );
 const CACHE_MS = 60_000;
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
+export function extractBoundedHtml5Zip(bytes: Uint8Array) {
+  if (bytes.length > MAX_FILE_SIZE || bytes.length < 22) throw new AdCreativeError({ code: "INVALID_CREATIVE", message: "Invalid HTML5 ZIP size." });
+  let count = 0, expanded = 0;
+  const names = new Set<string>();
+  return unzipSync(bytes, { filter: entry => {
+    count += 1;
+    expanded += entry.originalSize;
+    // fflate invokes this filter before allocating each uncompressed output buffer.
+    if (count > 200 || !Number.isSafeInteger(entry.originalSize) || entry.originalSize < 0 || entry.originalSize > MAX_FILE_SIZE || expanded > 25 * 1024 * 1024 || names.has(entry.name) || (entry.compression === 0 && entry.size !== entry.originalSize)) {
+      throw new AdCreativeError({ code: "INVALID_CREATIVE", message: "HTML5 ZIP exceeds extraction limits or contains duplicate entries." });
+    }
+    names.add(entry.name);
+    if (isMacMetadataZipPath(entry.name)) return false;
+    if (isUnsafeZipPath(entry.name)) throw new AdCreativeError({ code: "INVALID_CREATIVE", message: `Unsafe ZIP path: ${entry.name}` });
+    return true;
+  } });
+}
 const HTML5_STORAGE_PREFIX = "html5";
 const allowedMimeTypes = new Set([
   "image/jpeg",
@@ -939,7 +956,7 @@ export async function uploadAdCreative({
     let zipEntries: ReturnType<typeof normalizeHtml5ZipEntries>;
 
     try {
-      zipEntries = normalizeHtml5ZipEntries(unzipSync(zipBuffer));
+      zipEntries = normalizeHtml5ZipEntries(extractBoundedHtml5Zip(zipBuffer));
     } catch (error) {
       if (error instanceof AdCreativeError) {
         throw error;

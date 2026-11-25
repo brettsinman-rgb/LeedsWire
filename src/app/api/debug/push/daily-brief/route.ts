@@ -1,19 +1,19 @@
 import { NextResponse } from "next/server";
-import { hasAdminSession } from "@/lib/admin/auth";
+import { requireAdminRequest } from "@/lib/admin/request";
+import { readBoundedJson, securityErrorResponse } from "@/lib/security";
 import { runDailyBrief } from "@/lib/dailyBriefService";
 import { getDailyBriefStatus } from "@/lib/pushStore";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
-  if (!(await hasAdminSession())) {
-    return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
-  }
+  try { await requireAdminRequest(request); }
+  catch (error) { return securityErrorResponse(error); }
   let input: unknown;
   try {
-    input = await request.json();
-  } catch {
-    return NextResponse.json({ ok: false, error: "Invalid JSON" }, { status: 400 });
+    input = await readBoundedJson(request);
+  } catch (error) {
+    return securityErrorResponse(error);
   }
   if (!input || typeof input !== "object" || (input as { dryRun?: unknown }).dryRun !== true) {
     return NextResponse.json(

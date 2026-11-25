@@ -80,7 +80,7 @@ export function PushNotificationPrompt() {
         const endpointQuery = existing
           ? `?endpoint=${encodeURIComponent(existing.endpoint)}`
           : "";
-        const response = await fetch(`/api/push/status${endpointQuery}`, { cache: "no-store" });
+        const response = await fetch(`/api/push/status${endpointQuery}`, { cache: "no-store", headers: { "x-leedswire-push-auth": existing?.toJSON().keys?.auth ?? "" } });
         const result = await response.json() as {
           configured?: boolean;
           publicKey?: string | null;

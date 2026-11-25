@@ -68,13 +68,13 @@ assert.equal(selectTopStory([first, second]), first);
 assert.equal(selectTopStory([]), null);
 
 const existingShape = validatePushSubscription({
-  endpoint: "https://push.example.test/endpoint",
-  keys: { p256dh: "key", auth: "auth" },
+  endpoint: "https://fcm.googleapis.com/fcm/send/fixture",
+  keys: { p256dh: Buffer.concat([Buffer.from([4]), Buffer.alloc(64, 1)]).toString("base64url"), auth: Buffer.alloc(16, 2).toString("base64url") },
 });
 assert.equal(existingShape?.preferences.dailyBrief, false);
 const optedIn = validatePushSubscription({
-  endpoint: "https://push.example.test/endpoint",
-  keys: { p256dh: "key", auth: "auth" },
+  endpoint: "https://fcm.googleapis.com/fcm/send/fixture",
+  keys: { p256dh: Buffer.concat([Buffer.from([4]), Buffer.alloc(64, 1)]).toString("base64url"), auth: Buffer.alloc(16, 2).toString("base64url") },
   preferences: { dailyBrief: true, matchAlerts: false, fullTimeResults: true },
 });
 assert.deepEqual(optedIn?.preferences, {

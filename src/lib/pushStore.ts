@@ -2,6 +2,7 @@ import "server-only";
 import { DAILY_BRIEF_EVENT_ID, type DailyBriefStory } from "@/lib/dailyBriefClick";
 import type { ValidPushSubscription } from "@/lib/pushValidation";
 import { endpointFilter, pushSubscriptionRow } from "@/lib/pushStoreRequest";
+import { securityRpc } from "@/lib/security";
 
 export type StoredPushSubscription = {
   id: string;
@@ -38,16 +39,8 @@ export async function upsertPushSubscription(
   subscription: ValidPushSubscription,
   metadata: { userAgent?: string; platform?: string },
 ) {
-  const { url, key } = config();
-  const response = await fetch(`${url}/rest/v1/push_subscriptions?on_conflict=endpoint&select=id`, {
-    method: "POST",
-    headers: headers(key, "resolution=merge-duplicates,return=representation"),
-    body: JSON.stringify(pushSubscriptionRow(subscription, metadata)),
-    cache: "no-store",
-  });
-  await ensureOk(response);
-  const rows = (await response.json()) as Array<{ id?: string }>;
-  if (rows.length !== 1 || typeof rows[0]?.id !== "string") {
+  const id = await securityRpc<string | null>("upsert_owned_push_subscription", { input_subscription: pushSubscriptionRow(subscription, metadata) });
+  if (!id) {
     throw new Error("Push subscription persistence was not confirmed");
   }
   return { persisted: true as const };

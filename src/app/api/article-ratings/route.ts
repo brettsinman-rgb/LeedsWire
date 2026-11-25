@@ -1,4 +1,6 @@
 import { NextResponse } from "next/server";
+import { clientAddress, enforceRateLimit, readBoundedJson, requireSameOrigin, securityErrorResponse } from "@/lib/security";
+import { ratingVisitor, withRatingCookie } from "@/lib/ratingVisitor";
 import {
   emptyArticleRatingCounts,
   isArticleRatingValue,
@@ -90,6 +92,7 @@ function normalizeText(value: unknown) {
 }
 
 async function logArticleRatingsSupabaseDiagnostics(config: SupabaseConfig) {
+  if (process.env.NODE_ENV !== "development") return;
   if (tableDiagnosticsPromise) {
     return tableDiagnosticsPromise;
   }
@@ -266,11 +269,16 @@ async function readVisitorRating({
 }
 
 export async function GET(request: Request) {
+  let visitor;
+  try {
+    await enforceRateLimit("rating-read", clientAddress(request.headers), 120, 60);
+    visitor = ratingVisitor(request);
+  } catch (error) { return securityErrorResponse(error); }
   const { searchParams } = new URL(request.url);
   const articleId = normalizeText(searchParams.get("article_id"));
-  const visitorId = normalizeText(searchParams.get("visitor_id"));
+  const visitorId = visitor.id;
 
-  if (!articleId) {
+  if (!articleId || articleId.length > 2048) {
     return NextResponse.json(
       { error: "article_id is required." },
       { status: 400 },
@@ -285,7 +293,7 @@ export async function GET(request: Request) {
   await logArticleRatingsSupabaseDiagnostics(config);
 
   if (!hasSupabaseCredentials(config)) {
-    return NextResponse.json(toResult({ articleId, visitorRating: null }));
+    return withRatingCookie(NextResponse.json(toResult({ articleId, visitorRating: null })), visitor);
   }
 
   try {
@@ -294,25 +302,30 @@ export async function GET(request: Request) {
       readVisitorRating({ articleId, visitorId, config }),
     ]);
 
-    return NextResponse.json(
+    return withRatingCookie(NextResponse.json(
       toResult({ articleId, aggregate, visitorRating }),
-    );
+    ), visitor);
   } catch (error) {
     console.error("Article rating read failed", error);
 
-    return NextResponse.json(toResult({ articleId, visitorRating: null }));
+    return withRatingCookie(NextResponse.json(toResult({ articleId, visitorRating: null })), visitor);
   }
 }
 
 export async function POST(request: Request) {
-  const body = (await request.json().catch(() => null)) as
-    | Record<string, unknown>
-    | null;
+  let body: Record<string, unknown> | null;
+  let visitor;
+  try {
+    requireSameOrigin(request);
+    await enforceRateLimit("rating-write", clientAddress(request.headers), 30, 60);
+    body = await readBoundedJson(request) as Record<string, unknown> | null;
+    visitor = ratingVisitor(request);
+  } catch (error) { return securityErrorResponse(error); }
   const articleId = normalizeText(body?.articleId);
-  const visitorId = normalizeText(body?.visitorId);
+  const visitorId = visitor.id;
   const rating = body?.rating;
 
-  if (!articleId || !visitorId || !isArticleRatingValue(rating)) {
+  if (!articleId || articleId.length > 2048 || !isArticleRatingValue(rating)) {
     return NextResponse.json(
       { error: "articleId, visitorId and rating are required." },
       { status: 400 },
@@ -338,9 +351,9 @@ export async function POST(request: Request) {
 
     const articleMetadata = {
       article_id: articleId,
-      source_id: normalizeText(requestBody.sourceId),
-      category: normalizeText(requestBody.category),
-      team: normalizeText(requestBody.team) ?? "Leeds United",
+      source_id: normalizeText(requestBody.sourceId)?.slice(0, 160) ?? null,
+      category: normalizeText(requestBody.category)?.slice(0, 160) ?? null,
+      team: normalizeText(requestBody.team)?.slice(0, 160) ?? "Leeds United",
       updated_at: new Date().toISOString(),
     };
     const ratingPayload = {
@@ -388,9 +401,9 @@ export async function POST(request: Request) {
       readVisitorRating({ articleId, visitorId, config }),
     ]);
 
-    return NextResponse.json(
+    return withRatingCookie(NextResponse.json(
       toResult({ articleId, aggregate, visitorRating }),
-    );
+    ), visitor);
   } catch (error) {
     console.error("Article rating save failed", error);
 

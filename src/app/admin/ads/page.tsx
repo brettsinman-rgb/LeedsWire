@@ -5,7 +5,7 @@ import type { CampaignStatusGroup } from "@/config/adCampaignStatus";
 import { AdSettingsDashboard } from "@/components/admin/AdSettingsDashboard";
 import { getAdvertisingSettings, getAdSettingsAudit } from "@/lib/adSettings";
 import { getAdCreatives } from "@/lib/adCreatives";
-import { hasAdminSession, isAdminPasswordConfigured } from "@/lib/admin/auth";
+import { adminAuthMode, hasAdminSession, isAdminPasswordConfigured } from "@/lib/admin/auth";
 import { logoutAction } from "@/app/admin/login/actions";
 
 export const metadata: Metadata = {
@@ -120,7 +120,7 @@ function DisabledAdminMessage() {
 }
 
 export default async function AdminAdsPage() {
-  if (process.env.NODE_ENV === "production" && !isAdminPasswordConfigured()) {
+  if (adminAuthMode() === "legacy" && process.env.NODE_ENV === "production" && !isAdminPasswordConfigured()) {
     return <DisabledAdminMessage />;
   }
 

@@ -19,7 +19,9 @@
     "test:database": "node tests/database-security.test.mjs",
     "test:football": "node --test tests/football/*.test.mjs",
     "demo:football": "node scripts/football/demo.mjs",
-    "test:reviews": "node --test tests/reviews/*.test.mjs"
+    "test:reviews": "node --test tests/reviews/*.test.mjs",
+    "test:predictor": "node --test tests/predictor/*.test.mjs",
+    "simulate:predictor": "node scripts/predictor/simulate.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

@@ -1,0 +1,29 @@
+
+> leedswire@0.1.0 test:predictor
+> node --test tests/predictor/*.test.mjs
+
+✔ server validation rejects forged points/identity/time and invalid scores (2.157459ms)
+✔ SQL exact/outcome scoring is non-cumulative for wins, draws and losses (4.312333ms)
+✔ first submissions, amendments and concurrent stale versions preserve one row per supporter/fixture (30.590834ms)
+✔ database deadline rejects exact kickoff and ignores forged public RPC clocks (37.104375ms)
+✔ a public submission delayed across kickoff uses the clock after scoring locks (717.441667ms)
+✔ early starts lock immediately; a later kickoff cannot reopen an observed start (17.112667ms)
+✔ postponement before kickoff pauses, verified rescheduling reopens and stale kickoff requests fail (23.921583ms)
+✔ an earlier corrected kickoff excludes an entry submitted after the new deadline (12.25775ms)
+✔ cancelled, abandoned and awarded results are void, and replay after play does not reopen (37.528583ms)
+✔ unconfirmed, disputed and unknown-period results cannot score; cup eligibility remains off (26.48ms)
+✔ confirmed final results score automatically, repeat jobs are idempotent, corrections withhold and replace points (40.279209ms)
+✔ community totals require own submission and five distinct guest records; guest histories remain private (115.027917ms)
+✔ source separation and withdrawn permissions remove public predictions and points (19.713958ms)
+✔ statistics define correct outcomes inclusively and recompute streaks after corrections (0.32075ms)
+✔ anonymous/authenticated roles cannot read any guest data or call private clock/scoring functions (25.82825ms)
+✔ a scoring failure does not block Matchday ingestion; admin sees it and public reads fail closed (31.650792ms)
+✔ local snapshot recovery preserves server guest identity, predictions and scoring state (1622.660875ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4931.7285

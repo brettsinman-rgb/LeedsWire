@@ -1,0 +1,530 @@
+
+> leedswire@0.1.0 simulate:predictor
+> node scripts/predictor/simulate.mjs
+
+{
+  "notice": "SYNTHETIC OFFLINE SIMULATION — not real Leeds results or participation.",
+  "matches": 38,
+  "guests": 5,
+  "serverPredictions": 190,
+  "deadlineRejections": 38,
+  "duplicateScoringChecks": 76,
+  "unconfirmedResultsScored": 0,
+  "initialStatistics": {
+    "totalPredictions": 38,
+    "scoredPredictions": 38,
+    "exactScores": 13,
+    "correctOutcomes": 26,
+    "totalPoints": 52,
+    "accuracy": 68,
+    "currentStreak": 2,
+    "bestStreak": 2
+  },
+  "correctedStatistics": {
+    "totalPredictions": 38,
+    "scoredPredictions": 38,
+    "exactScores": 13,
+    "correctOutcomes": 25,
+    "totalPoints": 51,
+    "accuracy": 66,
+    "currentStreak": 0,
+    "bestStreak": 2
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "id": "980001",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 2,
+      "id": "980002",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 3,
+      "id": "980003",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 4,
+      "id": "980004",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 5,
+      "id": "980005",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 6,
+      "id": "980006",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 7,
+      "id": "980007",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 8,
+      "id": "980008",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 9,
+      "id": "980009",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 10,
+      "id": "980010",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 11,
+      "id": "980011",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 12,
+      "id": "980012",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 13,
+      "id": "980013",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 14,
+      "id": "980014",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 15,
+      "id": "980015",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 16,
+      "id": "980016",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 17,
+      "id": "980017",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 18,
+      "id": "980018",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 19,
+      "id": "980019",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 20,
+      "id": "980020",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 21,
+      "id": "980021",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 22,
+      "id": "980022",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 23,
+      "id": "980023",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 24,
+      "id": "980024",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 25,
+      "id": "980025",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 26,
+      "id": "980026",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 27,
+      "id": "980027",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 28,
+      "id": "980028",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 29,
+      "id": "980029",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 30,
+      "id": "980030",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 31,
+      "id": "980031",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 32,
+      "id": "980032",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 33,
+      "id": "980033",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 34,
+      "id": "980034",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 35,
+      "id": "980035",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    },
+    {
+      "round": 36,
+      "id": "980036",
+      "prediction": [
+        0,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "round": 37,
+      "id": "980037",
+      "prediction": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 3
+    },
+    {
+      "round": 38,
+      "id": "980038",
+      "prediction": [
+        3,
+        0
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 1
+    }
+  ],
+  "publicClockOverride": false
+}

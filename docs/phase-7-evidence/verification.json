@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Australia/Brisbane",
+  "baseline": "68c8eaee10539c36b107c8c2d430be7335701785",
+  "branch": "phase-7/score-predictor",
+  "productionChanged": false,
+  "additionalExpenditureAUD": 0,
+  "build": "PASS",
+  "node": "24",
+  "predictorDatabaseTests": {
+    "passed": 17,
+    "failed": 0
+  },
+  "priorDomainTests": {
+    "passed": 77,
+    "failed": 0
+  },
+  "securityChecks": 51,
+  "databaseSecurityAndRestoreChecks": 335,
+  "productionSmokeChecks": 17,
+  "browser": {
+    "uniquePassingCases": 198,
+    "intentionalViewportSkips": 6,
+    "fullRun": {
+      "passed": 195,
+      "failed": 3,
+      "cause": "Play link accessible-name selector included an aria-hidden arrow; fixed in test only."
+    },
+    "finalPredictorRun": {
+      "passed": 18,
+      "failed": 0,
+      "supersedesFullRunFailures": true
+    }
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 1,
+    "existingWarning": "Unused hash import in tests/matchday/matchday.test.mjs"
+  },
+  "simulation": {
+    "fixtures": 38,
+    "guests": 5,
+    "predictions": 190,
+    "deadlineRejections": 38,
+    "duplicateScoringChecks": 76,
+    "unconfirmedResultsScored": 0
+  },
+  "testCopies": {
+    "full": "/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-bc5sK9",
+    "finalBuild": "/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-z2POxE",
+    "finalBrowser": "/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-IOxNP9"
+  },
+  "lockfileUnchanged": true,
+  "sourceFiles": {
+    "package.json": {
+      "sha256": "e024f8f30b6cac4a33425419bdfcd031510ddf94ad31df2366db346d49e1b02f",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "scripts/game/review.mjs": {
+      "sha256": "3047fba80b9cb23f533cc143233b7cfb9788a84d9a802f61e1baf455d6a25a8d",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "scripts/predictor/domain.mjs": {
+      "sha256": "940e735f2032d58c9f56374e66a955fe78dca5f7cbf1c7f90646b06d5b47a800",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "scripts/predictor/local-store.mjs": {
+      "sha256": "a31bbdd3078312b2966104afa0a608c89f95b68fe9fb427827f3dd19155496d8",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "scripts/predictor/simulate.mjs": {
+      "sha256": "af34dee648581bd49aadc50306f0de0114bbf63dad68f43c74272b4c201b9ecc",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "scripts/run-isolated-regression.mjs": {
+      "sha256": "8c04d881cdb243b3428913becc3eb9a82715780f3b4221ba18cd8ba5a2cb1ec0",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/app/admin/games/page.tsx": {
+      "sha256": "81b310b1a87c65a899edc736a4533dc4eebd4af92cbd65ffbc3e47ff89cc8240",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/app/admin/predictor/page.tsx": {
+      "sha256": "2999bf6b2a0fae1bfac9500b832f1ba5d9780e4f9cfded45fb249ec6f4bfd8de",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/app/api/admin/predictor/route.ts": {
+      "sha256": "8628def928640b265495eb135202038411d1861eb651b24e29a5d632052e06ca",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/app/api/cron/matchday/route.ts": {
+      "sha256": "8373e0ac37d2544d15d5b64c6099b52d6a5e7802ce3d321d7c6c2960bfb34be1",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/app/api/predictor/route.ts": {
+      "sha256": "f218ebc3287cda629d5df1f2ea89d5dc69063f984e4c2a0ad787a174acb630d9",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/app/play/page.tsx": {
+      "sha256": "8835f579631b7c64c66c3e6aac6718aee7e7b3f50086b2e780cf178777e2d6d7",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/app/play/score-predictor/page.tsx": {
+      "sha256": "68651b73368ed56be4c560a798c3c2a83b185265516ca75f30dd4f5a3638705c",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/components/matchday/MatchdayCentre.tsx": {
+      "sha256": "34cc789336ebf0125134d78d0b6356e14a4ac91837325848a0f48d7e8194a7d1",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/components/predictor/PredictorAdmin.tsx": {
+      "sha256": "49831c69d688195ee9f37cdf830b2cc324f12f0f2228eeecdc53690e9226ccd6",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/components/predictor/ScorePredictor.tsx": {
+      "sha256": "346401df8481ec983bdebb2f0134a9e9d23f67b7e16af0ffe679698daf82f054",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/components/predictor/predictor.module.css": {
+      "sha256": "a3ea4da79e1e51b132ef39187871d0f0634f22a61e25faf26b48035380f2f41e",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/lib/predictor/server.ts": {
+      "sha256": "57fe1934a2d2bcc0fcbc4d45e0d4b99e939fc46b799034f3d2bae5762f84b00c",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/lib/predictor/share.ts": {
+      "sha256": "d979916cbe1fa1fe565232efa08d5ec9fbc89a92bbf61689dd3b7e9b1c168fd4",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "src/lib/predictor/types.ts": {
+      "sha256": "061f12619320c31b6da3c44a28cac03d20c021fceaf921785e89e921e84edc0f",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "supabase/migrations/018_score_predictor.sql": {
+      "sha256": "23ce07bed85db4729ac86a94027f5654e2fa3057fc3b2d7597bc5601a55e6785",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "tests/e2e/predictor.spec.ts": {
+      "sha256": "fa6c0f49d9bfa986455bd170859d496e5b79a4dcb8f389c04e8332dbfb3cfcba",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "tests/predictor/helpers.mjs": {
+      "sha256": "57ea7c42583c0401132713820e2285a35df9de4ae2a549faf431074b1d002832",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "tests/predictor/predictor.test.mjs": {
+      "sha256": "3935b61f1bfa959a60ee3136206f0c134aa1cd86c2209a94d61b4a31b08e902d",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    },
+    "tests/production-smoke.mjs": {
+      "sha256": "68df38ab1c65ed2cdb2dcc7ecac2479277113b104816aff7b1ae54134c34a97a",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowser": true
+    }
+  }
+}

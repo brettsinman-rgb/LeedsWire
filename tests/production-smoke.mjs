@@ -82,6 +82,16 @@ try {
   assert.equal(state, "activated");
   results.push({ check: "PWA worker registration and activation on local origin", status: "PASS" });
   await pwa.close();
+  const predictor = await fetch(`${base}/api/predictor`);
+  assert.equal(predictor.status, 200);
+  const guestCookie = predictor.headers.get("set-cookie") || "";
+  assert.match(guestCookie, /leedswire_predictor=/);
+  assert.match(guestCookie, /HttpOnly/i);
+  assert.match(guestCookie, /Secure/i);
+  assert.match(guestCookie, /SameSite=lax/i);
+  assert.match(guestCookie, /Path=\/api\/predictor/i);
+  assert.match(predictor.headers.get("cache-control"), /private, no-store/);
+  results.push({ check: "Production predictor guest cookie: Secure, HttpOnly, SameSite, scoped path; private cache policy", status: "PASS" });
   await writeFile("production-smoke-results.json", JSON.stringify(results, null, 2) + "\n");
   console.log(`Production smoke passed: ${results.length} checks; external requests intercepted, no live analytics or notifications.`);
 } finally {

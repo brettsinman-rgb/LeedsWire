@@ -7,7 +7,7 @@ const matchday=process.argv.includes('--matchday');
 if(!/^\d{4,5}$/.test(port)||Number(port)>65535)throw Error('Use a local port between 1024 and 65535');
 const root=process.cwd();
 const env={PATH:process.env.PATH,HOME:process.env.HOME,TMPDIR:process.env.TMPDIR||'/tmp',
- NODE_ENV:'development',NEXT_TELEMETRY_DISABLED:'1',LEEDSWIRE_ISOLATED_TEST:'1',VERCEL:'1',
+ NODE_ENV:'development',NEXT_TELEMETRY_DISABLED:'1',LEEDSWIRE_ISOLATED_TEST:'1',VERCEL:'1',LEEDSWIRE_PREDICTOR_ENABLED:matchday?'true':'false',
  ...(matchday?{LEEDSWIRE_MATCHDAY_MODE:'demo',LEEDSWIRE_MATCHDAY_LOCAL_DIR:`/tmp/leedswire-phase5-review-${createHash('sha256').update(root).digest('hex').slice(0,12)}`} : {}),
  LEEDSWIRE_GAME_STORE:'local',LEEDSWIRE_GAME_LOCAL_DIR:`/tmp/leedswire-game-review-${createHash('sha256').update(root).digest('hex').slice(0,12)}`,
  LEEDSWIRE_ADMIN_AUTH_MODE:'legacy',LEEDSWIRE_ADMIN_PASSWORD:'e2e-admin',CRON_SECRET:'isolated-cron-only',

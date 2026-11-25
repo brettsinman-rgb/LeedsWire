@@ -1,0 +1,35 @@
+
+> leedswire@0.1.0 test:e2e
+> node scripts/run-isolated-regression.mjs tests/e2e/predictor.spec.ts
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-IOxNP9
+
+added 383 packages in 9s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: 'Leeds United Official',
+[WebServer]   ingestionType: 'html',
+[WebServer]   reason: 'HTML ingestion is not implemented for the official Leeds United site.'
+[WebServer] }
+
+Running 18 tests using 1 worker
+
+  ✓   1 [desktop] › tests/e2e/predictor.spec.ts:14:5 › predictor submits and amends server records, persists guest progress, shares and reuses the Matchday component (8.4s)
+  ✓   2 [desktop] › tests/e2e/predictor.spec.ts:28:5 › community percentages use actual synthetic guest submissions and stay hidden until own submission (877ms)
+  ✓   3 [desktop] › tests/e2e/predictor.spec.ts:36:5 › guest cookies, identity isolation, deadlines, forged points, request bounds and rate limits are enforced (862ms)
+  ✓   4 [desktop] › tests/e2e/predictor.spec.ts:47:5 › kickoff UI locks automatically and fixture times follow the supporter timezone (1.3s)
+  ✓   5 [desktop] › tests/e2e/predictor.spec.ts:52:5 › season simulation results display accurate points, history, sharing and corrections on all devices (643ms)
+  ✓   6 [desktop] › tests/e2e/predictor.spec.ts:56:5 › administrator status and controlled recovery preserve authentication and do not allow score overrides (3.6s)
+  ✓   7 [tablet] › tests/e2e/predictor.spec.ts:14:5 › predictor submits and amends server records, persists guest progress, shares and reuses the Matchday component (3.2s)
+  ✓   8 [tablet] › tests/e2e/predictor.spec.ts:28:5 › community percentages use actual synthetic guest submissions and stay hidden until own submission (1.4s)
+  ✓   9 [tablet] › tests/e2e/predictor.spec.ts:36:5 › guest cookies, identity isolation, deadlines, forged points, request bounds and rate limits are enforced (884ms)
+  ✓  10 [tablet] › tests/e2e/predictor.spec.ts:47:5 › kickoff UI locks automatically and fixture times follow the supporter timezone (2.0s)
+  ✓  11 [tablet] › tests/e2e/predictor.spec.ts:52:5 › season simulation results display accurate points, history, sharing and corrections on all devices (748ms)
+  ✓  12 [tablet] › tests/e2e/predictor.spec.ts:56:5 › administrator status and controlled recovery preserve authentication and do not allow score overrides (939ms)
+  ✓  13 [mobile] › tests/e2e/predictor.spec.ts:14:5 › predictor submits and amends server records, persists guest progress, shares and reuses the Matchday component (3.8s)
+  ✓  14 [mobile] › tests/e2e/predictor.spec.ts:28:5 › community percentages use actual synthetic guest submissions and stay hidden until own submission (1.2s)
+  ✓  15 [mobile] › tests/e2e/predictor.spec.ts:36:5 › guest cookies, identity isolation, deadlines, forged points, request bounds and rate limits are enforced (812ms)
+  ✓  16 [mobile] › tests/e2e/predictor.spec.ts:47:5 › kickoff UI locks automatically and fixture times follow the supporter timezone (1.8s)
+  ✓  17 [mobile] › tests/e2e/predictor.spec.ts:52:5 › season simulation results display accurate points, history, sharing and corrections on all devices (759ms)
+  ✓  18 [mobile] › tests/e2e/predictor.spec.ts:56:5 › administrator status and controlled recovery preserve authentication and do not allow score overrides (2.3s)
+
+  18 passed (42.1s)

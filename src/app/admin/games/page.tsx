@@ -10,5 +10,5 @@ export const dynamic='force-dynamic';
 export default async function AdminGames(){
  if(!await hasAdminSession())redirect('/admin/login');
  const excluded=JSON.parse(await readFile('data/football/real/excluded.json','utf8')).records;
- return <main className={styles.admin}><Link href="/admin/ads">Advertising controls</Link> · <Link href="/play/guess-the-player">Open game</Link><h1>Guess the Player management</h1><GameAdmin excluded={excluded}/></main>;
+ return <main className={styles.admin}><Link href="/admin/ads">Advertising controls</Link> · <Link href="/play/guess-the-player">Open game</Link><p><Link href="/admin/predictor">Score Predictor administration →</Link></p><h1>Guess the Player management</h1><GameAdmin excluded={excluded}/></main>;
 }

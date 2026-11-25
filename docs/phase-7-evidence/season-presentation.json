@@ -1,0 +1,2373 @@
+{
+  "mode": "demo",
+  "serverNow": "2027-08-13T02:21:45.851Z",
+  "selectedId": "980038",
+  "fixtures": [
+    {
+      "match": {
+        "id": "980038",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "837",
+          "name": "Synthetic opponent 38"
+        },
+        "score": {
+          "away": 1,
+          "home": 0,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-08-12T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-08-13T02:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "state": "scored",
+      "deadline": "2027-08-12T23:21:45.851Z",
+      "issue": null,
+      "result": {
+        "home": 0,
+        "away": 1
+      },
+      "prediction": {
+        "home": 3,
+        "away": 0,
+        "points": 0,
+        "version": 1,
+        "late": false,
+        "updatedAt": "2027-08-12T22:21:45.851Z"
+      }
+    }
+  ],
+  "history": [
+    {
+      "match": {
+        "id": "980001",
+        "away": {
+          "id": "800",
+          "name": "Synthetic opponent 1"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2026-11-26T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2026-11-27T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980002",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "801",
+          "name": "Synthetic opponent 2"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2026-12-03T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2026-12-04T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980003",
+        "away": {
+          "id": "802",
+          "name": "Synthetic opponent 3"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2026-12-10T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2026-12-11T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980004",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "803",
+          "name": "Synthetic opponent 4"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2026-12-17T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2026-12-18T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980005",
+        "away": {
+          "id": "804",
+          "name": "Synthetic opponent 5"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2026-12-24T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2026-12-25T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980006",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "805",
+          "name": "Synthetic opponent 6"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2026-12-31T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-01-01T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980007",
+        "away": {
+          "id": "806",
+          "name": "Synthetic opponent 7"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-01-07T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-01-08T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980008",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "807",
+          "name": "Synthetic opponent 8"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-01-14T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-01-15T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980009",
+        "away": {
+          "id": "808",
+          "name": "Synthetic opponent 9"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-01-21T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-01-22T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980010",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "809",
+          "name": "Synthetic opponent 10"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-01-28T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-01-29T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980011",
+        "away": {
+          "id": "810",
+          "name": "Synthetic opponent 11"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-02-04T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-02-05T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980012",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "811",
+          "name": "Synthetic opponent 12"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-02-11T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-02-12T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980013",
+        "away": {
+          "id": "812",
+          "name": "Synthetic opponent 13"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-02-18T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-02-19T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980014",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "813",
+          "name": "Synthetic opponent 14"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-02-25T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-02-26T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980015",
+        "away": {
+          "id": "814",
+          "name": "Synthetic opponent 15"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-03-04T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-03-05T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980016",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "815",
+          "name": "Synthetic opponent 16"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-03-11T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-03-12T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980017",
+        "away": {
+          "id": "816",
+          "name": "Synthetic opponent 17"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-03-18T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-03-19T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980018",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "817",
+          "name": "Synthetic opponent 18"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-03-25T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-03-26T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980019",
+        "away": {
+          "id": "818",
+          "name": "Synthetic opponent 19"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-04-01T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-04-02T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980020",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "819",
+          "name": "Synthetic opponent 20"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-04-08T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-04-09T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980021",
+        "away": {
+          "id": "820",
+          "name": "Synthetic opponent 21"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-04-15T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-04-16T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980022",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "821",
+          "name": "Synthetic opponent 22"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-04-22T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-04-23T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980023",
+        "away": {
+          "id": "822",
+          "name": "Synthetic opponent 23"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-04-29T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-04-30T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980024",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "823",
+          "name": "Synthetic opponent 24"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-05-06T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-05-07T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980025",
+        "away": {
+          "id": "824",
+          "name": "Synthetic opponent 25"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-05-13T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-05-14T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980026",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "825",
+          "name": "Synthetic opponent 26"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-05-20T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-05-21T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980027",
+        "away": {
+          "id": "826",
+          "name": "Synthetic opponent 27"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-05-27T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-05-28T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980028",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "827",
+          "name": "Synthetic opponent 28"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-06-03T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-06-04T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980029",
+        "away": {
+          "id": "828",
+          "name": "Synthetic opponent 29"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-06-10T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-06-11T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980030",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "829",
+          "name": "Synthetic opponent 30"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-06-17T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-06-18T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980031",
+        "away": {
+          "id": "830",
+          "name": "Synthetic opponent 31"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-06-24T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-06-25T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980032",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "831",
+          "name": "Synthetic opponent 32"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-07-01T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-07-02T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980033",
+        "away": {
+          "id": "832",
+          "name": "Synthetic opponent 33"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-07-08T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-07-09T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980034",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "833",
+          "name": "Synthetic opponent 34"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-07-15T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-07-16T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980035",
+        "away": {
+          "id": "834",
+          "name": "Synthetic opponent 35"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-07-22T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-07-23T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 1,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980036",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "835",
+          "name": "Synthetic opponent 36"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-07-29T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-07-30T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 0,
+      "away": 1,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980037",
+        "away": {
+          "id": "836",
+          "name": "Synthetic opponent 37"
+        },
+        "home": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "score": {
+          "away": 1,
+          "home": 2,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-08-05T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-08-06T01:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 2,
+      "away": 1,
+      "points": 3,
+      "state": "scored",
+      "result": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "match": {
+        "id": "980038",
+        "away": {
+          "id": "193",
+          "name": "Leeds United"
+        },
+        "home": {
+          "id": "837",
+          "name": "Synthetic opponent 38"
+        },
+        "score": {
+          "away": 1,
+          "home": 0,
+          "scope": "regular_time",
+          "penalties": null,
+          "regulation": null
+        },
+        "stats": [],
+        "venue": "Elland Road",
+        "events": [],
+        "season": {
+          "id": "103799",
+          "end": 2027,
+          "label": "2026/27 · synthetic simulation",
+          "start": 2026
+        },
+        "status": "finished",
+        "kickoff": "2027-08-12T23:21:45.851Z",
+        "lineups": {
+          "away": [],
+          "home": []
+        },
+        "coverage": {
+          "events": "missing",
+          "lineups": "missing",
+          "statistics": "missing"
+        },
+        "warnings": [],
+        "precision": "exact",
+        "synthetic": true,
+        "finishedAt": "2027-08-13T02:21:45.851Z",
+        "goalsAgree": false,
+        "competition": {
+          "id": "15",
+          "name": "Premier League · Test season",
+          "format": "league"
+        },
+        "competitive": true,
+        "sourceUpdatedAt": null
+      },
+      "home": 3,
+      "away": 0,
+      "points": 0,
+      "state": "scored",
+      "result": {
+        "home": 0,
+        "away": 1
+      }
+    }
+  ],
+  "community": {
+    "available": true,
+    "total": 5,
+    "win": 1,
+    "draw": 1,
+    "loss": 3
+  },
+  "statistics": {
+    "totalPredictions": 38,
+    "scoredPredictions": 38,
+    "exactScores": 13,
+    "correctOutcomes": 25,
+    "totalPoints": 51,
+    "accuracy": 66,
+    "currentStreak": 0,
+    "bestStreak": 2
+  }
+}

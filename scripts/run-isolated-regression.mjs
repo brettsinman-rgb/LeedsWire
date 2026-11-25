@@ -24,7 +24,7 @@ execFileSync(process.platform === "win32" ? "npm.cmd" : "npm", ["ci", "--ignore-
 });
 const env = {
   PATH: process.env.PATH, HOME: process.env.HOME, TMPDIR: process.env.TMPDIR || tmpdir(),
-  VERCEL: "1", TZ: "UTC", CI: "1", NEXT_TELEMETRY_DISABLED: "1", LEEDSWIRE_ISOLATED_TEST: "1",
+  VERCEL: "1", TZ: "UTC", CI: "1", NEXT_TELEMETRY_DISABLED: "1", LEEDSWIRE_ISOLATED_TEST: "1", LEEDSWIRE_PREDICTOR_ENABLED: "true",
   LEEDSWIRE_ADMIN_PASSWORD: "e2e-admin", CRON_SECRET: "isolated-cron-only",
   LEEDSWIRE_MATCHDAY_MODE: "demo", LEEDSWIRE_MATCHDAY_LOCAL_DIR: path.join(destination, ".matchday-db"),
   LEEDSWIRE_GAME_STORE: "local", LEEDSWIRE_GAME_LOCAL_DIR: path.join(destination, ".game-db"),

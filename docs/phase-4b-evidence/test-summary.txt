@@ -1,0 +1,35 @@
+Phase 4B final validation — 25 November 2026
+Node v24.22.3; Next.js 16.4.5; isolated local services only.
+
+npm run test:stabilisation
+  Production build + TypeScript: PASS
+  ESLint: PASS
+  Existing news/ad/fixture/notification/PWA unit regressions: PASS
+  Security boundary: 51 checks passed
+  Database security + isolated recovery: 335 checks passed
+  Advertising asset validation: PASS
+  Production site smoke: 16 checks passed
+  Browser suite: 111 passed; 6 existing viewport-specific skips
+  Includes 27 game browser tests (24 existing + 3 visual-matrix tests).
+
+node scripts/run-isolated-regression.mjs --identity
+  6 passed (MFA/admin access + login throttling)
+
+npm run test:game
+  12 passed; 0 failed
+npm run test:football
+  35 passed; 0 failed
+
+Visual matrix: 5 sizes × 3 difficulties × 3 result states = 45 combinations.
+Sizes: 1440x900, 1920x1080, 834x1194, 390x844, 320x568.
+Card and pseudo-element animations disabled under reduced-motion preference.
+Answer controls >=44px; no horizontal game overflow; narrow-container check PASS.
+Desktop unanswered panel bottom <=835.4px in both desktop viewports.
+390x844 unanswered answers bottom <=839.3px, including existing install CTA.
+All 6 changed implementation/test files match the final tested copy byte-for-byte.
+All 104 player records and protected backend/configuration paths unchanged.
+
+Screenshot responses use real scheduled facts and simulated outcomes/time.
+Actual scoring, repeat protection and sharing are covered in the existing game tests.
+Native OS share delivery and physical Safari/iOS/Android devices: NOT VERIFIED.
+No production database, credential, paid-service, merge, push or deployment changes.

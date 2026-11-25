@@ -101,3 +101,58 @@ test('countdown rolls into the next London day and unavailable browser storage r
  await page.addInitScript(()=>{Storage.prototype.setItem=function(){throw new DOMException('Blocked','SecurityError');};});
  await page.reload();await expect(page.getByText('Browser storage is unavailable.',{exact:false})).toBeVisible();await expect(page.getByRole('heading',{name:'Who am I?'})).toBeVisible();
 });
+
+test('refined cards fit the required screens and respect reduced motion in every result state',async({page},info)=>{
+ test.setTimeout(120_000);
+ await admin(page);
+ const state=await (await page.context().request.get('/api/admin/games')).json();
+ const screens=info.project.name==='desktop'?[{name:'desktop-1920',width:1920,height:1080},{name:'desktop-1440',width:1440,height:900},{name:'small-mobile',width:320,height:568}]:[info.project.name==='mobile'?{name:'mobile',width:390,height:844}:{name:'tablet',width:834,height:1194}];
+ const evidence='docs/phase-4b-evidence';await mkdir(evidence,{recursive:true});
+ const measurements=[];
+ for(const screen of screens){
+  await page.setViewportSize({width:screen.width,height:screen.height});
+  for(const difficulty of ['easy','medium','hard']){
+   const s=state.history.find((h:{active:boolean;snapshot:{difficulty:string}})=>h.active&&h.snapshot.difficulty===difficulty).snapshot;
+   const question={id:s.id,day:s.day,number:s.number,difficulty:s.difficulty,clues:s.clues,options:s.options};
+   for(const outcome of ['unanswered','correct','incorrect']){
+    const result=outcome==='unanswered'?null:{...question,selected:outcome==='correct'?s.correctToken:s.options.find((o:{token:string})=>o.token!==s.correctToken).token,correct:outcome==='correct',withdrawn:false,answer:s.player.displayName,correctToken:s.correctToken,fact:s.fact,sources:s.player.sourceReferences,attribution:s.player.attribution};
+    await page.route('**/api/play/daily',route=>route.fulfill({json:{day:s.day,serverNow:new Date().toISOString(),nextAt:new Date(Date.now()+3600000).toISOString(),question,result,withdrawnIds:[]}}));
+    await page.goto('/play/guess-the-player');
+    const card=page.getByRole('region',{name:'Player career clues'});
+    await expect(card.getByText(difficulty,{exact:true})).toBeVisible();
+    await expect(card.getByRole('heading')).toHaveText(result?s.player.displayName:'Who am I?');
+    await page.addStyleTag({content:'nextjs-portal{display:none}'});
+    await page.evaluate(()=>{document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,0);});
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
+    const panel=await page.getByRole('region',{name:'Daily Guess the Player'}).boundingBox();
+    const options=page.getByRole('group',{name:result?'YOUR DAILY RESULT':'WHO IS THE PLAYER?'});
+    for(const button of await options.getByRole('button').all()){
+     expect((await button.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+     if(result)await expect(button).toBeDisabled();
+    }
+    const answerBox=await options.boundingBox();
+    if(outcome==='unanswered'&&screen.width>=1440)expect(panel!.y+panel!.height).toBeLessThanOrEqual(screen.height);
+    if(outcome==='unanswered'&&screen.width===390)expect(answerBox!.y+answerBox!.height).toBeLessThanOrEqual(screen.height);
+    measurements.push({screen:screen.name,difficulty,outcome,panel,answersBottom:answerBox!.y+answerBox!.height});
+    // Exercise the actual motion preference, not an app-specific switch.
+    await page.emulateMedia({reducedMotion:'reduce'});
+    expect(await card.evaluate(e=>getComputedStyle(e).animationName)).toBe('none');
+    expect(await card.locator('[class*="cardFoil"]').evaluate(e=>getComputedStyle(e,'::after').animationName)).toBe('none');
+    if(result?.correct)expect(await page.locator('[class*="celebration"]').evaluate(e=>getComputedStyle(e).display)).toBe('none');
+    await page.screenshot({path:`${evidence}/${screen.name}-${difficulty}-${outcome}.png`,fullPage:true,scale:'css'});
+    if(outcome==='unanswered')await card.screenshot({path:`${evidence}/card-${screen.name}-${difficulty}.png`,scale:'css'});
+    await page.emulateMedia({reducedMotion:'no-preference'});
+    await page.unroute('**/api/play/daily');
+   }
+  }
+ }
+ // Container sizing also works when a future homepage places the game in a narrow column.
+ await page.setViewportSize({width:1440,height:900});await page.goto('/play/guess-the-player');
+ await expect(page.getByRole('region',{name:'Player career clues'})).toBeVisible();
+ await page.addStyleTag({content:'section[aria-label="Daily Guess the Player"]{width:360px;max-width:100%}'});
+ const embedded=page.getByRole('region',{name:'Daily Guess the Player'});
+ expect(await embedded.evaluate(e=>e.scrollWidth<=e.clientWidth+1)).toBe(true);
+ await page.goto('/play');await expect(page.getByRole('heading',{name:'LeedsWire Play',exact:true})).toBeVisible();await page.evaluate(()=>{const style=document.createElement('style');style.textContent='nextjs-portal{display:none}';document.head.append(style);});
+ await page.screenshot({path:`${evidence}/play-directory-${info.project.name}.png`,fullPage:true,scale:'css'});
+ await (await import('node:fs/promises')).writeFile(`${evidence}/layout-${info.project.name}.json`,JSON.stringify(measurements,null,2));
+});

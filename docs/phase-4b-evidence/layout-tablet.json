@@ -1,0 +1,110 @@
+[
+  {
+    "screen": "tablet",
+    "difficulty": "easy",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 619.875
+    },
+    "answersBottom": 716.984375
+  },
+  {
+    "screen": "tablet",
+    "difficulty": "easy",
+    "outcome": "correct",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 712.984375
+    },
+    "answersBottom": 650
+  },
+  {
+    "screen": "tablet",
+    "difficulty": "easy",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 712.984375
+    },
+    "answersBottom": 650
+  },
+  {
+    "screen": "tablet",
+    "difficulty": "medium",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 619.875
+    },
+    "answersBottom": 716.984375
+  },
+  {
+    "screen": "tablet",
+    "difficulty": "medium",
+    "outcome": "correct",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 712.984375
+    },
+    "answersBottom": 650
+  },
+  {
+    "screen": "tablet",
+    "difficulty": "medium",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 712.984375
+    },
+    "answersBottom": 650
+  },
+  {
+    "screen": "tablet",
+    "difficulty": "hard",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 619.875
+    },
+    "answersBottom": 716.984375
+  },
+  {
+    "screen": "tablet",
+    "difficulty": "hard",
+    "outcome": "correct",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 712.984375
+    },
+    "answersBottom": 650
+  },
+  {
+    "screen": "tablet",
+    "difficulty": "hard",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 24,
+      "y": 349.5,
+      "width": 786,
+      "height": 712.984375
+    },
+    "answersBottom": 650
+  }
+]

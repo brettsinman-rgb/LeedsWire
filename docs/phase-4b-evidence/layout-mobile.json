@@ -1,0 +1,110 @@
+[
+  {
+    "screen": "mobile",
+    "difficulty": "easy",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 777.875
+    },
+    "answersBottom": 839.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "easy",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 1003.671875
+    },
+    "answersBottom": 839.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "easy",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 1003.671875
+    },
+    "answersBottom": 839.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "medium",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 777.875
+    },
+    "answersBottom": 839.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "medium",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 260,
+      "width": 366,
+      "height": 1003.671875
+    },
+    "answersBottom": 838.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "medium",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 257,
+      "width": 366,
+      "height": 1003.671875
+    },
+    "answersBottom": 839.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "hard",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 777.875
+    },
+    "answersBottom": 839.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "hard",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 1003.671875
+    },
+    "answersBottom": 839.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "hard",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 251,
+      "width": 366,
+      "height": 1003.671875
+    },
+    "answersBottom": 837.28125
+  }
+]

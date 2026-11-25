@@ -182,8 +182,8 @@ export function Header() {
                     href={item.href}
                     className={
                       isActive
-                        ? "inline-flex h-11 shrink-0 items-center border-y-2 border-t-transparent border-b-[#EFBF04] lg:h-9 text-[0.72rem] font-extrabold uppercase tracking-[0.13em] text-[#EFBF04] transition duration-300"
-                        : "inline-flex h-11 shrink-0 items-center border-y-2 border-transparent lg:h-9 text-[0.72rem] font-bold uppercase tracking-[0.13em] text-[#111111] transition duration-300 hover:border-b-[#EFBF04]/50 hover:text-[#EFBF04]"
+                        ? "inline-flex h-11 shrink-0 items-center border-y-2 border-t-transparent border-b-[#EFBF04] lg:h-9 text-[0.62rem] min-[375px]:text-[0.72rem] font-extrabold uppercase tracking-[0.13em] text-[#EFBF04] transition duration-300"
+                        : "inline-flex h-11 shrink-0 items-center border-y-2 border-transparent lg:h-9 text-[0.62rem] min-[375px]:text-[0.72rem] font-bold uppercase tracking-[0.13em] text-[#111111] transition duration-300 hover:border-b-[#EFBF04]/50 hover:text-[#EFBF04]"
                     }
                   >
                     {item.label}
@@ -197,7 +197,7 @@ export function Header() {
               aria-current={pathname === "/audio" ? "page" : undefined}
               title="LeedsWire Audio"
               onClick={() => event("audio_nav_click", { destination: "/audio" })}
-              className={`inline-flex h-11 min-w-11 shrink-0 items-center justify-center gap-1 border border-transparent text-[0.72rem] font-bold uppercase tracking-[0.13em] transition duration-300 hover:text-[#EFBF04] lg:h-9 lg:gap-1.5 lg:rounded-full lg:px-[15px] lg:hover:border-[#EFBF04] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#164a89] ${pathname === "/audio" ? "text-[#EFBF04] lg:border-[#EFBF04]" : "text-[#071827] lg:border-[#071827]"}`}
+              className={`inline-flex h-11 min-w-11 shrink-0 items-center justify-center gap-1 border border-transparent text-[0.62rem] min-[375px]:text-[0.72rem] font-bold uppercase tracking-[0.13em] transition duration-300 hover:text-[#EFBF04] lg:h-9 lg:gap-1.5 lg:rounded-full lg:px-[15px] lg:hover:border-[#EFBF04] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#164a89] ${pathname === "/audio" ? "text-[#EFBF04] lg:border-[#EFBF04]" : "text-[#071827] lg:border-[#071827]"}`}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"

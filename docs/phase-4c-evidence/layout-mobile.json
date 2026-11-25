@@ -1,0 +1,110 @@
+[
+  {
+    "screen": "mobile",
+    "difficulty": "easy",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 779.875
+    },
+    "answersBottom": 841.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "easy",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 982.171875
+    },
+    "answersBottom": 841.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "easy",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 227,
+      "width": 366,
+      "height": 982.171875
+    },
+    "answersBottom": 809.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "medium",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 779.875
+    },
+    "answersBottom": 841.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "medium",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 241,
+      "width": 366,
+      "height": 982.171875
+    },
+    "answersBottom": 833.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "medium",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 982.171875
+    },
+    "answersBottom": 841.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "hard",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 263,
+      "width": 366,
+      "height": 779.875
+    },
+    "answersBottom": 841.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "hard",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 226,
+      "width": 366,
+      "height": 982.171875
+    },
+    "answersBottom": 808.28125
+  },
+  {
+    "screen": "mobile",
+    "difficulty": "hard",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 241,
+      "width": 366,
+      "height": 982.171875
+    },
+    "answersBottom": 833.28125
+  }
+]

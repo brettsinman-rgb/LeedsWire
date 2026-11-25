@@ -96,7 +96,7 @@ test('countdown rolls into the next London day and unavailable browser storage r
  await admin(page);const state=await (await page.context().request.get('/api/admin/games')).json();const snapshots=state.history.filter((h:{active:boolean})=>h.active).slice(0,2).map((h:{snapshot:Record<string,unknown>})=>h.snapshot);
  let calls=0;await page.clock.install({time:new Date('2027-03-28T22:59:59Z')});
  await page.route('**/api/play/daily',route=>{const index=calls++?1:0,s=snapshots[index];return route.fulfill({json:{day:index?'2027-03-29':'2027-03-28',serverNow:index?'2027-03-28T23:00:01Z':'2027-03-28T22:59:59Z',nextAt:index?'2027-03-29T23:00:00Z':'2027-03-28T23:00:00Z',question:{id:s.id,day:index?'2027-03-29':'2027-03-28',number:index+1,difficulty:s.difficulty,clues:s.clues,options:s.options},result:null,withdrawnIds:[]}});});
- await page.goto('/play/guess-the-player');await page.clock.runFor(100);await expect(page.getByText('2027-03-28',{exact:true})).toBeVisible();await page.clock.runFor(2000);await expect(page.getByText('2027-03-29',{exact:true})).toBeVisible();
+ await page.goto('/play/guess-the-player');await page.clock.runFor(100);await expect(page.getByText('28 March 2027',{exact:true})).toBeVisible();await page.clock.runFor(2000);await expect(page.getByText('29 March 2027',{exact:true})).toBeVisible();
  await page.clock.resume();await page.unroute('**/api/play/daily');
  await page.addInitScript(()=>{Storage.prototype.setItem=function(){throw new DOMException('Blocked','SecurityError');};});
  await page.reload();await expect(page.getByText('Browser storage is unavailable.',{exact:false})).toBeVisible();await expect(page.getByRole('heading',{name:'Who am I?'})).toBeVisible();
@@ -107,7 +107,7 @@ test('refined cards fit the required screens and respect reduced motion in every
  await admin(page);
  const state=await (await page.context().request.get('/api/admin/games')).json();
  const screens=info.project.name==='desktop'?[{name:'desktop-1920',width:1920,height:1080},{name:'desktop-1440',width:1440,height:900},{name:'small-mobile',width:320,height:568}]:[info.project.name==='mobile'?{name:'mobile',width:390,height:844}:{name:'tablet',width:834,height:1194}];
- const evidence='docs/phase-4b-evidence';await mkdir(evidence,{recursive:true});
+ const evidence='docs/phase-4c-evidence';await mkdir(evidence,{recursive:true});
  const measurements=[];
  for(const screen of screens){
   await page.setViewportSize({width:screen.width,height:screen.height});
@@ -121,6 +121,14 @@ test('refined cards fit the required screens and respect reduced motion in every
     const card=page.getByRole('region',{name:'Player career clues'});
     await expect(card.getByText(difficulty,{exact:true})).toBeVisible();
     await expect(card.getByRole('heading')).toHaveText(result?s.player.displayName:'Who am I?');
+    const icon=card.getByRole('img',{name:'LeedsWire',exact:true});
+    await expect(icon).toHaveAttribute('src','/images/favicon.png');
+    await expect.poll(()=>icon.evaluate((img:HTMLImageElement)=>img.complete&&img.naturalWidth===1200&&img.naturalHeight===1200)).toBe(true);
+    await expect(icon).toHaveCSS('width','28px');await expect(icon).toHaveCSS('height','28px');
+    await expect(page.locator('time')).toHaveAttribute('datetime',s.day);
+    await expect(page.locator('time')).toHaveText(new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(`${s.day}T00:00:00Z`)));
+    if(result?.fact)await expect(page.getByText(result.fact,{exact:true})).toHaveCount(0);
+    if(result)await expect(page.getByText('Verified career details & sources',{exact:true})).toBeVisible();
     await page.addStyleTag({content:'nextjs-portal{display:none}'});
     await page.evaluate(()=>{document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,0);});
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);

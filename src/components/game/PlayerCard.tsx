@@ -1,4 +1,5 @@
 import { useId } from 'react';
+import Image from 'next/image';
 import type { Question } from '@/lib/game/types';
 import styles from './game.module.css';
 
@@ -30,7 +31,7 @@ export function PlayerCard({question,answer}:{question:Question;answer?:string})
  const c=question.clues;
  return <section className={styles.card} data-level={question.difficulty} data-revealed={Boolean(answer)} aria-label="Player career clues">
   <div className={styles.cardFoil}>
-   <div className={styles.cardTop}><span className={styles.monogram}>LW<span> / </span></span><span>LEEDSWIRE<br/><b>PLAYER ARCHIVE</b></span><span className={styles.difficulty}>{question.difficulty}</span></div>
+   <div className={styles.cardTop}><Image className={styles.brandIcon} src="/images/favicon.png" alt="LeedsWire" width={28} height={28} unoptimized/><span>LEEDSWIRE<br/><b>PLAYER ARCHIVE</b></span><span className={styles.difficulty}>{question.difficulty}</span></div>
    <div className={styles.art}><div className={styles.portraitLines}/><MysteryGraphic/><span className={styles.edition}>THE ELLAND ROAD YEARS</span><span className={styles.archiveNumber}>#{String(question.number).padStart(3,'0')}</span></div>
    <div className={styles.cardBody}><p className={styles.cardOverline}>{answer?'PLAYER REVEALED':'NAME THE LEEDS PLAYER'}</p><h2 className={styles.mysteryName}>{answer||'Who am I?'}</h2>
     <div className={styles.identityClues}><span><NationalityFlag nationality={c.nationality}/>{c.nationality}</span><span>{c.position}</span></div>

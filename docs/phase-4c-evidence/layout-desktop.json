@@ -1,0 +1,326 @@
+[
+  {
+    "screen": "desktop-1920",
+    "difficulty": "easy",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 623.875
+    },
+    "answersBottom": 582.984375
+  },
+  {
+    "screen": "desktop-1920",
+    "difficulty": "easy",
+    "outcome": "correct",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1920",
+    "difficulty": "easy",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1920",
+    "difficulty": "medium",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 621.875
+    },
+    "answersBottom": 581.984375
+  },
+  {
+    "screen": "desktop-1920",
+    "difficulty": "medium",
+    "outcome": "correct",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1920",
+    "difficulty": "medium",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1920",
+    "difficulty": "hard",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 621.875
+    },
+    "answersBottom": 581.984375
+  },
+  {
+    "screen": "desktop-1920",
+    "difficulty": "hard",
+    "outcome": "correct",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1920",
+    "difficulty": "hard",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 540,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "easy",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 623.875
+    },
+    "answersBottom": 582.984375
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "easy",
+    "outcome": "correct",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "easy",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "medium",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 621.875
+    },
+    "answersBottom": 581.984375
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "medium",
+    "outcome": "correct",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "medium",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "hard",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 621.875
+    },
+    "answersBottom": 581.984375
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "hard",
+    "outcome": "correct",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "desktop-1440",
+    "difficulty": "hard",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 300,
+      "y": 213.5,
+      "width": 840,
+      "height": 689.484375
+    },
+    "answersBottom": 514
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "easy",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 211,
+      "width": 296,
+      "height": 781.875
+    },
+    "answersBottom": 791.28125
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "easy",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 192,
+      "width": 296,
+      "height": 1000.671875
+    },
+    "answersBottom": 778.28125
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "easy",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 192,
+      "width": 296,
+      "height": 1021.46875
+    },
+    "answersBottom": 761.28125
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "medium",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 211,
+      "width": 296,
+      "height": 779.875
+    },
+    "answersBottom": 789.28125
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "medium",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 199,
+      "width": 296,
+      "height": 998.671875
+    },
+    "answersBottom": 784.28125
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "medium",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 192,
+      "width": 296,
+      "height": 1019.46875
+    },
+    "answersBottom": 777.28125
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "hard",
+    "outcome": "unanswered",
+    "panel": {
+      "x": 12,
+      "y": 211,
+      "width": 296,
+      "height": 779.875
+    },
+    "answersBottom": 789.28125
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "hard",
+    "outcome": "correct",
+    "panel": {
+      "x": 12,
+      "y": 205,
+      "width": 296,
+      "height": 998.671875
+    },
+    "answersBottom": 784.28125
+  },
+  {
+    "screen": "small-mobile",
+    "difficulty": "hard",
+    "outcome": "incorrect",
+    "panel": {
+      "x": 12,
+      "y": 192,
+      "width": 296,
+      "height": 1019.46875
+    },
+    "answersBottom": 757.28125
+  }
+]

@@ -5,6 +5,7 @@ import { progress,shareResult } from '@/lib/game/domain.mjs';
 import { PlayerCard } from './PlayerCard';
 import styles from './game.module.css';
 const STORAGE='leedswire:guess-player:progress:v1';
+const challengeDateFormat=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 function readProgress():Receipt[]{
  try {const data=JSON.parse(localStorage.getItem(STORAGE)||'[]');return Array.isArray(data)?data.filter(r=>r&&typeof r.id==='string'&&typeof r.day==='string'&&typeof r.correct==='boolean').slice(-5000):[];}catch{return [];}
 }
@@ -46,7 +47,7 @@ export function DailyGame(){
   catch(e){if(e instanceof Error&&e.name==='AbortError')return;setNotice('Copy is unavailable here. Select the result text below.');}
  }
  return <section className={styles.gameGrid} aria-label="Daily Guess the Player">
-  <header className={styles.gameHeading}><div><p className={styles.eyebrow}>LEEDSWIRE PLAY</p><h1>Guess the Player</h1></div><div className={styles.dailyMeta}><span>{game?`CHALLENGE ${String(game.number).padStart(3,'0')}`:'DAILY CHALLENGE'}</span><span>{game?.day||'A NEW PLAYER EVERY DAY'}</span></div></header>
+  <header className={styles.gameHeading}><div><p className={styles.eyebrow}>LEEDSWIRE PLAY</p><h1>Guess the Player</h1></div><div className={styles.dailyMeta}><span>{game?`CHALLENGE ${String(game.number).padStart(3,'0')}`:'DAILY CHALLENGE'}</span>{game?<time dateTime={game.day}>{challengeDateFormat.format(new Date(`${game.day}T00:00:00Z`))}</time>:<span>A NEW PLAYER EVERY DAY</span>}</div></header>
   <div className={styles.playArea} aria-busy={busy}>
    {error&&<div role="alert" aria-label="Game error" className={styles.error}>{error} <button onClick={()=>void load()}>Reload game</button></div>}
    {!daily&&!error&&<div role="status" className={styles.loading}>Opening the Leeds archive…</div>}
@@ -59,7 +60,7 @@ export function DailyGame(){
      return <button key={option.token} type="button" onClick={()=>void submit(option.token)} className={`${styles.answer} ${correct?styles.answerCorrect:''} ${selected&&!correct?styles.answerWrong:''}`}><span className={styles.letter}>{String.fromCharCode(65+index)}</span><span>{option.name}</span><span className={styles.optionMark}>{correct?'✓ Correct':selected?'× Your pick':'↗'}</span></button>;
     })}</fieldset>
     {busy&&<p role="status">Locking in your answer…</p>}
-    {result&&<section className={styles.reveal} data-outcome={result.withdrawn?'withdrawn':result.correct?'correct':'incorrect'} aria-label="Challenge result"><h2 ref={resultHeading} tabIndex={-1}>{result.withdrawn?'Challenge withdrawn':result.correct?'That’s the one. MOT!':'Not this time. There’s always tomorrow.'}</h2><p>{result.withdrawn?'This version was withdrawn for a correction. Your attempt is preserved and excluded from your score; there is no second scored attempt today.':`The player is ${result.answer}. Your answer is locked in for today.`}</p>{result.fact&&<p className={styles.fact}>{result.fact}</p>}
+    {result&&<section className={styles.reveal} data-outcome={result.withdrawn?'withdrawn':result.correct?'correct':'incorrect'} aria-label="Challenge result"><h2 ref={resultHeading} tabIndex={-1}>{result.withdrawn?'Challenge withdrawn':result.correct?'That’s the one. MOT!':'Not this time. There’s always tomorrow.'}</h2><p>{result.withdrawn?'This version was withdrawn for a correction. Your attempt is preserved and excluded from your score; there is no second scored attempt today.':`The player is ${result.answer}. Your answer is locked in for today.`}</p>
      {!result.withdrawn&&<><div className={styles.shareButtons}><button onClick={()=>void share(false)}>Copy result <span>↗</span></button><button onClick={()=>void share(true)}>Share</button></div><p role="status" className={styles.notice}>{notice}</p><details className={styles.sharePreview}><summary>Your shareable result</summary><pre>{shareText}</pre></details></>}
      <details className={styles.sources}><summary>Verified career details & sources</summary><p>{result.attribution} Senior domestic league appearances and goals only; cups, Europe, playoffs and friendlies excluded. Leeds spells combined; roles normalised. Verification is source agreement, not an independent match-by-match audit.</p><ul>{result.sources.map(s=><li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a></li>)}</ul></details>
     </section>}

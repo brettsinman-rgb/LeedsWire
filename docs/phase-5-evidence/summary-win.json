@@ -1,0 +1,213 @@
+{
+  "notice": "SYNTHETIC TEST MATCH — not a real Leeds result or player performance. Local demonstration only.",
+  "schemaVersion": 1,
+  "revision": 1,
+  "matchId": "900001",
+  "synthetic": true,
+  "readyForReview": true,
+  "checkedAt": "2026-11-25T05:05:51.540Z",
+  "opposition": "Northbridge Athletic",
+  "competition": "Premier League · Test season",
+  "kickoff": "2026-11-18T15:00:00.000Z",
+  "homeAway": "home",
+  "result": {
+    "home": 2,
+    "away": 1,
+    "scope": "regular_time",
+    "regulation": null,
+    "penalties": null
+  },
+  "outcome": "win",
+  "decidedBy": "regular_time",
+  "goals": [
+    {
+      "id": "w1",
+      "key": "goal:home:1009::23′:first_half",
+      "kind": "goal",
+      "side": "home",
+      "player": {
+        "id": "1009",
+        "name": "Riley Demo 1001"
+      },
+      "related": null,
+      "period": "first_half",
+      "time": {
+        "minute": 23,
+        "added": 0,
+        "label": "23′"
+      }
+    },
+    {
+      "id": "w2",
+      "key": "penalty_goal:away:2009::61′:second_half",
+      "kind": "penalty_goal",
+      "side": "away",
+      "player": {
+        "id": "2009",
+        "name": "Riley Demo 2001"
+      },
+      "related": null,
+      "period": "second_half",
+      "time": {
+        "minute": 61,
+        "added": 0,
+        "label": "61′"
+      }
+    },
+    {
+      "id": "w3",
+      "key": "goal:home:1012::90+2′:second_half",
+      "kind": "goal",
+      "side": "home",
+      "player": {
+        "id": "1012",
+        "name": "Blake Example 1001"
+      },
+      "related": null,
+      "period": "second_half",
+      "time": {
+        "minute": 90,
+        "added": 2,
+        "label": "90+2′"
+      }
+    }
+  ],
+  "significantIncidents": [],
+  "substitutions": [
+    {
+      "id": "ws",
+      "key": "substitution:home:1008:1012:68′:second_half",
+      "kind": "substitution",
+      "side": "home",
+      "player": {
+        "id": "1008",
+        "name": "Casey Sample 1001"
+      },
+      "related": {
+        "id": "1012",
+        "name": "Blake Example 1001"
+      },
+      "period": "second_half",
+      "time": {
+        "minute": 68,
+        "added": 0,
+        "label": "68′"
+      }
+    }
+  ],
+  "keySubstitutions": [
+    {
+      "id": "ws",
+      "key": "substitution:home:1008:1012:68′:second_half",
+      "kind": "substitution",
+      "side": "home",
+      "player": {
+        "id": "1008",
+        "name": "Casey Sample 1001"
+      },
+      "related": {
+        "id": "1012",
+        "name": "Blake Example 1001"
+      },
+      "period": "second_half",
+      "time": {
+        "minute": 68,
+        "added": 0,
+        "label": "68′"
+      }
+    }
+  ],
+  "playerPerformances": [
+    {
+      "playerId": "1009",
+      "name": "Riley Demo 1001",
+      "goals": 1
+    },
+    {
+      "playerId": "1012",
+      "name": "Blake Example 1001",
+      "goals": 1
+    }
+  ],
+  "statistics": [
+    {
+      "key": "possession",
+      "label": "Possession",
+      "unit": "percent",
+      "home": 58,
+      "away": 42
+    },
+    {
+      "key": "shots",
+      "label": "Shots",
+      "unit": "count",
+      "home": 14,
+      "away": 9
+    },
+    {
+      "key": "shots_on_target",
+      "label": "Shots on target",
+      "unit": "count",
+      "home": 6,
+      "away": 3
+    },
+    {
+      "key": "corners",
+      "label": "Corners",
+      "unit": "count",
+      "home": 7,
+      "away": 4
+    },
+    {
+      "key": "xg",
+      "label": "Expected goals",
+      "unit": "ratio",
+      "home": 1.84,
+      "away": 0.95
+    }
+  ],
+  "leaguePosition": {
+    "position": 3,
+    "points": 20,
+    "asOf": "2026-11-25T05:05:51.540Z",
+    "claim": "Position in this verified snapshot only; no inferred movement or qualification implications."
+  },
+  "talkingPoints": [
+    {
+      "type": "result",
+      "fact": "Leeds United 2–1 Northbridge Athletic",
+      "basis": "confirmed result"
+    },
+    {
+      "type": "comparison",
+      "metric": "possession",
+      "home": 58,
+      "away": 42,
+      "basis": "reported full-match statistic"
+    },
+    {
+      "type": "comparison",
+      "metric": "shots_on_target",
+      "home": 6,
+      "away": 3,
+      "basis": "reported full-match statistic"
+    },
+    {
+      "type": "comparison",
+      "metric": "xg",
+      "home": 1.84,
+      "away": 0.95,
+      "basis": "reported full-match statistic"
+    },
+    {
+      "type": "late_goal",
+      "player": "Blake Example 1001",
+      "side": "home",
+      "time": "90+2′",
+      "basis": "confirmed scoring event"
+    }
+  ],
+  "limitations": [
+    "No tactical, injury, atmosphere or performance-quality inference."
+  ]
+}

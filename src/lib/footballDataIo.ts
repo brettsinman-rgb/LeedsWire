@@ -71,7 +71,7 @@ class FootballDataError extends Error {
   }
 }
 
-async function footballDataRequest<T>(
+async function fetchFootballData<T>(
   path: string,
 ): Promise<{ data: T; meta: ResponseMeta }> {
   const apiKey = process.env.FOOTBALLDATA_IO_KEY;
@@ -99,6 +99,15 @@ async function footballDataRequest<T>(
   }
 
   return { data: payload.data, meta: payload.meta ?? {} };
+}
+
+// Default behaviour is unchanged. Phase 5's shared broker is opt-in and rights/quota gated.
+export async function footballDataRequest<T>(path:string,background=false):Promise<{data:T;meta:ResponseMeta}>{
+ if(process.env.LEEDSWIRE_MATCHDAY_MODE==='provider'){
+  const {sharedFootballRequest}=await import('./matchday/provider');
+  return sharedFootballRequest(path,()=>fetchFootballData<T>(path),background);
+ }
+ return fetchFootballData<T>(path);
 }
 
 function simplifyMatch(match: Match, includeScore: boolean) {

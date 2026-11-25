@@ -3,6 +3,7 @@ import { resolveDailyBriefStory } from "@/lib/dailyBriefClick";
 import { ArticleGrid } from "@/components/ArticleGrid";
 import { AdPlacementSet } from "@/components/AdPlacementSet";
 import { Hero } from "@/components/Hero";
+import Link from "next/link";
 import { PlayPromo } from "@/components/game/PlayPromo";
 import { MediaChannelNav } from "@/components/MediaChannelNav";
 import { PageShell } from "@/components/PageShell";
@@ -37,6 +38,7 @@ export default async function Home({ searchParams }: {
       />
       {heroStory ? <Hero article={heroStory} /> : null}
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
+        <Link href="/matchday" className="mb-5 flex min-h-11 items-center justify-between border-b border-white/15 py-3 text-sm font-semibold text-white">Matchday Centre <span className="text-xs text-slate-300">Fixtures, results & match details ↗</span></Link>
         <PlayPromo />
         <section id="latest" className="pb-10">
           <SectionHeader

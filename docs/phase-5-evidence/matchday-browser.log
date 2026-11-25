@@ -1,0 +1,44 @@
+
+> leedswire@0.1.0 test:e2e
+> node scripts/run-isolated-regression.mjs tests/e2e/matchday.spec.ts
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-4vBWCU
+
+added 383 packages in 3s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+
+Running 12 tests using 1 worker
+
+  ✓   1 [desktop] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (3.0s)
+  ✓   2 [desktop] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (1.6s)
+  ✓   3 [desktop] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (1.2s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   4 [desktop] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (1.3s)
+  ✓   5 [tablet] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (507ms)
+  ✓   6 [tablet] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (815ms)
+  ✓   7 [tablet] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (1.1s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓   8 [tablet] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (1.9s)
+  ✓   9 [mobile] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (448ms)
+  ✓  10 [mobile] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (787ms)
+  ✓  11 [mobile] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (1.1s)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  12 [mobile] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (992ms)
+
+  12 passed (19.8s)

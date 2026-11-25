@@ -1,0 +1,49 @@
+
+> leedswire@0.1.0 test:football
+> node --test tests/football/*.test.mjs
+
+▶ isolated PostgreSQL foundation, permissions, imports and corrections
+  ✔ additive migrations preserve all existing public objects and grants (2.169791ms)
+  ✔ 120 real observations and 120 synthetic players stay separately labelled and reimport is idempotent (447.021625ms)
+  ✔ all 28 tables and all functions deny anonymous/authenticated access; no public RPC added (39.998292ms)
+  ✔ unverified/expired retention, wrong dataset and synthetic promotion are rejected (3.009667ms)
+  ✔ names can collide; source IDs and per-player aliases cannot duplicate (1.381958ms)
+  ✔ statistics distinguish league/all-competition/unknown scopes and reject negatives and mismatched seasons (1.478666ms)
+  ✔ historical career/season ranges and a single primary position are enforced (0.609625ms)
+  ✔ fixture upsert is idempotent; rescheduling changes time without changing identity (12.587916ms)
+  ✔ stale/conflicting identity and absent mappings cannot overwrite last known good (7.655375ms)
+  ✔ cup rematches use separate provider identities; final ET and shootout scores remain separate (13.485958ms)
+  ✔ a second provider cannot silently duplicate an existing fixture or take over its result (4.498917ms)
+  ✔ events, lineups and stats reject nonparticipants and duplicate players (1.579ms)
+  ✔ requests fail closed with unknown quotas, consume atomically, retain a safety reserve and never reset automatically (2.133958ms)
+  ✔ jobs default disabled; leases prevent duplicate work and stale workers cannot finish jobs (2.665416ms)
+  ✔ synthetic full-match demonstration retains lineup/event/statistics/standings provenance and deduplicates (33.710625ms)
+  ✔ existing public object permissions remain unchanged after ingestion (0.929834ms)
+✔ isolated PostgreSQL foundation, permissions, imports and corrections (2628.20025ms)
+✔ historical seasons, century boundaries and calendar-year seasons retain explicit bounds (0.754875ms)
+✔ timestamps preserve UTC instants, reject timezone guesses and invalid dates (10.463167ms)
+✔ normaliser never invents score scope, zero goals, IDs, or exact kickoff times (0.344292ms)
+✔ freshness distinguishes missing/stale/future observations from recent success (0.072709ms)
+✔ game gate requires field-level verified rights, definitions and complete period statistics (0.335417ms)
+✔ challenge has three distinct believable names and one correct answer; blocks repeated/ambiguous aliases (0.826042ms)
+✔ review gate reconciles own goals without counting shootouts and suppresses unverified standings (0.333167ms)
+✔ ingestion is disabled by default and cannot send without an explicit budget reservation (0.113959ms)
+✔ bounded retries count every request and stop on authentication/quota failures (0.42725ms)
+✔ Retry-After is honoured and retries cannot exceed their request allocation (0.148958ms)
+✔ 104 unique completed Leeds careers have licensed evidence for every game field (1.382791ms)
+✔ mismatching totals, identity, displayed years, uncertain dates and missing statistics fail closed (9.180417ms)
+✔ all candidate exclusions are separate and cannot enter the playable release (4.203ms)
+✔ ten reproducible examples have three distinct plausible options and exactly one matching answer (21.326917ms)
+▶ real import is local only, repeatable, private and preserves existing Phase 3 observations
+  ✔ existing identities merge and prior unknown-scope evidence is retained (5.904208ms)
+  ✔ reimport does not duplicate facts or observations (296.720167ms)
+  ✔ existing anonymous and authenticated restrictions remain intact (1.67375ms)
+✔ real import is local only, repeatable, private and preserves existing Phase 3 observations (2370.249666ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2755.39

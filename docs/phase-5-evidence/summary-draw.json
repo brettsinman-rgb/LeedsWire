@@ -1,0 +1,160 @@
+{
+  "notice": "SYNTHETIC TEST MATCH — not a real Leeds result or player performance. Local demonstration only.",
+  "schemaVersion": 1,
+  "revision": 1,
+  "matchId": "900002",
+  "synthetic": true,
+  "readyForReview": true,
+  "checkedAt": "2026-11-25T05:05:51.540Z",
+  "opposition": "Riverside Rovers",
+  "competition": "Premier League · Test season",
+  "kickoff": "2026-11-11T15:00:00.000Z",
+  "homeAway": "away",
+  "result": {
+    "home": 1,
+    "away": 1,
+    "scope": "regular_time",
+    "regulation": null,
+    "penalties": null
+  },
+  "outcome": "draw",
+  "decidedBy": "regular_time",
+  "goals": [
+    {
+      "id": "d1",
+      "key": "goal:home:1009::12′:first_half",
+      "kind": "goal",
+      "side": "home",
+      "player": {
+        "id": "1009",
+        "name": "Riley Demo 1001"
+      },
+      "related": null,
+      "period": "first_half",
+      "time": {
+        "minute": 12,
+        "added": 0,
+        "label": "12′"
+      }
+    },
+    {
+      "id": "d2",
+      "key": "goal:away:2009::45+1′:first_half",
+      "kind": "goal",
+      "side": "away",
+      "player": {
+        "id": "2009",
+        "name": "Riley Demo 2001"
+      },
+      "related": null,
+      "period": "first_half",
+      "time": {
+        "minute": 45,
+        "added": 1,
+        "label": "45+1′"
+      }
+    }
+  ],
+  "significantIncidents": [
+    {
+      "id": "dr",
+      "key": "red_card:home:1004::79′:second_half",
+      "kind": "red_card",
+      "side": "home",
+      "player": {
+        "id": "1004",
+        "name": "Jordan Demo 1001"
+      },
+      "related": null,
+      "period": "second_half",
+      "time": {
+        "minute": 79,
+        "added": 0,
+        "label": "79′"
+      }
+    }
+  ],
+  "substitutions": [],
+  "keySubstitutions": [],
+  "playerPerformances": [
+    {
+      "playerId": "2009",
+      "name": "Riley Demo 2001",
+      "goals": 1
+    }
+  ],
+  "statistics": [
+    {
+      "key": "possession",
+      "label": "Possession",
+      "unit": "percent",
+      "home": 46,
+      "away": 54
+    },
+    {
+      "key": "shots",
+      "label": "Shots",
+      "unit": "count",
+      "home": 14,
+      "away": 9
+    },
+    {
+      "key": "shots_on_target",
+      "label": "Shots on target",
+      "unit": "count",
+      "home": 6,
+      "away": 3
+    },
+    {
+      "key": "corners",
+      "label": "Corners",
+      "unit": "count",
+      "home": 7,
+      "away": 4
+    },
+    {
+      "key": "xg",
+      "label": "Expected goals",
+      "unit": "ratio",
+      "home": 1.1,
+      "away": 0.95
+    }
+  ],
+  "leaguePosition": {
+    "position": 3,
+    "points": 20,
+    "asOf": "2026-11-25T05:05:51.540Z",
+    "claim": "Position in this verified snapshot only; no inferred movement or qualification implications."
+  },
+  "talkingPoints": [
+    {
+      "type": "result",
+      "fact": "Riverside Rovers 1–1 Leeds United",
+      "basis": "confirmed result"
+    },
+    {
+      "type": "comparison",
+      "metric": "possession",
+      "home": 46,
+      "away": 54,
+      "basis": "reported full-match statistic"
+    },
+    {
+      "type": "comparison",
+      "metric": "shots_on_target",
+      "home": 6,
+      "away": 3,
+      "basis": "reported full-match statistic"
+    },
+    {
+      "type": "comparison",
+      "metric": "xg",
+      "home": 1.1,
+      "away": 0.95,
+      "basis": "reported full-match statistic"
+    }
+  ],
+  "limitations": [
+    "No tactical, injury, atmosphere or performance-quality inference."
+  ]
+}

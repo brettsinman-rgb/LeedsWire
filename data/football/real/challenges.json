@@ -1,0 +1,656 @@
+{
+  "privateReviewOnly": true,
+  "licence": "CC-BY-SA-4.0",
+  "examples": [
+    {
+      "day": "2026-11-25",
+      "difficulty": "easy",
+      "correctId": "Q404518",
+      "options": [
+        {
+          "id": "Q111770",
+          "name": "Eddie Gray"
+        },
+        {
+          "id": "Q1811754",
+          "name": "Lee Chapman"
+        },
+        {
+          "id": "Q404518",
+          "name": "Mick Jones"
+        }
+      ],
+      "clues": {
+        "position": "FW",
+        "nationality": "England",
+        "years": [
+          1967,
+          1975
+        ],
+        "scope": "league",
+        "appearances": 220,
+        "goals": 77,
+        "asOf": null,
+        "positionLabel": "Forward",
+        "yearsText": "1967–1975"
+      },
+      "sourcePlayerIds": [
+        "Q404518",
+        "Q111770",
+        "Q1811754"
+      ],
+      "playerId": "Q404518",
+      "answer": "Mick Jones",
+      "fullName": "Michael David Jones",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Mick Jones (footballer, born 1945) — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1381998457",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q404518 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q404518",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-11-26",
+      "difficulty": "medium",
+      "correctId": "Q5743090",
+      "options": [
+        {
+          "id": "Q362448",
+          "name": "Willis Edwards"
+        },
+        {
+          "id": "Q5743090",
+          "name": "Jimmy Frew"
+        },
+        {
+          "id": "Q1970883",
+          "name": "Wilf Copping"
+        }
+      ],
+      "clues": {
+        "position": "DF",
+        "nationality": "Scotland",
+        "years": [
+          1920,
+          1924
+        ],
+        "scope": "league",
+        "appearances": 96,
+        "goals": 0,
+        "asOf": null,
+        "positionLabel": "Left-back",
+        "yearsText": "1920–1924"
+      },
+      "sourcePlayerIds": [
+        "Q5743090",
+        "Q1970883",
+        "Q362448"
+      ],
+      "playerId": "Q5743090",
+      "answer": "Jimmy Frew",
+      "fullName": "James Harty Frew",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Jimmy Frew (footballer, born 1892) — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1382998061",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q5743090 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q5743090",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-11-27",
+      "difficulty": "hard",
+      "correctId": "Q216614",
+      "options": [
+        {
+          "id": "Q216614",
+          "name": "Alan Smith"
+        },
+        {
+          "id": "Q1028220",
+          "name": "Michael Bridges"
+        },
+        {
+          "id": "Q1361652",
+          "name": "Jason Wilcox"
+        }
+      ],
+      "clues": {
+        "position": "FW",
+        "nationality": "England",
+        "years": [
+          1998,
+          2004
+        ],
+        "scope": "league",
+        "appearances": 172,
+        "goals": 38,
+        "asOf": null,
+        "positionLabel": "Forward",
+        "yearsText": "1998–2004"
+      },
+      "sourcePlayerIds": [
+        "Q216614",
+        "Q1028220",
+        "Q1361652"
+      ],
+      "playerId": "Q216614",
+      "answer": "Alan Smith",
+      "fullName": "Alan Smith",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Alan Smith (footballer, born 1980) — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1386948859",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q216614 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q216614",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-11-28",
+      "difficulty": "easy",
+      "correctId": "Q1120685",
+      "options": [
+        {
+          "id": "Q1077197",
+          "name": "Chris Fairclough"
+        },
+        {
+          "id": "Q1077851",
+          "name": "Chris Whyte"
+        },
+        {
+          "id": "Q1120685",
+          "name": "Trevor Cherry"
+        }
+      ],
+      "clues": {
+        "position": "DF",
+        "nationality": "England",
+        "years": [
+          1972,
+          1982
+        ],
+        "scope": "league",
+        "appearances": 399,
+        "goals": 24,
+        "asOf": null,
+        "positionLabel": "Left-back",
+        "yearsText": "1972–1982"
+      },
+      "sourcePlayerIds": [
+        "Q1120685",
+        "Q1077197",
+        "Q1077851"
+      ],
+      "playerId": "Q1120685",
+      "answer": "Trevor Cherry",
+      "fullName": "Trevor John Cherry",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Trevor Cherry — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1386551003",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q1120685 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q1120685",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-11-29",
+      "difficulty": "medium",
+      "correctId": "Q2703910",
+      "options": [
+        {
+          "id": "Q1361652",
+          "name": "Jason Wilcox"
+        },
+        {
+          "id": "Q2703910",
+          "name": "Brian Deane"
+        },
+        {
+          "id": "Q1028220",
+          "name": "Michael Bridges"
+        }
+      ],
+      "clues": {
+        "position": "FW",
+        "nationality": "England",
+        "years": [
+          1993,
+          2005
+        ],
+        "scope": "league",
+        "appearances": 169,
+        "goals": 38,
+        "asOf": null,
+        "positionLabel": "Forward",
+        "yearsText": "1993–1997; 2004–2005"
+      },
+      "sourcePlayerIds": [
+        "Q2703910",
+        "Q1028220",
+        "Q1361652"
+      ],
+      "playerId": "Q2703910",
+      "answer": "Brian Deane",
+      "fullName": "Brian Christopher Deane",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Brian Deane — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1381389702",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q2703910 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q2703910",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-11-30",
+      "difficulty": "hard",
+      "correctId": "Q17496370",
+      "options": [
+        {
+          "id": "Q17496370",
+          "name": "Lewis Cook"
+        },
+        {
+          "id": "Q20641319",
+          "name": "Kalvin Phillips"
+        },
+        {
+          "id": "Q769566",
+          "name": "Rodolph Austin"
+        }
+      ],
+      "clues": {
+        "position": "MF",
+        "nationality": "England",
+        "years": [
+          2014,
+          2016
+        ],
+        "scope": "league",
+        "appearances": 80,
+        "goals": 1,
+        "asOf": null,
+        "positionLabel": "Central midfielder",
+        "yearsText": "2014–2016"
+      },
+      "sourcePlayerIds": [
+        "Q17496370",
+        "Q20641319",
+        "Q769566"
+      ],
+      "playerId": "Q17496370",
+      "answer": "Lewis Cook",
+      "fullName": "Lewis John Cook",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Lewis Cook (footballer, born 1997) — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1385916646",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q17496370 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q17496370",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-01",
+      "difficulty": "easy",
+      "correctId": "Q680180",
+      "options": [
+        {
+          "id": "Q111770",
+          "name": "Eddie Gray"
+        },
+        {
+          "id": "Q680180",
+          "name": "Rod Wallace"
+        },
+        {
+          "id": "Q1028220",
+          "name": "Michael Bridges"
+        }
+      ],
+      "clues": {
+        "position": "FW",
+        "nationality": "England",
+        "years": [
+          1991,
+          1998
+        ],
+        "scope": "league",
+        "appearances": 212,
+        "goals": 53,
+        "asOf": null,
+        "positionLabel": "Striker",
+        "yearsText": "1991–1998"
+      },
+      "sourcePlayerIds": [
+        "Q680180",
+        "Q1028220",
+        "Q111770"
+      ],
+      "playerId": "Q680180",
+      "answer": "Rod Wallace",
+      "fullName": "Rodney Seymour Wallace",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Rod Wallace — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1385223494",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q680180 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q680180",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-02",
+      "difficulty": "medium",
+      "correctId": "Q769566",
+      "options": [
+        {
+          "id": "Q769566",
+          "name": "Rodolph Austin"
+        },
+        {
+          "id": "Q1370411",
+          "name": "Neil Kilkenny"
+        },
+        {
+          "id": "Q1632278",
+          "name": "Stephen McPhail"
+        }
+      ],
+      "clues": {
+        "position": "MF",
+        "nationality": "Jamaica",
+        "years": [
+          2012,
+          2015
+        ],
+        "scope": "league",
+        "appearances": 101,
+        "goals": 8,
+        "asOf": null,
+        "positionLabel": "Central midfielder",
+        "yearsText": "2012–2015"
+      },
+      "sourcePlayerIds": [
+        "Q769566",
+        "Q1370411",
+        "Q1632278"
+      ],
+      "playerId": "Q769566",
+      "answer": "Rodolph Austin",
+      "fullName": "Rodolph William Austin",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Rodolph Austin — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1385595126",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q769566 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q769566",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-03",
+      "difficulty": "hard",
+      "correctId": "Q2332381",
+      "options": [
+        {
+          "id": "Q1043454",
+          "name": "Carlton Palmer"
+        },
+        {
+          "id": "Q1632278",
+          "name": "Stephen McPhail"
+        },
+        {
+          "id": "Q2332381",
+          "name": "Eirik Bakke"
+        }
+      ],
+      "clues": {
+        "position": "MF",
+        "nationality": "Norway",
+        "years": [
+          1999,
+          2006
+        ],
+        "scope": "league",
+        "appearances": 143,
+        "goals": 8,
+        "asOf": null,
+        "positionLabel": "Midfielder",
+        "yearsText": "1999–2006"
+      },
+      "sourcePlayerIds": [
+        "Q2332381",
+        "Q1043454",
+        "Q1632278"
+      ],
+      "playerId": "Q2332381",
+      "answer": "Eirik Bakke",
+      "fullName": "Eirik Bakke",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Eirik Bakke — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1387243888",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q2332381 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q2332381",
+          "licence": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-04",
+      "difficulty": "easy",
+      "correctId": "Q1077197",
+      "options": [
+        {
+          "id": "Q1334680",
+          "name": "Mel Sterland"
+        },
+        {
+          "id": "Q1077197",
+          "name": "Chris Fairclough"
+        },
+        {
+          "id": "Q1077851",
+          "name": "Chris Whyte"
+        }
+      ],
+      "clues": {
+        "position": "DF",
+        "nationality": "England",
+        "years": [
+          1989,
+          1995
+        ],
+        "scope": "league",
+        "appearances": 192,
+        "goals": 21,
+        "asOf": null,
+        "positionLabel": "Centre-back",
+        "yearsText": "1989; 1989–1995"
+      },
+      "sourcePlayerIds": [
+        "Q1077197",
+        "Q1077851",
+        "Q1334680"
+      ],
+      "playerId": "Q1077197",
+      "answer": "Chris Fairclough",
+      "fullName": "Courtney Huw Fairclough",
+      "attribution": "Adapted from Wikipedia contributors (CC BY-SA 4.0) and Wikidata contributors (CC0).",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "title": "Chris Fairclough — Wikipedia contributors",
+          "url": "https://en.wikipedia.org/?oldid=1386996157",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Leeds players — nationality and Leeds position",
+          "url": "https://en.wikipedia.org/?oldid=1372337087",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Football biography statistical definition",
+          "url": "https://en.wikipedia.org/?oldid=1383292937",
+          "licence": "CC-BY-SA-4.0"
+        },
+        {
+          "title": "Q1077197 — Wikidata contributors",
+          "url": "https://www.wikidata.org/wiki/Q1077197",
+          "licence": "CC0-1.0"
+        }
+      ]
+    }
+  ]
+}

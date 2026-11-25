@@ -1,0 +1,115 @@
+{
+  "checkedOn": "2026-11-25",
+  "scope": "Read-only Free account capability inspection; not independent verification of match facts",
+  "diagnosticEndpointRequests": 10,
+  "usageChecks": 2,
+  "allDiagnosticResponses": "HTTP 200, success=true, plan=free",
+  "samples": [
+    {
+      "matchId": 740745801,
+      "starters": {
+        "home": 11,
+        "away": 11
+      },
+      "benchRows": {
+        "home": 9,
+        "away": 9
+      },
+      "eventCounts": {
+        "goal": 5,
+        "yellow_card": 4,
+        "penalty": 1,
+        "substitution": 18
+      },
+      "substitutionsWithOutgoingPlayer": 10,
+      "unusedBenchRowsMisclassifiedAsSubstitution": 8,
+      "substitutionsMissingNormalisedMinute": 18,
+      "goalsMissingNormalisedMinute": 1
+    },
+    {
+      "matchId": 1000023055,
+      "starters": {
+        "home": 11,
+        "away": 11
+      },
+      "benchRows": {
+        "home": 9,
+        "away": 9
+      },
+      "eventCounts": {
+        "yellow_card": 5,
+        "goal": 1,
+        "substitution": 18
+      },
+      "substitutionsWithOutgoingPlayer": 10,
+      "unusedBenchRowsMisclassifiedAsSubstitution": 8,
+      "substitutionsMissingNormalisedMinute": 18,
+      "goalsMissingNormalisedMinute": 0
+    }
+  ],
+  "squad": {
+    "unfilteredPlayerSeasonRows": 53,
+    "season103535League15PlayerSeasonRows": 27,
+    "seasonsInUnfilteredResponse": [
+      20252026,
+      20262027
+    ],
+    "currentRegistrationVerified": false
+  },
+  "matchStatisticGroups": [
+    "xg",
+    "shots",
+    "shots_on_target",
+    "shots_off_target",
+    "corners",
+    "offsides",
+    "cards",
+    "yellow_cards",
+    "red_cards",
+    "possession",
+    "attacks",
+    "dangerous_attacks",
+    "fouls",
+    "throwins",
+    "free_kicks",
+    "goal_kicks",
+    "penalties_won",
+    "penalty_goals",
+    "penalty_missed",
+    "half_time_goals",
+    "second_half_goals",
+    "xg_prematch"
+  ],
+  "playerStatistics": {
+    "profileSeasons": 5,
+    "availableGroups": [
+      "season_stat_id",
+      "league",
+      "season",
+      "team",
+      "position",
+      "appearances",
+      "minutes",
+      "goals",
+      "assists",
+      "goal_involvement",
+      "clean_sheets",
+      "goals_conceded",
+      "penalties",
+      "cards",
+      "rankings",
+      "last_match_timestamp",
+      "detailed_data"
+    ],
+    "appearancesTotalEqualsHomePlusAway": false,
+    "minutesTotalEqualsHomePlusAway": false,
+    "goalsTotalIsNull": true,
+    "lastMatchTimestampPresent": true
+  },
+  "rights": {
+    "newCommercialUse": "NOT VERIFIED",
+    "LongTermRawStorage": "NOT VERIFIED",
+    "providerFactsImportedIntoGame": 0,
+    "terms": "https://footballdata.io/terms"
+  }
+}

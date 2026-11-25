@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Australia/Brisbane",
+  "baseCommit": "c85f1df",
+  "branch": "phase-3b/real-player-data",
+  "node": "24.22.3",
+  "checks": {
+    "footballTests": {
+      "pass": 35,
+      "fail": 0
+    },
+    "pythonExtractionTests": {
+      "pass": 5,
+      "fail": 0
+    },
+    "productionBuild": "PASS",
+    "lint": "PASS",
+    "securityChecks": 51,
+    "databaseAndRestoreChecks": 335,
+    "productionSmokeChecks": 16,
+    "browserRegression": {
+      "pass": 84,
+      "expectedViewportSkips": 6
+    },
+    "adminIdentityRegression": {
+      "pass": 6,
+      "fail": 0
+    },
+    "offlineCardViewports": [
+      "1280x900",
+      "375x812"
+    ],
+    "databaseSnapshotReload": "PASS: 104 verified players",
+    "productionChanges": 0,
+    "schemaChanges": 0,
+    "newDependencies": 0,
+    "additionalExpenditureAUD": 0
+  },
+  "commands": [
+    "npm run test:football",
+    "python3 scripts/football/phase3b/test_extract.py",
+    "node scripts/football/phase3b/prepare.mjs --save-local /Users/brettinman/Desktop/Clubwire_Leeds/phase3b-local-data",
+    "node scripts/football/phase3b/check-cards.mjs",
+    "npm run test:stabilisation",
+    "node scripts/run-isolated-regression.mjs --identity",
+    "npm run lint"
+  ],
+  "localSnapshot": {
+    "players": 104,
+    "syntheticPlayers": 0,
+    "scope": "league",
+    "hostedWrites": 0,
+    "snapshot": {
+      "file": "/Users/brettinman/Desktop/Clubwire_Leeds/phase3b-local-data/football.tar.gz",
+      "sha256": "c92bcf13cd352adca7c03832519656a04a5b95fbf635fcce223696cd78ad693b",
+      "restoreVerifiedPlayers": 104
+    }
+  },
+  "sha256": {
+    "data/football/real/README.md": "308a74fdde2413ddcbb764e14d731ab780dfb372cf15ea90567f4d861aa36be4",
+    "data/football/real/challenges.json": "986367b68b4d2a3abb2f63cd2f93e6a2d9513e85bb90b1955e1a2a28663435a4",
+    "data/football/real/corroboration.rq": "3efdbcc864bf3a9bb8a1478917e4eb9d11ed41a7979f865107862f148968c325",
+    "data/football/real/excluded.json": "d3dcbf2870cb17c2bf193eb2c91fe6f273c537e3ca04db4f4279e735047fe132",
+    "data/football/real/players.json": "e96a286c1c901c44762f773f9e7cee1327455313e243f22adebb460c8fd3edbe",
+    "data/football/real/source-checks.json": "b2e3a7fce4c56cf1ae5349efbd8cf169eea99c70a556637fce37b8b3eb98c0bb",
+    "docs/phase-3b-challenges.html": "bb51fbb3ce3942b3d5e1162d2f81b6c547ff34bfd250bc2ed93f0e21c25eda7a",
+    "scripts/football/phase3b/build_dataset.py": "065b02992653c86b244fa681ec18d6190ec265ba4936b9de590ada5f305d11b1",
+    "scripts/football/phase3b/check-cards.mjs": "a0936e27af727c26ea4925bd9d17a2db574bf809261e1ae664e193442fcb3ac2",
+    "scripts/football/phase3b/collect.py": "e7fac066126988ea5ebdede8fa8854c6b83a9ff3d62e17f247294d544d2f7fc3",
+    "scripts/football/phase3b/extract.py": "5c201e6f8c4e36cb4bbac5f0fc87bbd68c21e3297bf6435b7885b7a4409ad694",
+    "scripts/football/phase3b/prepare.mjs": "89a03af3a0db222351e4f546e33997641c36200c1cf073c8eb132e3fbb1b6340",
+    "scripts/football/phase3b/real-players.mjs": "02c87fbff86a5b781d076706452589fee8b6c738489144edcb9d4727ec156e1d",
+    "scripts/football/phase3b/render.mjs": "c4939f8aeaf51ebfee38a8fb6656f10497b710b37cee81bbc0e95336d7193fee",
+    "scripts/football/phase3b/test_extract.py": "eda93d2f5c70c45c822f5b79a0fc317c947163d46374c46a496bc8e043893b9a",
+    "tests/football/real-players.test.mjs": "259055a9d53de718bb92314755bb550a10dc91669fdb9c2635c9ce28febbf48b"
+  },
+  "logSha256": {
+    "football": "907e932e28e622c385b68bef29b007a1a37b7e783e07201c31c087e209bb36ea",
+    "regression": "74fe11f5210c9cf7dfd658f48bac3f3f511e6115557d0913364e4c232f015bc8",
+    "identity": "f1c835b59c44146747ca51248aeb56466169307f40274c10cdec02f6a23a28e2",
+    "lint": "0eb2fd6fb51b56d27447111ae1e5dda0a8c8c6659b52261c5c4c4efbdcfff236"
+  },
+  "limitations": [
+    "Source-checked Wikimedia agreement is not independent match-sheet auditing.",
+    "No verified current-player records.",
+    "Provider commercial reuse rights remain NOT VERIFIED.",
+    "No live production validation or deployment."
+  ]
+}

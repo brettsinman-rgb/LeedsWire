@@ -1,0 +1,21 @@
+{
+  "reviewedCandidates": 203,
+  "verifiedPlayers": 104,
+  "excluded": 99,
+  "currentPlayers": 0,
+  "footballNationalities": 15,
+  "seniorSpells": 113,
+  "startYearMinimum": 1920,
+  "endYearMaximum": 2023,
+  "broadPositions": {
+    "DF": 32,
+    "GK": 6,
+    "FW": 41,
+    "MF": 25
+  },
+  "nationalityChecks": {
+    "international-team-agreement": 78,
+    "explicit-list-nationality": 26
+  },
+  "sourceSnapshotSha256": "b2e3a7fce4c56cf1ae5349efbd8cf169eea99c70a556637fce37b8b3eb98c0bb"
+}

@@ -1,0 +1,807 @@
+{
+  "reviewedAt": "2026-11-25T02:52:30.236228+00:00",
+  "playable": false,
+  "records": [
+    {
+      "name": "Jim Baker",
+      "id": "Q5564436",
+      "sourceTitle": "Jim Baker (footballer)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Albert Duffield",
+      "id": "Q5625171",
+      "sourceTitle": "Bert Duffield",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Ernie Hart",
+      "id": "Q5393233",
+      "sourceTitle": "Ernie Hart (footballer, born 1902)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Harry Sherwin",
+      "id": "Q50136665",
+      "sourceTitle": "Harry Sherwin",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Percy Whipp",
+      "id": "Q6238993",
+      "sourceTitle": "Percy Whipp",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Joe Harris",
+      "id": "Q3157199",
+      "sourceTitle": "Jack Harris (footballer, born 1891)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Bill Menzies",
+      "id": "Q5984674",
+      "sourceTitle": "Bill Menzies",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "George Reed",
+      "id": "Q6065868",
+      "sourceTitle": "George Reed (footballer)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Tom Townsley",
+      "id": "Q6214487",
+      "sourceTitle": "Tom Townsley",
+      "reasons": [
+        "position-missing",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Bobby Turnbull",
+      "id": "Q1179211",
+      "sourceTitle": "Bobby Turnbull",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Harry Duggan",
+      "id": "Q5625237",
+      "sourceTitle": "Harry Duggan (footballer)",
+      "reasons": [
+        "nationality-ambiguous"
+      ]
+    },
+    {
+      "name": "Russell Wainscoat",
+      "id": null,
+      "sourceTitle": "Russell Wainscoat",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "Jock White",
+      "id": "Q3179906",
+      "sourceTitle": "Jock White",
+      "reasons": [
+        "position-missing",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Tom Cochrane",
+      "id": null,
+      "sourceTitle": "Tom Cochrane (footballer)",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "George Milburn",
+      "id": null,
+      "sourceTitle": "George Milburn",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "John Mahon",
+      "id": null,
+      "sourceTitle": "Johnny Mahon (footballer)",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "Arthur Hydes",
+      "id": null,
+      "sourceTitle": "Arthur Hydes",
+      "reasons": [
+        "ambiguous-career-years"
+      ]
+    },
+    {
+      "name": "Bert Sproston",
+      "id": null,
+      "sourceTitle": "Bert Sproston",
+      "reasons": [
+        "ambiguous-career-years"
+      ]
+    },
+    {
+      "name": "Ken Gadsby",
+      "id": null,
+      "sourceTitle": "Ken Gadsby",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "Bobby Browne",
+      "id": "Q4934824",
+      "sourceTitle": "Bobby Browne (footballer, born 1912)",
+      "reasons": [
+        "nationality-ambiguous"
+      ]
+    },
+    {
+      "name": "Jim Milburn",
+      "id": null,
+      "sourceTitle": "Jim Milburn",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "Tom Holley",
+      "id": null,
+      "sourceTitle": "Tom Holley",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "Jim Twomey",
+      "id": null,
+      "sourceTitle": "Jim Twomey",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "Davy Cochrane",
+      "id": "Q5610234",
+      "sourceTitle": "Davy Cochrane",
+      "reasons": [
+        "nationality-ambiguous"
+      ]
+    },
+    {
+      "name": "John Short",
+      "id": null,
+      "sourceTitle": "John Short (footballer)",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "Gerry Henry",
+      "id": "Q5552791",
+      "sourceTitle": "Gerry Henry",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Jimmy Dunn",
+      "id": "Q5625624",
+      "sourceTitle": "Jimmy Dunn (footballer, born 1922)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "John Charles",
+      "id": "Q312404",
+      "sourceTitle": "John Charles",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Jimmy McCabe",
+      "id": "Q5981028",
+      "sourceTitle": "Jimmy McCabe",
+      "reasons": [
+        "football-nationality-conflict",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Harry Searson",
+      "id": "Q3014889",
+      "sourceTitle": "Harry Searson",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Ray Iggleden",
+      "id": "Q5822240",
+      "sourceTitle": "Ray Iggleden",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Harold Williams",
+      "id": null,
+      "sourceTitle": "Harold Williams (footballer)",
+      "reasons": [
+        "no-complete-leeds-senior-spell"
+      ]
+    },
+    {
+      "name": "Eric Kerfoot",
+      "id": "Q5386878",
+      "sourceTitle": "Eric Kerfoot",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "John Scott",
+      "id": null,
+      "sourceTitle": "John Scott (footballer born 1928)",
+      "reasons": [
+        "no-footballer-infobox"
+      ]
+    },
+    {
+      "name": "Bobby Forrest",
+      "id": "Q5736400",
+      "sourceTitle": "Bobby Forrest",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Albert Nightingale",
+      "id": "Q4710901",
+      "sourceTitle": "Albert Nightingale",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Roy Wood",
+      "id": "Q6246427",
+      "sourceTitle": "Royden Wood",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Chris Crowe",
+      "id": "Q5106317",
+      "sourceTitle": "Chris Crowe (footballer)",
+      "reasons": [
+        "position-missing"
+      ]
+    },
+    {
+      "name": "Wilbur Cush",
+      "id": "Q970419",
+      "sourceTitle": "Wilbur Cush",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Freddie Goodwin",
+      "id": "Q4151523",
+      "sourceTitle": "Freddie Goodwin",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Albert Johanneson",
+      "id": "Q1049571",
+      "sourceTitle": "Albert Johanneson",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Paul Reaney",
+      "id": "Q949203",
+      "sourceTitle": "Paul Reaney",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Peter Lorimer",
+      "id": "Q463985",
+      "sourceTitle": "Peter Lorimer",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Johnny Giles",
+      "id": "Q444329",
+      "sourceTitle": "Johnny Giles",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Mick Bates",
+      "id": "Q32630",
+      "sourceTitle": "Mick Bates (English footballer)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "David Harvey",
+      "id": "Q1174684",
+      "sourceTitle": "David Harvey (footballer)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Mike O'Grady",
+      "id": "Q6158075",
+      "sourceTitle": "Mike O'Grady",
+      "reasons": [
+        "full-name-not-established"
+      ]
+    },
+    {
+      "name": "Joe Jordan",
+      "id": "Q353506",
+      "sourceTitle": "Joe Jordan",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Gordon McQueen",
+      "id": "Q950967",
+      "sourceTitle": "Gordon McQueen",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Carl Harris",
+      "id": "Q2596210",
+      "sourceTitle": "Carl Harris",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Gwyn Thomas",
+      "id": "Q5623802",
+      "sourceTitle": "Gwyn Thomas (footballer)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Ray Hankin",
+      "id": "Q7297582",
+      "sourceTitle": "Ray Hankin",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Tony Currie",
+      "id": "Q1179456",
+      "sourceTitle": "Tony Currie (footballer)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Paul Hart",
+      "id": "Q1853913",
+      "sourceTitle": "Paul Hart",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "John Lukic",
+      "id": "Q165998",
+      "sourceTitle": "John Lukic",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Martin Dickinson",
+      "id": "Q98289541",
+      "sourceTitle": "Martin Dickinson",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "John Pearson",
+      "id": "Q6252384",
+      "sourceTitle": "John Pearson (footballer, born 1963)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "David Batty",
+      "id": "Q362555",
+      "sourceTitle": "David Batty",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Bobby Davison",
+      "id": "Q429407",
+      "sourceTitle": "Bobby Davison",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Gary Kelly",
+      "id": "Q455972",
+      "sourceTitle": "Gary Kelly (footballer, born 1974)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Tony Dorigo",
+      "id": "Q173824",
+      "sourceTitle": "Tony Dorigo",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Eric Cantona",
+      "id": "Q170328",
+      "sourceTitle": "Eric Cantona",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Tony Yeboah",
+      "id": "Q379603",
+      "sourceTitle": "Tony Yeboah",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Paul Robinson",
+      "id": "Q215824",
+      "sourceTitle": "Paul Robinson (footballer, born 1979)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Paul Butler",
+      "id": "Q8991466",
+      "sourceTitle": "Paul Butler (footballer, born 1972)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Danny Pugh",
+      "id": "Q280300",
+      "sourceTitle": "Danny Pugh",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Manuel Rui Marques",
+      "id": "Q724232",
+      "sourceTitle": "Rui Marques",
+      "reasons": [
+        "nationality-ambiguous"
+      ]
+    },
+    {
+      "name": "Jonathan Douglas",
+      "id": "Q742372",
+      "sourceTitle": "Jonathan Douglas",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Jonathan Howson",
+      "id": "Q969450",
+      "sourceTitle": "Jonny Howson",
+      "reasons": [
+        "current-player-statistics-stale-or-undated",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Jermaine Beckford",
+      "id": "Q442472",
+      "sourceTitle": "Jermaine Beckford",
+      "reasons": [
+        "nationality-ambiguous",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Casper Ankergren",
+      "id": "Q606258",
+      "sourceTitle": "Casper Ankergren",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Bradley Johnson",
+      "id": "Q2699673",
+      "sourceTitle": "Bradley Johnson",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Luciano Becchio",
+      "id": "Q983415",
+      "sourceTitle": "Luciano Becchio",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Aidan White",
+      "id": "Q404098",
+      "sourceTitle": "Aidy White",
+      "reasons": [
+        "nationality-ambiguous"
+      ]
+    },
+    {
+      "name": "Tom Lees",
+      "id": "Q2757007",
+      "sourceTitle": "Tom Lees",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Ross McCormack",
+      "id": "Q570098",
+      "sourceTitle": "Ross McCormack",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Sam Byram",
+      "id": "Q5591335",
+      "sourceTitle": "Sam Byram",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Alex Mowatt",
+      "id": "Q15058162",
+      "sourceTitle": "Alex Mowatt",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Luke Murphy",
+      "id": "Q10462037",
+      "sourceTitle": "Luke Murphy (English footballer)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Marco Silvestri",
+      "id": "Q6757717",
+      "sourceTitle": "Marco Silvestri",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Gaetano Berardi",
+      "id": "Q549640",
+      "sourceTitle": "Gaetano Berardi",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Liam Cooper",
+      "id": "Q771494",
+      "sourceTitle": "Liam Cooper",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Stuart Dallas",
+      "id": "Q3976225",
+      "sourceTitle": "Stuart Dallas",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Kemar Roofe",
+      "id": "Q6386855",
+      "sourceTitle": "Kemar Roofe",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Pablo Hernández",
+      "id": "Q277533",
+      "sourceTitle": "Pablo Hernández (footballer, born 1985)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Luke Ayling",
+      "id": "Q10502548",
+      "sourceTitle": "Luke Ayling",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Pontus Jansson",
+      "id": "Q1355390",
+      "sourceTitle": "Pontus Jansson",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Ezgjan Alioski",
+      "id": "Q15936571",
+      "sourceTitle": "Ezgjan Alioski",
+      "reasons": [
+        "position-missing",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Mateusz Klich",
+      "id": "Q1094286",
+      "sourceTitle": "Mateusz Klich",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Jack Harrison",
+      "id": "Q22087109",
+      "sourceTitle": "Jack Harrison (footballer, born 1996)",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Patrick Bamford",
+      "id": "Q326181",
+      "sourceTitle": "Patrick Bamford",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Illan Meslier",
+      "id": "Q56249966",
+      "sourceTitle": "Illan Meslier",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Pascal Struijk",
+      "id": "Q78218410",
+      "sourceTitle": "Pascal Struijk",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Daniel James",
+      "id": "Q30689579",
+      "sourceTitle": "Daniel James (footballer)",
+      "reasons": [
+        "current-player-statistics-stale-or-undated",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Junior Firpo",
+      "id": "Q48568974",
+      "sourceTitle": "Junior Firpo",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Wilfried Gnonto",
+      "id": "Q100792975",
+      "sourceTitle": "Wilfried Gnonto",
+      "reasons": [
+        "current-player-statistics-stale-or-undated",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Joël Piroe",
+      "id": "Q28532244",
+      "sourceTitle": "Joël Piroe",
+      "reasons": [
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Ethan Ampadu",
+      "id": "Q26250324",
+      "sourceTitle": "Ethan Ampadu",
+      "reasons": [
+        "current-player-statistics-stale-or-undated",
+        "league-totals-or-spells-not-corroborated"
+      ]
+    },
+    {
+      "name": "Joe Rodon",
+      "id": "Q47658470",
+      "sourceTitle": "Joe Rodon",
+      "reasons": [
+        "current-player-statistics-stale-or-undated"
+      ]
+    }
+  ]
+}

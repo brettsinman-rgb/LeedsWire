@@ -1,0 +1,26 @@
+[
+  {
+    "viewport": "desktop",
+    "width": 1280,
+    "height": 900,
+    "cards": 10,
+    "buttons": 30,
+    "correctAnswers": 10,
+    "overflow": false,
+    "interactions": "PASS",
+    "networkRequests": 0,
+    "pageErrors": 0
+  },
+  {
+    "viewport": "mobile",
+    "width": 375,
+    "height": 812,
+    "cards": 10,
+    "buttons": 30,
+    "correctAnswers": 10,
+    "overflow": false,
+    "interactions": "PASS",
+    "networkRequests": 0,
+    "pageErrors": 0
+  }
+]

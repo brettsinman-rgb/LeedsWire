@@ -1,0 +1,209 @@
+[
+  {
+    "path": "/teams/193/matches?league_id=15&from=2026-10-01&to=2026-11-25&limit=10",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:28:32.988Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 103,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "team",
+      "matches"
+    ]
+  },
+  {
+    "path": "/teams/193/players?limit=100",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:28:34.555Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 104,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "team",
+      "players"
+    ]
+  },
+  {
+    "path": "/matches/740745801",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:29:49.806Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 105,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "match_id",
+      "match_date",
+      "date_unix",
+      "status",
+      "status_localized",
+      "minute",
+      "round_id",
+      "game_week",
+      "league",
+      "season",
+      "home_team",
+      "away_team",
+      "score",
+      "stats",
+      "odds",
+      "probabilities",
+      "lineups",
+      "bench",
+      "head_to_head",
+      "xg",
+      "form",
+      "venue",
+      "last_updated",
+      "winner_text"
+    ]
+  },
+  {
+    "path": "/matches/740745801/events",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:29:51.271Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 106,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "match",
+      "events"
+    ]
+  },
+  {
+    "path": "/matches/740745801/stats",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:29:52.619Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 107,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "match",
+      "stats",
+      "venue"
+    ]
+  },
+  {
+    "path": "/teams/193/players?season_id=103535&league_id=15&limit=100",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:29:54.190Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 108,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "team",
+      "players"
+    ]
+  },
+  {
+    "path": "/matches/1000023055",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:31:06.788Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 109,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "match_id",
+      "match_date",
+      "date_unix",
+      "status",
+      "status_localized",
+      "minute",
+      "round_id",
+      "game_week",
+      "league",
+      "season",
+      "home_team",
+      "away_team",
+      "score",
+      "stats",
+      "odds",
+      "probabilities",
+      "lineups",
+      "bench",
+      "head_to_head",
+      "xg",
+      "form",
+      "venue",
+      "last_updated",
+      "winner_text"
+    ]
+  },
+  {
+    "path": "/matches/1000023055/events",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:31:08.158Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 110,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "match",
+      "events"
+    ]
+  },
+  {
+    "path": "/players/8906",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:31:09.738Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 111,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "player_id",
+      "player_name",
+      "first_name",
+      "last_name",
+      "known_name",
+      "seo_slug",
+      "nationality",
+      "date_of_birth",
+      "age",
+      "height_cm",
+      "weight_kg",
+      "position",
+      "player_image",
+      "season_stats"
+    ]
+  },
+  {
+    "path": "/players/8906/stats?season_id=103535&league_id=15",
+    "httpStatus": 200,
+    "success": true,
+    "checkedAt": "2026-11-25T02:31:11.143Z",
+    "meta": {
+      "plan": "free",
+      "requests_used": 112,
+      "requests_limit": 2000
+    },
+    "topLevelKeys": [
+      "player",
+      "stats"
+    ]
+  }
+]

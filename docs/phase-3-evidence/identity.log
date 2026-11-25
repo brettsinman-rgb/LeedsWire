@@ -1,0 +1,19 @@
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-SBIm9y
+
+added 383 packages in 3s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: 'Leeds United Official',
+[WebServer]   ingestionType: 'html',
+[WebServer]   reason: 'HTML ingestion is not implemented for the official Leeds United site.'
+[WebServer] }
+
+Running 6 tests using 1 worker
+
+  ✓  1 [desktop] › tests/e2e/admin-identity.spec.ts:5:5 › Supabase identity with MFA opens advertising controls without a legacy password (989ms)
+  ✓  2 [desktop] › tests/e2e/admin-identity.spec.ts:22:5 › login attempts are throttled before further password checks (2.1s)
+  ✓  3 [tablet] › tests/e2e/admin-identity.spec.ts:5:5 › Supabase identity with MFA opens advertising controls without a legacy password (609ms)
+  ✓  4 [tablet] › tests/e2e/admin-identity.spec.ts:22:5 › login attempts are throttled before further password checks (2.2s)
+  ✓  5 [mobile] › tests/e2e/admin-identity.spec.ts:5:5 › Supabase identity with MFA opens advertising controls without a legacy password (619ms)
+  ✓  6 [mobile] › tests/e2e/admin-identity.spec.ts:22:5 › login attempts are throttled before further password checks (2.0s)
+
+  6 passed (12.8s)

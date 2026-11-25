@@ -1,0 +1,39 @@
+> leedswire@0.1.0 test:football
+> node --test tests/football/*.test.mjs
+
+▶ isolated PostgreSQL foundation, permissions, imports and corrections
+  ✔ additive migrations preserve all existing public objects and grants (1.807209ms)
+  ✔ 120 real observations and 120 synthetic players stay separately labelled and reimport is idempotent (373.389083ms)
+  ✔ all 28 tables and all functions deny anonymous/authenticated access; no public RPC added (37.325583ms)
+  ✔ unverified/expired retention, wrong dataset and synthetic promotion are rejected (2.842083ms)
+  ✔ names can collide; source IDs and per-player aliases cannot duplicate (1.324208ms)
+  ✔ statistics distinguish league/all-competition/unknown scopes and reject negatives and mismatched seasons (1.417959ms)
+  ✔ historical career/season ranges and a single primary position are enforced (0.561041ms)
+  ✔ fixture upsert is idempotent; rescheduling changes time without changing identity (11.281875ms)
+  ✔ stale/conflicting identity and absent mappings cannot overwrite last known good (7.834875ms)
+  ✔ cup rematches use separate provider identities; final ET and shootout scores remain separate (14.101459ms)
+  ✔ a second provider cannot silently duplicate an existing fixture or take over its result (4.191958ms)
+  ✔ events, lineups and stats reject nonparticipants and duplicate players (1.476875ms)
+  ✔ requests fail closed with unknown quotas, consume atomically, retain a safety reserve and never reset automatically (2.000666ms)
+  ✔ jobs default disabled; leases prevent duplicate work and stale workers cannot finish jobs (2.418416ms)
+  ✔ synthetic full-match demonstration retains lineup/event/statistics/standings provenance and deduplicates (24.007583ms)
+  ✔ existing public object permissions remain unchanged after ingestion (0.711208ms)
+✔ isolated PostgreSQL foundation, permissions, imports and corrections (1928.194583ms)
+✔ historical seasons, century boundaries and calendar-year seasons retain explicit bounds (1.612208ms)
+✔ timestamps preserve UTC instants, reject timezone guesses and invalid dates (28.567959ms)
+✔ normaliser never invents score scope, zero goals, IDs, or exact kickoff times (0.868917ms)
+✔ freshness distinguishes missing/stale/future observations from recent success (0.073791ms)
+✔ game gate requires field-level verified rights, definitions and complete period statistics (0.322583ms)
+✔ challenge has three distinct believable names and one correct answer; blocks repeated/ambiguous aliases (1.143041ms)
+✔ review gate reconciles own goals without counting shootouts and suppresses unverified standings (0.387708ms)
+✔ ingestion is disabled by default and cannot send without an explicit budget reservation (0.1305ms)
+✔ bounded retries count every request and stop on authentication/quota failures (0.642666ms)
+✔ Retry-After is honoured and retries cannot exceed their request allocation (0.191ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2027.877875

@@ -1,0 +1,62 @@
+{
+  "recordedAt": "2026-11-25T02:01:07.476232+00:00",
+  "assessmentDateBrisbane": "2026-11-25",
+  "branch": "phase-3/football-data-foundation",
+  "baseline": "e09453b714866437fe232c027f20be76e7e545eb",
+  "productionCommitOwnerReported": "6819282",
+  "node": "24.22.3",
+  "databaseEngine": "PostgreSQL 17.5 / PGlite 0.4.6",
+  "newPrivateTables": 28,
+  "cleanInstall": "PASS",
+  "typescript": "PASS",
+  "eslint": "PASS",
+  "productionBuild": "PASS",
+  "unitServiceSuites": "PASS",
+  "existingSecurityChecks": 51,
+  "existingSQLSecurityRecoveryChecks": 335,
+  "footballTests": {
+    "pass": 27,
+    "fail": 0,
+    "skip": 0
+  },
+  "productionSmokeChecks": 16,
+  "browserMain": {
+    "pass": 84,
+    "viewportExclusions": 6
+  },
+  "browserIdentity": {
+    "pass": 6
+  },
+  "existingRuntimeAndDependenciesUnchanged": "PASS",
+  "applicationNetworkDuringTests": "blocked or mocked",
+  "hostedDatabaseWrites": 0,
+  "deploymentPerformed": false,
+  "pushPerformed": false,
+  "additionalCostAUD": 0,
+  "realGameReadyPlayers": 0,
+  "dataCounts": "dataset-counts.json",
+  "credentialPatternScan": "PASS; new artifacts only, no production environment loaded",
+  "sourceArtifactSha256": {
+    "data/football/README.md": "3349aec618aed0f33a19d6520982134b955f957d4a261c52f73d404e867966c0",
+    "data/football/editorial-review.json": "a707197bbe5d60732377c726d9e39d2385f35d8f93f2504e90d05f27d325985a",
+    "data/football/wikidata-observations.json": "b09afb994c8ed06c596d77b1c707a9e15f174e29d767fc6cd0c4790d0714aa1b",
+    "package.json": "c5ba3564d93f5910e923fff3cfb57f9c161ac0c03ff1bb3287c4bda7af8c80bb",
+    "scripts/football/collect-wikidata.py": "3b585218fa31bbcc99075e163cb2a0a23cb8b729363ac6d0f25970ca45116b93",
+    "scripts/football/demo.mjs": "118aed737930549eb68f3d9e98739e7e7486652e2e6e5479d0a1721bf102c513",
+    "scripts/football/domain.mjs": "208fa08bd588a2feb64285780c3c9f6156fd27b8a2c55fa30dc0c69863be3f40",
+    "scripts/football/ingestion.mjs": "66cc7caeb652afb6d3813b0200d68fcf767675d7ae904c380e0b3067a4e33395",
+    "scripts/football/seed.mjs": "966d0b696944d85064d8a17d475b544ff5bb2dae225e741cf8e010c7076e3811",
+    "supabase/migrations/013_football_foundation.sql": "d07d404ba051258926b45c53775b23db9790a58d4f24c7d683d98436733fab82",
+    "supabase/migrations/014_football_ingestion.sql": "1ece911bb4cce32025851c0608f7332962aaa2b1ed42c6a36bc1624715971518",
+    "tests/football/database.test.mjs": "d5de65482240f530579562f2a9358d93547c7d32e9123f8303b50ab5971e070e",
+    "tests/football/domain.test.mjs": "4286613967921c9db2e4c884d414221742c1d4ecf8a9d1424486016dad0720fc"
+  },
+  "limits": [
+    "Local PostgreSQL does not verify hosted Supabase configuration",
+    "Existing application/runtime files were unchanged after the full isolated build; final football helper changes were retested separately",
+    "No account entitlement, complete game-ready archive or live provider payload verification"
+  ],
+  "authenticatedCommercialProviderCalls": 0,
+  "publicWikidataResearchPerformed": true,
+  "logFormatting": "ANSI colour codes, trailing whitespace and progress carriage returns removed; test outcomes unchanged"
+}

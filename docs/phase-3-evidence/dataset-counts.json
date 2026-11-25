@@ -1,0 +1,60 @@
+{
+  "localOnly": true,
+  "database": "Ephemeral PostgreSQL; discarded on exit",
+  "players": [
+    {
+      "verification": "disputed",
+      "count": 1
+    },
+    {
+      "verification": "observed",
+      "count": 119
+    },
+    {
+      "verification": "synthetic",
+      "count": 120
+    }
+  ],
+  "statistics": [
+    {
+      "verification": "observed",
+      "scope": "unknown",
+      "count": 117
+    },
+    {
+      "verification": "synthetic",
+      "scope": "all_competitions",
+      "count": 120
+    },
+    {
+      "verification": "synthetic",
+      "scope": "league",
+      "count": 120
+    }
+  ],
+  "careers": [
+    {
+      "verification": "observed",
+      "earliest": 1920,
+      "latest": 2026,
+      "spells": 127
+    },
+    {
+      "verification": "synthetic",
+      "earliest": 1919,
+      "latest": 2020,
+      "spells": 120
+    }
+  ],
+  "matchData": {
+    "synthetic_fixtures": 1,
+    "synthetic_lineup_rows": 24,
+    "synthetic_events": 5,
+    "synthetic_statistics": 2,
+    "synthetic_standings_rows": 2
+  },
+  "gameReadyRealPlayers": 0,
+  "verifiedRealMatches": 0,
+  "hostedWrites": 0,
+  "extraCostAUD": 0
+}

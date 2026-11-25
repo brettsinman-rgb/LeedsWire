@@ -1,0 +1,13 @@
+{
+  "reviewed_at": "2026-11-25",
+  "decisions": [
+    {
+      "entity": "Q5549290",
+      "claim": "Q5549290$4D2B3E24-4E64-4EA9-9E3B-778422FF3109",
+      "status": "disputed",
+      "reason": "The source assigns a Leeds United membership beginning in 1906, before the club's 1919 formation. Possible Leeds City confusion; no replacement fact inferred.",
+      "reference": "https://www.leedsunited.com/en/news/17th-october-1919-the-fall-and-rise-of-football-in-leeds",
+      "action": "Retain the CC0 source observation as disputed; exclude this entity's career and statistics from the normalised sample pending editorial verification."
+    }
+  ]
+}

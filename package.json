@@ -13,7 +13,9 @@
     "test:e2e:report": "playwright show-report",
     "test:build:isolated": "node scripts/run-isolated-regression.mjs --build",
     "test:stabilisation": "node scripts/run-isolated-regression.mjs --all",
-    "test:database": "node tests/database-security.test.mjs"
+    "test:database": "node tests/database-security.test.mjs",
+    "test:football": "node --test tests/football/*.test.mjs",
+    "demo:football": "node scripts/football/demo.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

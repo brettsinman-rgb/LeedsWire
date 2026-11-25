@@ -69,6 +69,7 @@ export function MatchdayCentre({matchId}:{matchId?:string}){
  const next=upcoming.find(r=>r.match.status==='scheduled'&&Date.parse(r.match.kickoff||'')>now),latest=results[0],selected=rows.find(r=>r.match.id===matchId);
  return <div className={`${styles.shell} ${matchdayFont.variable}`}><div className={styles.wrap}>
  <header className={styles.heading}><div><Image src="/images/favicon.png" alt="LeedsWire" width={34} height={34} unoptimized/><div><p>LeedsWire · Leeds United</p>{matchId?<Link href="/matchday">Matchday Centre</Link>:<h1>Matchday Centre</h1>}</div></div><Link href="/">All Leeds news ↗</Link></header>
+ <p className={styles.tableNote}><Link href="/review">The LeedsWire Review · Post-match Aussie banter ↗</Link></p>
  <nav className={styles.sectionNav} aria-label="Matchday sections">{[['overview','Overview'],['fixtures','Fixtures'],['results','Results'],['league-table','League Table']].map(([id,label])=><a key={id} href={`${matchId?'/matchday':''}#${id}`} onClick={()=>setActive(id)} aria-current={!matchId&&active===id?'location':undefined}>{label}</a>)}</nav>
  {data?.mode==='demo'&&<p className={styles.demo} role="note"><strong>SYNTHETIC TEST MATCHES</strong><span>Local demo · invented opponents, results, performances and standings.</span></p>}
  {error&&<p className={styles.warning} role="alert" aria-label="Matchday error">{error} {data?'Previously loaded data may be out of date.':''}<button onClick={()=>void load()}>Retry</button></p>}

@@ -18,7 +18,8 @@
     "test:stabilisation": "node scripts/run-isolated-regression.mjs --all",
     "test:database": "node tests/database-security.test.mjs",
     "test:football": "node --test tests/football/*.test.mjs",
-    "demo:football": "node scripts/football/demo.mjs"
+    "demo:football": "node scripts/football/demo.mjs",
+    "test:reviews": "node --test tests/reviews/*.test.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

@@ -42,6 +42,7 @@ export function MatchdaySummaries(){
  const ready=Boolean(row?.confirmed&&!row.issue&&summary?.schemaVersion===1&&summary.matchId===row.match.id&&summary.revision===row.revision&&summary.readyForReview);
  return <div className={`${styles.shell} ${matchdayFont.variable}`}><div className={styles.wrap}>
   <header className={styles.heading}><div><Image src="/images/favicon.png" width={30} height={30} alt="LeedsWire" unoptimized/><div><p>LEEDSWIRE · ADMIN</p><h1>Match summaries</h1></div></div><Link href="/matchday">Matchday Centre ↗</Link></header>
+  <p className={styles.adminIntro}><Link href="/admin/matchday/reviews">Open review studio ↗</Link></p>
   <p className={styles.adminIntro}>Read-only match briefs for The LeedsWire Review. Stored facts update automatically; no scripts or videos are published here.</p>
   {rows?.some(r=>r.match.synthetic)&&<p className={styles.demo} role="note"><strong>LOCAL DEMO · SYNTHETIC TEST MATCHES</strong><span>These invented matches and performances are for local testing only.</span></p>}
   {error&&<p className={styles.warning} role="alert" aria-label="Summary error">{error} <Link href="/admin/login">Sign in</Link></p>}

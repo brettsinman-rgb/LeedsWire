@@ -1,0 +1,33 @@
+
+> leedswire@0.1.0 test:matchday
+> node --test tests/matchday/*.test.mjs
+
+✔ win, draw and loss summaries use reconciled facts and no inferred tactical claims (2.923125ms)
+✔ stoppage time, invalid sentinel, own goal, duplicate penalty, unused bench and overturned goals (0.490333ms)
+✔ unknown fields, missing values, conflicts and unsupported statuses fail closed (1.551667ms)
+✔ partial starting XI never appears as a confirmed eleven (0.177208ms)
+✔ postponed, abandoned, extra time and shootout scores remain separate (0.337542ms)
+✔ standings require complete, coherent, fresh rows and matching season (2.588958ms)
+✔ durable confirmation, idempotence, correction audit, stale/conflicting revisions and private permissions (2718.135083ms)
+✔ jobs are leased; concurrent calls, provider failure and retries are bounded and observable (946.778333ms)
+✔ worker imports fixtures, detailed events and standings using the same pipeline without network (738.738292ms)
+(node:75402) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/brettinman/Desktop/Clubwire_Leeds/leedswire-phase6b/src/lib/matchday/display.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/brettinman/Desktop/Clubwire_Leeds/leedswire-phase6b/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ quota reservations count failures, protect notification reserve, deduplicate and block unlicensed use (691.45675ms)
+✔ localised kickoff handles London DST, Brisbane and date-only fixtures without changing stored time (40.920916ms)
+✔ no league implications without a known finish time; shared lineup identities are rejected (0.729583ms)
+✔ schedule pagination is bounded and an elapsed batch stops before another provider call (640.065834ms)
+✔ future completed matches cannot produce a ready review; key substitutes are evidenced by later goals (0.483708ms)
+✔ Matchday reuses an existing Phase 3 fixture identity instead of creating a duplicate (798.22875ms)
+✔ distant fixtures use weekly checks and approach kickoff gradually to limit request usage (0.4635ms)
+✔ 20-team demo standings, form, movement and next opponents are coherent and match the existing Leeds fixtures (0.496ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6688.06975

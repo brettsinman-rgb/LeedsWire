@@ -27,11 +27,11 @@ test('public reviews show linked verified facts, disclosure, reverse chronology 
  await capture(page,`review-${width}`);
  }
  const data=await(await page.request.get('/api/reviews')).json() as PublicReviews;expect(data.reviews.map(r=>r.id)).toEqual(['900001','900002']);expect(JSON.stringify(data)).not.toContain('DEMONSTRATION SCRIPT');
- await page.getByRole('button',{name:/A point and plenty to say/}).click();await expect(page.getByRole('region',{name:'Featured match review'}).getByRole('heading',{name:'A point and plenty to say.'})).toBeVisible();await expect(page.getByRole('link',{name:'Full match details & statistics ↗'})).toHaveAttribute('href','/matchday/900002');
+ await expect(page.getByRole('region',{name:'Review archive'}).getByRole('button')).toHaveCount(1);await page.getByRole('button',{name:/A point and plenty to say/}).click();await expect(page.getByRole('region',{name:'Featured match review'}).getByRole('heading',{name:'A point and plenty to say.'})).toBeVisible();await expect(page.getByRole('link',{name:'Full match details & statistics ↗'})).toHaveAttribute('href','/matchday/900002');
 });
 test('season filtering handles multiple seasons and empty or unavailable archives',async({page})=>{
  const data=await(await page.request.get('/api/reviews')).json() as PublicReviews;data.reviews[1].match.kickoff='2025-11-12T15:00:00Z';data.reviews[1].match.season={...data.reviews[1].match.season,id:'older-demo',label:'2025/26'};
- await page.route('**/api/reviews',r=>r.fulfill({json:data}));await page.goto('/review');await page.getByLabel('Season',{exact:true}).selectOption('older-demo');await expect(page.getByRole('region',{name:'Review archive'}).getByRole('button')).toHaveCount(1);await expect(page.getByRole('heading',{name:'A point and plenty to say.',exact:true}).first()).toBeVisible();
+ await page.route('**/api/reviews',r=>r.fulfill({json:data}));await page.goto('/review');await page.getByLabel('Season',{exact:true}).selectOption('older-demo');await expect(page.getByRole('region',{name:'Review archive'}).getByRole('button')).toHaveCount(0);await expect(page.getByRole('heading',{name:'A point and plenty to say.',exact:true}).first()).toBeVisible();
  data.reviews=[];await page.reload();await expect(page.getByRole('heading',{name:'The next verdict is on its way.'})).toBeVisible();await page.unroute('**/api/reviews');await page.route('**/api/reviews',r=>r.fulfill({status:503,json:{error:'Unavailable'}}));await page.reload();await expect(page.getByRole('alert',{name:'Review error'})).toContainText('temporarily unavailable');
 });
 test('private studio requires authentication and rejects cross-site, malformed, oversized and stale writes',async({page})=>{
@@ -65,5 +65,5 @@ test('presenter configuration, corrected-match warning and session expiry preser
 test('public embeds load only on request and the archive refreshes when publication changes',async({page})=>{
  const data=await(await page.request.get('/api/reviews')).json() as PublicReviews;data.reviews[0].content={...data.reviews[0].content,demoVideo:false,videoId:'AbCdEf_12-3'};let youtubeRequests=0;page.on('request',r=>{if(new URL(r.url()).hostname==='www.youtube-nocookie.com')youtubeRequests++;});
  await page.route('**/api/reviews',r=>r.fulfill({json:data}));await page.clock.install();await page.goto('/review');await expect(page.getByRole('button',{name:'Load review video',exact:true})).toBeVisible();expect(youtubeRequests).toBe(0);await page.getByRole('button',{name:'Load review video',exact:true}).click();await expect(page.locator('iframe')).toHaveAttribute('src',/youtube-nocookie\.com\/embed\/AbCdEf_12-3\?autoplay=0/);expect(youtubeRequests).toBe(1);
- data.reviews.shift();await page.clock.runFor(61000);await expect(page.getByRole('region',{name:'Review archive'}).getByRole('button')).toHaveCount(1);await expect(page.locator('iframe')).toHaveCount(0);await page.clock.resume();
+ data.reviews.shift();await page.clock.runFor(61000);await expect(page.getByRole('region',{name:'Review archive'}).getByRole('button')).toHaveCount(0);await expect(page.locator('iframe')).toHaveCount(0);await page.clock.resume();
 });

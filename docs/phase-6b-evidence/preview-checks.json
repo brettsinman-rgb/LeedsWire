@@ -1,0 +1,26 @@
+{
+  "/review": {
+    "status": 200
+  },
+  "/api/reviews": {
+    "status": 200,
+    "mode": "demo",
+    "publishedReviews": 2,
+    "allSynthetic": true,
+    "noPrivateScripts": true
+  },
+  "/admin/matchday/reviews": {
+    "status": 307,
+    "redirect": "/admin/login"
+  },
+  "/api/admin/reviews": {
+    "status": 401,
+    "redirect": null
+  },
+  "/matchday": {
+    "status": 200
+  },
+  "/play/guess-the-player": {
+    "status": 200
+  }
+}

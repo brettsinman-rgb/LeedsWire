@@ -10,6 +10,7 @@ import { event } from "@/lib/analytics";
 const navItems = [
   { label: "Premier League News", href: "/premier-league-news" },
   { label: "Media", href: "/media" },
+  { label: "Play", href: "/play" },
 ];
 
 export function Header() {
@@ -171,9 +172,9 @@ export function Header() {
           </span>
         </Link>
         <nav className="flex w-full flex-col items-center gap-2 whitespace-nowrap border-t border-black/[0.08] pt-1.5 sm:pt-2 lg:w-auto lg:border-t-0 lg:pt-0 xl:flex-row xl:gap-4">
-          <div className="flex max-w-full items-center justify-center gap-2 min-[375px]:gap-5 sm:gap-6 lg:gap-4">
+          <div className="flex max-w-full items-center justify-center gap-2 min-[375px]:gap-3 sm:gap-6 lg:gap-4">
             {navItems.map((item) => {
-              const isActive = !item.href.includes("#") && pathname === item.href;
+              const isActive = pathname === item.href || (item.href === "/play" && pathname.startsWith("/play/"));
 
               return (
                 <span key={item.href} className="flex shrink-0 items-center gap-4">

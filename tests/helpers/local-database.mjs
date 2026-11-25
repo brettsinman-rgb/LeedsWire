@@ -1,8 +1,10 @@
 import { PGlite } from '@electric-sql/pglite';
 import { pgcrypto } from '@electric-sql/pglite/contrib/pgcrypto';
 import { readdir, readFile } from 'node:fs/promises';
-export async function localDatabase(maxMigration = 12) {
-  const db = new PGlite({ extensions: { pgcrypto } });
+export async function localDatabase(maxMigration = 12, dataDir) {
+  const db = new PGlite({ dataDir, extensions: { pgcrypto } });
+  // Explicit local game review may retain its database across process restarts.
+  if(dataDir && (await db.query("select to_regclass('games.state') present")).rows[0].present) return db;
   // Minimal managed Supabase boundaries. The application migrations are unchanged.
   await db.exec(`set timezone='UTC'; create role anon; create role authenticated; create role service_role bypassrls;
     create schema auth; create schema storage;

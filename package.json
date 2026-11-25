@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dev:game": "node scripts/game/review.mjs",
+    "test:game": "node --test tests/game/*.test.mjs",
     "prebuild": "node scripts/validate-ad-assets.mjs",
     "build": "next build",
     "start": "next start",

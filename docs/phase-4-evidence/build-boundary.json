@@ -1,0 +1,12 @@
+{
+  "browserChunksChecked": 20,
+  "rawPlayerRecordsInBrowser": 0,
+  "catalogueHashInBrowser": false,
+  "serverOnlyCatalogueTraces": [
+    "api/play/daily",
+    "api/play/answer",
+    "api/cron/games",
+    "api/admin/games"
+  ],
+  "pass": true
+}

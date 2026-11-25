@@ -1,0 +1,9 @@
+{
+  "consecutiveDays": 100,
+  "retryRuns": 100,
+  "activeDailyChallenges": 100,
+  "duplicatePublications": 0,
+  "immutableHistory": true,
+  "withdrawnVersionsPreserved": true,
+  "anonymousAccess": "DENIED"
+}

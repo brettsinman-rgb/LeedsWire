@@ -26,6 +26,7 @@ const env = {
   PATH: process.env.PATH, HOME: process.env.HOME, TMPDIR: process.env.TMPDIR || tmpdir(),
   VERCEL: "1", TZ: "UTC", CI: "1", NEXT_TELEMETRY_DISABLED: "1", LEEDSWIRE_ISOLATED_TEST: "1",
   LEEDSWIRE_ADMIN_PASSWORD: "e2e-admin", CRON_SECRET: "isolated-cron-only",
+  LEEDSWIRE_GAME_STORE: "local", LEEDSWIRE_GAME_LOCAL_DIR: path.join(destination, ".game-db"),
   SUPABASE_URL: "https://fixture.invalid", SUPABASE_SERVICE_ROLE_KEY: "isolated-not-a-key",
   YOUTUBE_API_KEY: "isolated-not-a-key", FOOTBALLDATA_IO_KEY: "", API_FOOTBALL_KEY: "",
   LEEDSWIRE_PUSH_ENABLED: "false", LEEDSWIRE_FULLTIME_PUSH_ENABLED: "false",

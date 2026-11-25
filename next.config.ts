@@ -49,6 +49,13 @@ const html5CreativeContentSecurityPolicy = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  serverExternalPackages: ["@electric-sql/pglite"],
+  outputFileTracingIncludes: {
+    "/api/play/*": ["./data/football/real/*.json"],
+    "/api/cron/games": ["./data/football/real/*.json"],
+    "/api/admin/games": ["./data/football/real/*.json"],
+    "/admin/games": ["./data/football/real/excluded.json"],
+  },
   turbopack: {
     root: __dirname,
   },

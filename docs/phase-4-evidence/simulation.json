@@ -1,0 +1,719 @@
+{
+  "days": 400,
+  "first100Unique": 100,
+  "first104Unique": 104,
+  "minimumRepeatGap": 91,
+  "difficulties": {
+    "easy": 134,
+    "medium": 133,
+    "hard": 133
+  },
+  "answerPositions": [
+    138,
+    128,
+    134
+  ],
+  "failures": 0,
+  "first100": [
+    {
+      "day": "2026-11-25",
+      "number": 1,
+      "difficulty": "easy",
+      "player": "Eddie Gray",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-11-26",
+      "number": 2,
+      "difficulty": "medium",
+      "player": "Andy Ritchie",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-11-27",
+      "number": 3,
+      "difficulty": "hard",
+      "player": "Neil Kilkenny",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-11-28",
+      "number": 4,
+      "difficulty": "easy",
+      "player": "Paul Madeley",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-11-29",
+      "number": 5,
+      "difficulty": "medium",
+      "player": "Mark Viduka",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-11-30",
+      "number": 6,
+      "difficulty": "hard",
+      "player": "Jim Storrie",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-01",
+      "number": 7,
+      "difficulty": "easy",
+      "player": "Jack Charlton",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-02",
+      "number": 8,
+      "difficulty": "medium",
+      "player": "Frazer Richardson",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-12-03",
+      "number": 9,
+      "difficulty": "hard",
+      "player": "Rio Ferdinand",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-04",
+      "number": 10,
+      "difficulty": "easy",
+      "player": "Terry Cooper",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-05",
+      "number": 11,
+      "difficulty": "medium",
+      "player": "Danny Mills",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-06",
+      "number": 12,
+      "difficulty": "hard",
+      "player": "Carl Shutt",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-07",
+      "number": 13,
+      "difficulty": "easy",
+      "player": "Trevor Cherry",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-08",
+      "number": 14,
+      "difficulty": "medium",
+      "player": "Glynn Snodin",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-09",
+      "number": 15,
+      "difficulty": "hard",
+      "player": "Rod Belfitt",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-10",
+      "number": 16,
+      "difficulty": "easy",
+      "player": "Frank Gray",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-12-11",
+      "number": 17,
+      "difficulty": "medium",
+      "player": "Billy Down",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-12",
+      "number": 18,
+      "difficulty": "hard",
+      "player": "Jimmy Frew",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-13",
+      "number": 19,
+      "difficulty": "easy",
+      "player": "Allan Clarke",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-12-14",
+      "number": 20,
+      "difficulty": "medium",
+      "player": "Rodolph Austin",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-15",
+      "number": 21,
+      "difficulty": "hard",
+      "player": "Terry Connor",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-16",
+      "number": 22,
+      "difficulty": "easy",
+      "player": "Gary Sprake",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-17",
+      "number": 23,
+      "difficulty": "medium",
+      "player": "Jack Swann",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-12-18",
+      "number": 24,
+      "difficulty": "hard",
+      "player": "Gordon Hodgson",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-19",
+      "number": 25,
+      "difficulty": "easy",
+      "player": "Billy Bremner",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-20",
+      "number": 26,
+      "difficulty": "medium",
+      "player": "Jonathan Woodgate",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-12-21",
+      "number": 27,
+      "difficulty": "hard",
+      "player": "Micky Adams",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-12-22",
+      "number": 28,
+      "difficulty": "easy",
+      "player": "Norman Hunter",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-23",
+      "number": 29,
+      "difficulty": "medium",
+      "player": "Rodrigo Moreno",
+      "answerPosition": 3
+    },
+    {
+      "day": "2026-12-24",
+      "number": 30,
+      "difficulty": "hard",
+      "player": "Stephen McPhail",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-25",
+      "number": 31,
+      "difficulty": "easy",
+      "player": "Chris Wood",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-26",
+      "number": 32,
+      "difficulty": "medium",
+      "player": "David Wetherall",
+      "answerPosition": 2
+    },
+    {
+      "day": "2026-12-27",
+      "number": 33,
+      "difficulty": "hard",
+      "player": "Mel Sterland",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-28",
+      "number": 34,
+      "difficulty": "easy",
+      "player": "Harry Kewell",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-29",
+      "number": 35,
+      "difficulty": "medium",
+      "player": "Jason Wilcox",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-30",
+      "number": 36,
+      "difficulty": "hard",
+      "player": "Neil Sullivan",
+      "answerPosition": 1
+    },
+    {
+      "day": "2026-12-31",
+      "number": 37,
+      "difficulty": "easy",
+      "player": "Jack Milburn",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-01",
+      "number": 38,
+      "difficulty": "medium",
+      "player": "Eirik Bakke",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-02",
+      "number": 39,
+      "difficulty": "hard",
+      "player": "Dominic Matteo",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-03",
+      "number": 40,
+      "difficulty": "easy",
+      "player": "Willie Bell",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-04",
+      "number": 41,
+      "difficulty": "medium",
+      "player": "Gary Speed",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-05",
+      "number": 42,
+      "difficulty": "hard",
+      "player": "Michael Bridges",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-06",
+      "number": 43,
+      "difficulty": "easy",
+      "player": "Wilf Copping",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-07",
+      "number": 44,
+      "difficulty": "medium",
+      "player": "Andrew Hughes",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-01-08",
+      "number": 45,
+      "difficulty": "hard",
+      "player": "David Rennie",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-09",
+      "number": 46,
+      "difficulty": "easy",
+      "player": "Matthew Kilgallon",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-01-10",
+      "number": 47,
+      "difficulty": "medium",
+      "player": "David Healy",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-11",
+      "number": 48,
+      "difficulty": "hard",
+      "player": "Alf-Inge Haaland",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-12",
+      "number": 49,
+      "difficulty": "easy",
+      "player": "Mick Jones",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-01-13",
+      "number": 50,
+      "difficulty": "medium",
+      "player": "Alan Smith",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-14",
+      "number": 51,
+      "difficulty": "hard",
+      "player": "Peter Haddock",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-15",
+      "number": 52,
+      "difficulty": "easy",
+      "player": "Gary Hamson",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-16",
+      "number": 53,
+      "difficulty": "medium",
+      "player": "Byron Stevenson",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-01-17",
+      "number": 54,
+      "difficulty": "hard",
+      "player": "Lewis Cook",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-18",
+      "number": 55,
+      "difficulty": "easy",
+      "player": "Carlton Palmer",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-19",
+      "number": 56,
+      "difficulty": "medium",
+      "player": "Len Browning",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-20",
+      "number": 57,
+      "difficulty": "hard",
+      "player": "Eric Stephenson",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-01-21",
+      "number": 58,
+      "difficulty": "easy",
+      "player": "Tom Mitchell",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-22",
+      "number": 59,
+      "difficulty": "medium",
+      "player": "Lucas Radebe",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-23",
+      "number": 60,
+      "difficulty": "hard",
+      "player": "Chris Whyte",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-01-24",
+      "number": 61,
+      "difficulty": "easy",
+      "player": "George Meek",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-25",
+      "number": 62,
+      "difficulty": "medium",
+      "player": "Jason Pearce",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-01-26",
+      "number": 63,
+      "difficulty": "hard",
+      "player": "Eddie Lewis",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-27",
+      "number": 64,
+      "difficulty": "easy",
+      "player": "Nigel Martyn",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-28",
+      "number": 65,
+      "difficulty": "medium",
+      "player": "Noel Peyton",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-29",
+      "number": 66,
+      "difficulty": "hard",
+      "player": "Max Gradel",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-01-30",
+      "number": 67,
+      "difficulty": "easy",
+      "player": "Mervyn Day",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-01-31",
+      "number": 68,
+      "difficulty": "medium",
+      "player": "Tom Jennings",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-01",
+      "number": 69,
+      "difficulty": "hard",
+      "player": "George Ainsley",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-02",
+      "number": 70,
+      "difficulty": "easy",
+      "player": "Ian Baird",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-03",
+      "number": 71,
+      "difficulty": "medium",
+      "player": "Neil Aspin",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-04",
+      "number": 72,
+      "difficulty": "hard",
+      "player": "Don Revie",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-05",
+      "number": 73,
+      "difficulty": "easy",
+      "player": "Billy Furness",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-06",
+      "number": 74,
+      "difficulty": "medium",
+      "player": "Terry Yorath",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-02-07",
+      "number": 75,
+      "difficulty": "hard",
+      "player": "Fabian Delph",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-08",
+      "number": 76,
+      "difficulty": "easy",
+      "player": "Willis Edwards",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-09",
+      "number": 77,
+      "difficulty": "medium",
+      "player": "Gordon Strachan",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-10",
+      "number": 78,
+      "difficulty": "hard",
+      "player": "Aaron Lennon",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-02-11",
+      "number": 79,
+      "difficulty": "easy",
+      "player": "Jimmy Greenhoff",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-12",
+      "number": 80,
+      "difficulty": "medium",
+      "player": "Arthur Graham",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-13",
+      "number": 81,
+      "difficulty": "hard",
+      "player": "Vinnie Jones",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-14",
+      "number": 82,
+      "difficulty": "easy",
+      "player": "Robert Snodgrass",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-15",
+      "number": 83,
+      "difficulty": "medium",
+      "player": "Charlie Taylor",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-16",
+      "number": 84,
+      "difficulty": "hard",
+      "player": "James Milner",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-17",
+      "number": 85,
+      "difficulty": "easy",
+      "player": "Raphinha",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-18",
+      "number": 86,
+      "difficulty": "medium",
+      "player": "John Sheridan",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-02-19",
+      "number": 87,
+      "difficulty": "hard",
+      "player": "Lee Chapman",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-20",
+      "number": 88,
+      "difficulty": "easy",
+      "player": "Ian Harte",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-02-21",
+      "number": 89,
+      "difficulty": "medium",
+      "player": "Brian Flynn",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-02-22",
+      "number": 90,
+      "difficulty": "hard",
+      "player": "Aubrey Powell",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-23",
+      "number": 91,
+      "difficulty": "easy",
+      "player": "Jackie Overfield",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-24",
+      "number": 92,
+      "difficulty": "medium",
+      "player": "Rod Wallace",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-02-25",
+      "number": 93,
+      "difficulty": "hard",
+      "player": "Jimmy Floyd Hasselbaink",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-26",
+      "number": 94,
+      "difficulty": "easy",
+      "player": "Jimmy Potts",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-02-27",
+      "number": 95,
+      "difficulty": "medium",
+      "player": "Charlie Keetley",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-02-28",
+      "number": 96,
+      "difficulty": "hard",
+      "player": "Robbie Fowler",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-03-01",
+      "number": 97,
+      "difficulty": "easy",
+      "player": "Tommy Burden",
+      "answerPosition": 3
+    },
+    {
+      "day": "2027-03-02",
+      "number": 98,
+      "difficulty": "medium",
+      "player": "Gary McAllister",
+      "answerPosition": 1
+    },
+    {
+      "day": "2027-03-03",
+      "number": 99,
+      "difficulty": "hard",
+      "player": "Brian Deane",
+      "answerPosition": 2
+    },
+    {
+      "day": "2027-03-04",
+      "number": 100,
+      "difficulty": "easy",
+      "player": "Chris Fairclough",
+      "answerPosition": 3
+    }
+  ]
+}

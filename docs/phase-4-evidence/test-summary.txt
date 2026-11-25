@@ -1,0 +1,46 @@
+completeRegression
+news-filter regression tests passed
+article-url regression tests passed
+ad-fallback priority tests passed
+ad breakpoint tests passed
+ad campaign status tests passed
+ad creatives tests passed
+ad settings Supabase tests passed
+admin auth tests passed
+news freshness tests passed
+fixture parser tests passed
+RSS date parsing and ordering tests passed
+RSS parser regression tests passed
+text entity decoding tests passed
+push foundation tests passed
+daily brief tests passed
+PWA install CTA tests passed
+media channel navigation tests passed
+daily brief click tests passed (mocked clients and tracking; no push sent)
+full-time tests passed (all providers, stores and deliveries mocked; no real push)
+full-time adapter tests passed (network fully mocked)
+daily brief service tests passed (53 fake recipients, pagination, concurrency, expiry, duplicate/race/disabled/dry-run; no network)
+Security boundary tests: 51 checks passed (no external network)
+Database security and isolated snapshot restore: 335 checks passed
+LeedsWire ad asset validation passed (10 configured, 20 available).
+✓ Compiled successfully in 2.5s
+Production smoke passed: 16 checks; external requests intercepted, no live analytics or notifications.
+  6 skipped
+  108 passed (2.4m)
+
+gameTests
+ℹ tests 12
+ℹ pass 12
+ℹ fail 0
+ℹ skipped 0
+
+footballTests
+ℹ tests 35
+ℹ pass 35
+ℹ fail 0
+ℹ skipped 0
+
+identityTests
+  6 passed (14.2s)
+
+lint

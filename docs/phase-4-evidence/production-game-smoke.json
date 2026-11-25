@@ -1,0 +1,10 @@
+{
+  "productionBuildGame": "PASS",
+  "serverScoring": "PASS",
+  "secureHttpOnlyCookie": "PASS",
+  "duplicateProtection": "PASS",
+  "reloadRecovery": "PASS",
+  "initialAnswerLeakage": false,
+  "pageErrors": 0,
+  "hostedRequests": 0
+}

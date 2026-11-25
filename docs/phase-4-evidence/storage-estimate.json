@@ -1,0 +1,10 @@
+{
+  "environment": "Local PGlite PostgreSQL; synthetic attempts only",
+  "sampleAttempts": 1000,
+  "tableAndIndexBytesBefore": 49152,
+  "tableAndIndexBytesAfter": 385024,
+  "incrementBytesPerAttempt": 335.872,
+  "retentionDays": 30,
+  "realHostedCostVerified": false,
+  "snapshotRestore": "PASS: 101 immutable challenge revisions and original attempts"
+}

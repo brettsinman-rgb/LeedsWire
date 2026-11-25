@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { type AdControlKey } from "@/config/adControls";
 import type { CampaignStatusGroup } from "@/config/adCampaignStatus";
@@ -146,6 +147,7 @@ export default async function AdminAdsPage() {
             <h1 className="mt-3 text-4xl font-semibold tracking-tight sm:text-5xl">
               Advertising Controls
             </h1>
+            <Link href="/admin/games" className="mt-3 inline-flex min-h-11 items-center text-sm font-bold text-[#ffdd00] underline underline-offset-4">Game management →</Link>
             <p className="mt-3 max-w-2xl text-sm leading-6 text-zinc-400">
               Live Phase 1.5 controls powered by Supabase. Toggle placements
               on or off without a Vercel redeploy.

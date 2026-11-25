@@ -1,14 +1,15 @@
 import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { resolve } from 'node:path';
 import { PGlite } from '@electric-sql/pglite';
 import { observation } from '../ingestion.mjs';
 import { stableId,seedSources } from '../seed.mjs';
 import { challengeCandidate,playerGaps } from '../domain.mjs';
 
-const root=new URL('../../../',import.meta.url);
 export async function loadRealPlayers() {
-  const dataset=JSON.parse(await readFile(new URL('data/football/real/players.json',root),'utf8'));
-  const bytes=await readFile(new URL('data/football/real/source-checks.json',root));
+  // Commands run from the repository root; also works inside Next's server bundles.
+  const dataset=JSON.parse(await readFile(resolve(process.cwd(),'data/football/real/players.json'),'utf8'));
+  const bytes=await readFile(resolve(process.cwd(),'data/football/real/source-checks.json'));
   if(createHash('sha256').update(bytes).digest('hex')!==dataset.sourceSnapshotSha256) throw Error('Source snapshot mismatch');
   const checked=JSON.parse(bytes);
   return validateRealPlayers(dataset,checked);

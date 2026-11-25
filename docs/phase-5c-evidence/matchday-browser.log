@@ -1,0 +1,71 @@
+
+> leedswire@0.1.0 test:e2e
+> node scripts/run-isolated-regression.mjs tests/e2e/matchday-premium.spec.ts tests/e2e/matchday-design.spec.ts tests/e2e/matchday-summary.spec.ts tests/e2e/matchday.spec.ts
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-5DD3WZ
+
+added 383 packages in 3s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+
+Running 39 tests using 1 worker
+
+  ✓   1 [desktop] › tests/e2e/matchday-design.spec.ts:16:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (2.7s)
+  ✓   2 [desktop] › tests/e2e/matchday-design.spec.ts:28:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (1.9s)
+  ✓   3 [desktop] › tests/e2e/matchday-design.spec.ts:38:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.2s)
+  ✓   4 [desktop] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (2.3s)
+  ✓   5 [desktop] › tests/e2e/matchday-premium.spec.ts:52:5 › missing movement, form and next opponents stay explicitly unavailable (349ms)
+  ✓   6 [desktop] › tests/e2e/matchday-premium.spec.ts:64:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (626ms)
+  ✓   7 [desktop] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (496ms)
+  ✓   8 [desktop] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (937ms)
+  ✓   9 [desktop] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (347ms)
+  ✓  10 [desktop] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (579ms)
+  ✓  11 [desktop] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (859ms)
+  ✓  12 [desktop] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (794ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  13 [desktop] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (2.1s)
+  ✓  14 [tablet] › tests/e2e/matchday-design.spec.ts:16:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (885ms)
+  ✓  15 [tablet] › tests/e2e/matchday-design.spec.ts:28:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (1.8s)
+  ✓  16 [tablet] › tests/e2e/matchday-design.spec.ts:38:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.2s)
+  ✓  17 [tablet] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (1.3s)
+  ✓  18 [tablet] › tests/e2e/matchday-premium.spec.ts:52:5 › missing movement, form and next opponents stay explicitly unavailable (620ms)
+  ✓  19 [tablet] › tests/e2e/matchday-premium.spec.ts:64:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (735ms)
+  ✓  20 [tablet] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (286ms)
+  ✓  21 [tablet] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (816ms)
+  ✓  22 [tablet] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (360ms)
+  ✓  23 [tablet] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (623ms)
+  ✓  24 [tablet] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (858ms)
+  ✓  25 [tablet] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (830ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  26 [tablet] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (2.0s)
+  ✓  27 [mobile] › tests/e2e/matchday-design.spec.ts:16:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (2.1s)
+  ✓  28 [mobile] › tests/e2e/matchday-design.spec.ts:28:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (1.5s)
+  ✓  29 [mobile] › tests/e2e/matchday-design.spec.ts:38:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.2s)
+  ✓  30 [mobile] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (2.6s)
+  ✓  31 [mobile] › tests/e2e/matchday-premium.spec.ts:52:5 › missing movement, form and next opponents stay explicitly unavailable (469ms)
+  ✓  32 [mobile] › tests/e2e/matchday-premium.spec.ts:64:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (720ms)
+  ✓  33 [mobile] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (280ms)
+  ✓  34 [mobile] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (661ms)
+  ✓  35 [mobile] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (349ms)
+  ✓  36 [mobile] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (503ms)
+  ✓  37 [mobile] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (759ms)
+  ✓  38 [mobile] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (734ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  39 [mobile] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (1.0s)
+
+  39 passed (45.0s)

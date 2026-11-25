@@ -1,0 +1,1010 @@
+{
+  "synthetic": true,
+  "season_id": 103535,
+  "complete": true,
+  "expectedTeams": 20,
+  "basis": "official",
+  "as_of": "2026-11-25T09:00:00.000Z",
+  "rows": [
+    {
+      "team_id": 193,
+      "name": "Leeds United",
+      "position": 1,
+      "played": 11,
+      "won": 7,
+      "drawn": 2,
+      "lost": 2,
+      "goals_for": 20,
+      "goals_against": 12,
+      "points": 23,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "W",
+          "opponent": "Glenhaven United",
+          "goals": 3,
+          "conceded": 1
+        },
+        {
+          "result": "W",
+          "opponent": "Farsley Borough",
+          "goals": 2,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Westhaven City",
+          "goals": 0,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Riverside Rovers",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "W",
+          "opponent": "Northbridge Athletic",
+          "goals": 2,
+          "conceded": 1
+        }
+      ],
+      "previousPosition": 1,
+      "nextOpponent": {
+        "id": "505",
+        "name": "Eastborough United"
+      }
+    },
+    {
+      "team_id": 508,
+      "name": "Ashford Vale",
+      "position": 2,
+      "played": 11,
+      "won": 6,
+      "drawn": 3,
+      "lost": 2,
+      "goals_for": 16,
+      "goals_against": 9,
+      "points": 21,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "W",
+          "opponent": "Kingsmere FC",
+          "goals": 3,
+          "conceded": 2
+        },
+        {
+          "result": "W",
+          "opponent": "Dalesford City",
+          "goals": 1,
+          "conceded": 0
+        },
+        {
+          "result": "W",
+          "opponent": "Bramley Wanderers",
+          "goals": 3,
+          "conceded": 0
+        },
+        {
+          "result": "D",
+          "opponent": "Pennine United",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Moorfield City",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 2,
+      "nextOpponent": {
+        "id": "516",
+        "name": "Ironbridge FC"
+      }
+    },
+    {
+      "team_id": 512,
+      "name": "Eastmere Rovers",
+      "position": 3,
+      "played": 11,
+      "won": 5,
+      "drawn": 4,
+      "lost": 2,
+      "goals_for": 15,
+      "goals_against": 10,
+      "points": 19,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "W",
+          "opponent": "Bramley Wanderers",
+          "goals": 2,
+          "conceded": 1
+        },
+        {
+          "result": "W",
+          "opponent": "Pennine United",
+          "goals": 3,
+          "conceded": 0
+        },
+        {
+          "result": "D",
+          "opponent": "Moorfield City",
+          "goals": 2,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Ironbridge FC",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Glenhaven United",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 3,
+      "nextOpponent": {
+        "id": "503",
+        "name": "Westhaven City"
+      }
+    },
+    {
+      "team_id": 506,
+      "name": "Southbank Town",
+      "position": 4,
+      "played": 11,
+      "won": 5,
+      "drawn": 3,
+      "lost": 3,
+      "goals_for": 16,
+      "goals_against": 15,
+      "points": 18,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "D",
+          "opponent": "Pennine United",
+          "goals": 0,
+          "conceded": 0
+        },
+        {
+          "result": "W",
+          "opponent": "Moorfield City",
+          "goals": 3,
+          "conceded": 2
+        },
+        {
+          "result": "L",
+          "opponent": "Ironbridge FC",
+          "goals": 1,
+          "conceded": 2
+        },
+        {
+          "result": "W",
+          "opponent": "Glenhaven United",
+          "goals": 1,
+          "conceded": 0
+        },
+        {
+          "result": "W",
+          "opponent": "Westhaven City",
+          "goals": 2,
+          "conceded": 1
+        }
+      ],
+      "previousPosition": 9,
+      "nextOpponent": {
+        "id": "501",
+        "name": "Northbridge Athletic"
+      }
+    },
+    {
+      "team_id": 518,
+      "name": "Moorfield City",
+      "position": 5,
+      "played": 11,
+      "won": 4,
+      "drawn": 5,
+      "lost": 2,
+      "goals_for": 16,
+      "goals_against": 12,
+      "points": 17,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "W",
+          "opponent": "Northbridge Athletic",
+          "goals": 3,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Southbank Town",
+          "goals": 2,
+          "conceded": 3
+        },
+        {
+          "result": "D",
+          "opponent": "Eastmere Rovers",
+          "goals": 2,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Calder Athletic",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Ashford Vale",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 5,
+      "nextOpponent": {
+        "id": "519",
+        "name": "Oakwell Rovers"
+      }
+    },
+    {
+      "team_id": 507,
+      "name": "Kingsmere FC",
+      "position": 6,
+      "played": 11,
+      "won": 5,
+      "drawn": 2,
+      "lost": 4,
+      "goals_for": 16,
+      "goals_against": 14,
+      "points": 17,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "L",
+          "opponent": "Ashford Vale",
+          "goals": 2,
+          "conceded": 3
+        },
+        {
+          "result": "W",
+          "opponent": "Oakwell Rovers",
+          "goals": 1,
+          "conceded": 0
+        },
+        {
+          "result": "W",
+          "opponent": "Lakeside Athletic",
+          "goals": 2,
+          "conceded": 0
+        },
+        {
+          "result": "W",
+          "opponent": "Harbour Town",
+          "goals": 3,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Farsley Borough",
+          "goals": 0,
+          "conceded": 2
+        }
+      ],
+      "previousPosition": 4,
+      "nextOpponent": {
+        "id": "504",
+        "name": "Riverside Rovers"
+      }
+    },
+    {
+      "team_id": 501,
+      "name": "Northbridge Athletic",
+      "position": 7,
+      "played": 11,
+      "won": 5,
+      "drawn": 1,
+      "lost": 5,
+      "goals_for": 17,
+      "goals_against": 17,
+      "points": 16,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "L",
+          "opponent": "Moorfield City",
+          "goals": 1,
+          "conceded": 3
+        },
+        {
+          "result": "W",
+          "opponent": "Ironbridge FC",
+          "goals": 2,
+          "conceded": 0
+        },
+        {
+          "result": "W",
+          "opponent": "Glenhaven United",
+          "goals": 2,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Westhaven City",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Leeds United",
+          "goals": 1,
+          "conceded": 2
+        }
+      ],
+      "previousPosition": 6,
+      "nextOpponent": {
+        "id": "506",
+        "name": "Southbank Town"
+      }
+    },
+    {
+      "team_id": 505,
+      "name": "Eastborough United",
+      "position": 8,
+      "played": 11,
+      "won": 4,
+      "drawn": 4,
+      "lost": 3,
+      "goals_for": 14,
+      "goals_against": 14,
+      "points": 16,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "D",
+          "opponent": "Oakwell Rovers",
+          "goals": 2,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Lakeside Athletic",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Harbour Town",
+          "goals": 0,
+          "conceded": 0
+        },
+        {
+          "result": "W",
+          "opponent": "Farsley Borough",
+          "goals": 3,
+          "conceded": 2
+        },
+        {
+          "result": "W",
+          "opponent": "Riverside Rovers",
+          "goals": 2,
+          "conceded": 1
+        }
+      ],
+      "previousPosition": 12,
+      "nextOpponent": {
+        "id": "193",
+        "name": "Leeds United"
+      }
+    },
+    {
+      "team_id": 504,
+      "name": "Riverside Rovers",
+      "position": 9,
+      "played": 11,
+      "won": 5,
+      "drawn": 1,
+      "lost": 5,
+      "goals_for": 13,
+      "goals_against": 14,
+      "points": 16,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "W",
+          "opponent": "Lakeside Athletic",
+          "goals": 2,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Harbour Town",
+          "goals": 0,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Farsley Borough",
+          "goals": 0,
+          "conceded": 3
+        },
+        {
+          "result": "D",
+          "opponent": "Leeds United",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Eastborough United",
+          "goals": 1,
+          "conceded": 2
+        }
+      ],
+      "previousPosition": 7,
+      "nextOpponent": {
+        "id": "507",
+        "name": "Kingsmere FC"
+      }
+    },
+    {
+      "team_id": 515,
+      "name": "Harbour Town",
+      "position": 10,
+      "played": 11,
+      "won": 4,
+      "drawn": 4,
+      "lost": 3,
+      "goals_for": 8,
+      "goals_against": 10,
+      "points": 16,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "W",
+          "opponent": "Farsley Borough",
+          "goals": 2,
+          "conceded": 1
+        },
+        {
+          "result": "W",
+          "opponent": "Riverside Rovers",
+          "goals": 1,
+          "conceded": 0
+        },
+        {
+          "result": "D",
+          "opponent": "Eastborough United",
+          "goals": 0,
+          "conceded": 0
+        },
+        {
+          "result": "L",
+          "opponent": "Kingsmere FC",
+          "goals": 1,
+          "conceded": 3
+        },
+        {
+          "result": "D",
+          "opponent": "Dalesford City",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 10,
+      "nextOpponent": {
+        "id": "509",
+        "name": "Bramley Wanderers"
+      }
+    },
+    {
+      "team_id": 503,
+      "name": "Westhaven City",
+      "position": 11,
+      "played": 11,
+      "won": 4,
+      "drawn": 3,
+      "lost": 4,
+      "goals_for": 13,
+      "goals_against": 12,
+      "points": 15,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "L",
+          "opponent": "Ironbridge FC",
+          "goals": 1,
+          "conceded": 3
+        },
+        {
+          "result": "W",
+          "opponent": "Glenhaven United",
+          "goals": 2,
+          "conceded": 0
+        },
+        {
+          "result": "W",
+          "opponent": "Leeds United",
+          "goals": 2,
+          "conceded": 0
+        },
+        {
+          "result": "D",
+          "opponent": "Northbridge Athletic",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Southbank Town",
+          "goals": 1,
+          "conceded": 2
+        }
+      ],
+      "previousPosition": 8,
+      "nextOpponent": {
+        "id": "512",
+        "name": "Eastmere Rovers"
+      }
+    },
+    {
+      "team_id": 509,
+      "name": "Bramley Wanderers",
+      "position": 12,
+      "played": 11,
+      "won": 4,
+      "drawn": 3,
+      "lost": 4,
+      "goals_for": 14,
+      "goals_against": 14,
+      "points": 15,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "L",
+          "opponent": "Eastmere Rovers",
+          "goals": 1,
+          "conceded": 2
+        },
+        {
+          "result": "W",
+          "opponent": "Calder Athletic",
+          "goals": 1,
+          "conceded": 0
+        },
+        {
+          "result": "L",
+          "opponent": "Ashford Vale",
+          "goals": 0,
+          "conceded": 3
+        },
+        {
+          "result": "D",
+          "opponent": "Oakwell Rovers",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Lakeside Athletic",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 11,
+      "nextOpponent": {
+        "id": "515",
+        "name": "Harbour Town"
+      }
+    },
+    {
+      "team_id": 511,
+      "name": "Dalesford City",
+      "position": 13,
+      "played": 11,
+      "won": 3,
+      "drawn": 4,
+      "lost": 4,
+      "goals_for": 12,
+      "goals_against": 12,
+      "points": 13,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "W",
+          "opponent": "Calder Athletic",
+          "goals": 2,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Ashford Vale",
+          "goals": 0,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Oakwell Rovers",
+          "goals": 2,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Lakeside Athletic",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Harbour Town",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 13,
+      "nextOpponent": {
+        "id": "513",
+        "name": "Farsley Borough"
+      }
+    },
+    {
+      "team_id": 516,
+      "name": "Ironbridge FC",
+      "position": 14,
+      "played": 11,
+      "won": 3,
+      "drawn": 4,
+      "lost": 4,
+      "goals_for": 15,
+      "goals_against": 16,
+      "points": 13,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "W",
+          "opponent": "Westhaven City",
+          "goals": 3,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Northbridge Athletic",
+          "goals": 0,
+          "conceded": 2
+        },
+        {
+          "result": "W",
+          "opponent": "Southbank Town",
+          "goals": 2,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Eastmere Rovers",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Calder Athletic",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 14,
+      "nextOpponent": {
+        "id": "508",
+        "name": "Ashford Vale"
+      }
+    },
+    {
+      "team_id": 513,
+      "name": "Farsley Borough",
+      "position": 15,
+      "played": 11,
+      "won": 3,
+      "drawn": 3,
+      "lost": 5,
+      "goals_for": 15,
+      "goals_against": 16,
+      "points": 12,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "L",
+          "opponent": "Harbour Town",
+          "goals": 1,
+          "conceded": 2
+        },
+        {
+          "result": "L",
+          "opponent": "Leeds United",
+          "goals": 1,
+          "conceded": 2
+        },
+        {
+          "result": "W",
+          "opponent": "Riverside Rovers",
+          "goals": 3,
+          "conceded": 0
+        },
+        {
+          "result": "L",
+          "opponent": "Eastborough United",
+          "goals": 2,
+          "conceded": 3
+        },
+        {
+          "result": "W",
+          "opponent": "Kingsmere FC",
+          "goals": 2,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 17,
+      "nextOpponent": {
+        "id": "511",
+        "name": "Dalesford City"
+      }
+    },
+    {
+      "team_id": 519,
+      "name": "Oakwell Rovers",
+      "position": 16,
+      "played": 11,
+      "won": 2,
+      "drawn": 6,
+      "lost": 3,
+      "goals_for": 14,
+      "goals_against": 16,
+      "points": 12,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "D",
+          "opponent": "Eastborough United",
+          "goals": 2,
+          "conceded": 2
+        },
+        {
+          "result": "L",
+          "opponent": "Kingsmere FC",
+          "goals": 0,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Dalesford City",
+          "goals": 2,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Bramley Wanderers",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "W",
+          "opponent": "Pennine United",
+          "goals": 3,
+          "conceded": 2
+        }
+      ],
+      "previousPosition": 18,
+      "nextOpponent": {
+        "id": "518",
+        "name": "Moorfield City"
+      }
+    },
+    {
+      "team_id": 520,
+      "name": "Pennine United",
+      "position": 17,
+      "played": 11,
+      "won": 2,
+      "drawn": 5,
+      "lost": 4,
+      "goals_for": 12,
+      "goals_against": 18,
+      "points": 11,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "D",
+          "opponent": "Southbank Town",
+          "goals": 0,
+          "conceded": 0
+        },
+        {
+          "result": "L",
+          "opponent": "Eastmere Rovers",
+          "goals": 0,
+          "conceded": 3
+        },
+        {
+          "result": "D",
+          "opponent": "Calder Athletic",
+          "goals": 2,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Ashford Vale",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Oakwell Rovers",
+          "goals": 2,
+          "conceded": 3
+        }
+      ],
+      "previousPosition": 15,
+      "nextOpponent": {
+        "id": "517",
+        "name": "Lakeside Athletic"
+      }
+    },
+    {
+      "team_id": 510,
+      "name": "Calder Athletic",
+      "position": 18,
+      "played": 11,
+      "won": 2,
+      "drawn": 4,
+      "lost": 5,
+      "goals_for": 10,
+      "goals_against": 11,
+      "points": 10,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "L",
+          "opponent": "Dalesford City",
+          "goals": 1,
+          "conceded": 2
+        },
+        {
+          "result": "L",
+          "opponent": "Bramley Wanderers",
+          "goals": 0,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Pennine United",
+          "goals": 2,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Moorfield City",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Ironbridge FC",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 16,
+      "nextOpponent": {
+        "id": "514",
+        "name": "Glenhaven United"
+      }
+    },
+    {
+      "team_id": 517,
+      "name": "Lakeside Athletic",
+      "position": 19,
+      "played": 11,
+      "won": 1,
+      "drawn": 6,
+      "lost": 4,
+      "goals_for": 10,
+      "goals_against": 14,
+      "points": 9,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "L",
+          "opponent": "Riverside Rovers",
+          "goals": 1,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Eastborough United",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "L",
+          "opponent": "Kingsmere FC",
+          "goals": 0,
+          "conceded": 2
+        },
+        {
+          "result": "D",
+          "opponent": "Dalesford City",
+          "goals": 1,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Bramley Wanderers",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 19,
+      "nextOpponent": {
+        "id": "520",
+        "name": "Pennine United"
+      }
+    },
+    {
+      "team_id": 514,
+      "name": "Glenhaven United",
+      "position": 20,
+      "played": 11,
+      "won": 1,
+      "drawn": 3,
+      "lost": 7,
+      "goals_for": 8,
+      "goals_against": 18,
+      "points": 6,
+      "adjustment": 0,
+      "form": [
+        {
+          "result": "L",
+          "opponent": "Leeds United",
+          "goals": 1,
+          "conceded": 3
+        },
+        {
+          "result": "L",
+          "opponent": "Westhaven City",
+          "goals": 0,
+          "conceded": 2
+        },
+        {
+          "result": "L",
+          "opponent": "Northbridge Athletic",
+          "goals": 1,
+          "conceded": 2
+        },
+        {
+          "result": "L",
+          "opponent": "Southbank Town",
+          "goals": 0,
+          "conceded": 1
+        },
+        {
+          "result": "D",
+          "opponent": "Eastmere Rovers",
+          "goals": 0,
+          "conceded": 0
+        }
+      ],
+      "previousPosition": 20,
+      "nextOpponent": {
+        "id": "510",
+        "name": "Calder Athletic"
+      }
+    }
+  ]
+}

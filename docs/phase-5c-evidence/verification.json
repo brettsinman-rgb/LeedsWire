@@ -1,0 +1,134 @@
+{
+  "date": "25 November 2026",
+  "timezone": "Australia/Brisbane",
+  "baseline": "88a3df8",
+  "branch": "phase-5c/premium-matchday",
+  "preview": "http://localhost:3305/matchday",
+  "productionChanged": false,
+  "additionalExpenditureAUD": 0,
+  "sourceChecks": [
+    {
+      "file": "scripts/matchday/demo-league.mjs",
+      "sha256": "0800214a1fa7cf31c7ced7a117c3e318313025513fc9906a9a59a917863bb722",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "scripts/matchday/fixtures.mjs",
+      "sha256": "ced9fa98d8fb16322acb282a5293eda531fbaa9b7a70069f8a30ce5112bc140b",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "scripts/matchday/local-store.mjs",
+      "sha256": "da7414b735e4eb980ce5b6b86b23d779cc555f0ef0407d25b4917330978a3bfb",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/components/matchday/MatchdayCentre.tsx",
+      "sha256": "fd1c592ccf7a725aa5d81dc7801fd0b87d7ab207d22b2f65ee108d4b23323f4d",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/components/matchday/MatchdaySummaries.tsx",
+      "sha256": "b3d0f86d7f843c8dda2e9069a4ff46be984db7a2586204d854ab05a3239281fd",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/components/matchday/matchday.module.css",
+      "sha256": "2609f740775b8bf5f491b70a4689013f6a8df144cfb7601f549109c320a5509e",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/components/matchday/ClubCrest.tsx",
+      "sha256": "14c4c05ae775de4ddcb7be7b912640fd1ebf3ee5aedec2c3414987fa0287c6bf",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/components/matchday/font.ts",
+      "sha256": "d21f88153b6515492acbe41a2ec9cc892cd355e613c945e1afb660952147804f",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/components/matchday/fonts/Manrope-Variable.ttf",
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/components/matchday/fonts/OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/components/matchday/fonts/provenance.json",
+      "sha256": "de0f7d36c4c1ca0edec7f343bba2bf31cd026ec26376ea100c630a91643ed83b",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    },
+    {
+      "file": "src/lib/matchday/types.ts",
+      "sha256": "d6f08ec7f183cbe1b00fcb4486c37baf5405a1d10fb915dd8f90e0bee2df5049",
+      "matchesFinalBuild": true,
+      "matchesFinalBrowserRun": true
+    }
+  ],
+  "unchangedFiles": [
+    "package.json",
+    "package-lock.json",
+    "src/app/globals.css",
+    "src/components/Header.tsx",
+    "next.config.ts",
+    "vercel.json"
+  ],
+  "browser": {
+    "full": {
+      "passed": 141,
+      "failed": 0,
+      "skipped": 6
+    },
+    "finalMatchday": {
+      "passed": 39,
+      "failed": 0
+    },
+    "uniquePassingCases": 150,
+    "engine": "Chromium; desktop/tablet/mobile emulation",
+    "viewports": [
+      [
+        1920,
+        1080
+      ],
+      [
+        1440,
+        900
+      ],
+      [
+        834,
+        1194
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        720
+      ]
+    ]
+  },
+  "domainTests": 17,
+  "gameTests": 12,
+  "securityChecks": 51,
+  "databaseChecks": 335,
+  "productionSmokeChecks": 16,
+  "fontLicence": "SIL OFL 1.1",
+  "clubCrestPermissions": "NOT VERIFIED; neutral initials only",
+  "liveDataActivation": "Not performed; existing Phase 5 gates remain"
+}

@@ -1,0 +1,166 @@
+
+> leedswire@0.1.0 test:e2e
+> node scripts/run-isolated-regression.mjs tests/e2e/matchday-premium.spec.ts tests/e2e/matchday-design.spec.ts tests/e2e/matchday-summary.spec.ts tests/e2e/matchday.spec.ts
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-iEUw3D
+
+added 383 packages in 3s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+
+Running 39 tests using 1 worker
+
+  ✓   1 [desktop] › tests/e2e/matchday-design.spec.ts:16:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (2.7s)
+  ✓   2 [desktop] › tests/e2e/matchday-design.spec.ts:28:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (1.9s)
+  ✓   3 [desktop] › tests/e2e/matchday-design.spec.ts:38:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.2s)
+  ✘   4 [desktop] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (533ms)
+  ✓   5 [desktop] › tests/e2e/matchday-premium.spec.ts:51:5 › missing movement, form and next opponents stay explicitly unavailable (727ms)
+  ✓   6 [desktop] › tests/e2e/matchday-premium.spec.ts:63:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (666ms)
+  ✓   7 [desktop] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (538ms)
+  ✓   8 [desktop] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (877ms)
+  ✓   9 [desktop] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (330ms)
+  ✓  10 [desktop] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (547ms)
+  ✓  11 [desktop] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (750ms)
+  ✓  12 [desktop] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (719ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  13 [desktop] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (1.4s)
+  ✓  14 [tablet] › tests/e2e/matchday-design.spec.ts:16:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (796ms)
+  ✓  15 [tablet] › tests/e2e/matchday-design.spec.ts:28:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (1.5s)
+  ✓  16 [tablet] › tests/e2e/matchday-design.spec.ts:38:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.3s)
+  ✘  17 [tablet] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (604ms)
+  ✓  18 [tablet] › tests/e2e/matchday-premium.spec.ts:51:5 › missing movement, form and next opponents stay explicitly unavailable (880ms)
+  ✓  19 [tablet] › tests/e2e/matchday-premium.spec.ts:63:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (734ms)
+  ✓  20 [tablet] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (298ms)
+  ✓  21 [tablet] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (775ms)
+  ✓  22 [tablet] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (366ms)
+  ✓  23 [tablet] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (567ms)
+  ✓  24 [tablet] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (867ms)
+  ✓  25 [tablet] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (787ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  26 [tablet] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (1.6s)
+  ✓  27 [mobile] › tests/e2e/matchday-design.spec.ts:16:5 › editorial overview retains readable light surfaces, table, keyboard focus and mobile fit (2.1s)
+  ✓  28 [mobile] › tests/e2e/matchday-design.spec.ts:28:5 › detail and statistics retain all figures; positive colour only marks a confirmed Leeds win (1.5s)
+  ✓  29 [mobile] › tests/e2e/matchday-design.spec.ts:38:5 › warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces (1.1s)
+  ✘  30 [mobile] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (557ms)
+  ✓  31 [mobile] › tests/e2e/matchday-premium.spec.ts:51:5 › missing movement, form and next opponents stay explicitly unavailable (828ms)
+  ✓  32 [mobile] › tests/e2e/matchday-premium.spec.ts:63:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (773ms)
+  ✓  33 [mobile] › tests/e2e/matchday-summary.spec.ts:11:5 › private summary page and API require authentication; public match data excludes summaries (322ms)
+  ✓  34 [mobile] › tests/e2e/matchday-summary.spec.ts:16:5 › read-only admin screen presents existing win, draw and loss summaries without writes (678ms)
+  ✓  35 [mobile] › tests/e2e/matchday-summary.spec.ts:27:5 › unverified summaries withhold review facts; polling refreshes and session expiry clears private content (360ms)
+  ✓  36 [mobile] › tests/e2e/matchday.spec.ts:6:5 › Matchday shows labelled fixtures, local time, countdown, latest result and reliable table (514ms)
+  ✓  37 [mobile] › tests/e2e/matchday.spec.ts:16:5 › detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars (782ms)
+  ✓  38 [mobile] › tests/e2e/matchday.spec.ts:26:5 › missing, stale, conflicting, abandoned, extra-time and penalty data remain explicit (723ms)
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+  ✓  39 [mobile] › tests/e2e/matchday.spec.ts:36:5 › automatic refresh updates status while cron and summary APIs require authorization (1.1s)
+
+
+  1) [desktop] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/manrope/i[39m
+    Received string:  [31m"matchdayFont, \"matchdayFont Fallback\", Arial, Arial, sans-serif"[39m
+
+      28 |   await expect(nav.getByRole('link',{name:'League Table',exact:true})).toHaveAttribute('aria-current','location');
+      29 |   await expect(page.locator('#league-table')).toBeInViewport();
+    > 30 |   const shell=page.locator('[class*="shell"]').first();expect(await shell.evaluate(el=>getComputedStyle(el).fontFamily)).toMatch(/manrope/i);
+         |                                                                                                                          ^
+      31 |   await nav.getByRole('link',{name:'Overview',exact:true}).click();await capture(page,`overview-${width}`);
+      32 |   if(width===1920){await page.screenshot({path:'docs/phase-5c-evidence/overview-1920-viewport.png',scale:'css',style:'nextjs-portal{display:none}'});await table.screenshot({path:'docs/phase-5c-evidence/league-table-1920.png',scale:'css'});}
+      33 |   if(width<700){
+        at /private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-iEUw3D/tests/e2e/matchday-premium.spec.ts:30:122
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [tablet] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/manrope/i[39m
+    Received string:  [31m"matchdayFont, \"matchdayFont Fallback\", Arial, Arial, sans-serif"[39m
+
+      28 |   await expect(nav.getByRole('link',{name:'League Table',exact:true})).toHaveAttribute('aria-current','location');
+      29 |   await expect(page.locator('#league-table')).toBeInViewport();
+    > 30 |   const shell=page.locator('[class*="shell"]').first();expect(await shell.evaluate(el=>getComputedStyle(el).fontFamily)).toMatch(/manrope/i);
+         |                                                                                                                          ^
+      31 |   await nav.getByRole('link',{name:'Overview',exact:true}).click();await capture(page,`overview-${width}`);
+      32 |   if(width===1920){await page.screenshot({path:'docs/phase-5c-evidence/overview-1920-viewport.png',scale:'css',style:'nextjs-portal{display:none}'});await table.screenshot({path:'docs/phase-5c-evidence/league-table-1920.png',scale:'css'});}
+      33 |   if(width<700){
+        at /private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-iEUw3D/tests/e2e/matchday-premium.spec.ts:30:122
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-tablet/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-tablet/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-tablet/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-tablet/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [mobile] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/manrope/i[39m
+    Received string:  [31m"matchdayFont, \"matchdayFont Fallback\", Arial, Arial, sans-serif"[39m
+
+      28 |   await expect(nav.getByRole('link',{name:'League Table',exact:true})).toHaveAttribute('aria-current','location');
+      29 |   await expect(page.locator('#league-table')).toBeInViewport();
+    > 30 |   const shell=page.locator('[class*="shell"]').first();expect(await shell.evaluate(el=>getComputedStyle(el).fontFamily)).toMatch(/manrope/i);
+         |                                                                                                                          ^
+      31 |   await nav.getByRole('link',{name:'Overview',exact:true}).click();await capture(page,`overview-${width}`);
+      32 |   if(width===1920){await page.screenshot({path:'docs/phase-5c-evidence/overview-1920-viewport.png',scale:'css',style:'nextjs-portal{display:none}'});await table.screenshot({path:'docs/phase-5c-evidence/league-table-1920.png',scale:'css'});}
+      33 |   if(width<700){
+        at /private/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-iEUw3D/tests/e2e/matchday-premium.spec.ts:30:122
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/matchday-premium-premium-l-7d509-istics-at-every-review-size-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [desktop] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size 
+    [tablet] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size 
+    [mobile] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size 
+  36 passed (40.9s)

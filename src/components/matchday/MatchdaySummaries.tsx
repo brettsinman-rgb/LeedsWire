@@ -5,6 +5,7 @@ import Image from 'next/image';
 import type { Incident,MatchRow,Statistic } from '@/lib/matchday/types';
 import { kickoffLabel } from '@/lib/matchday/display';
 import styles from './matchday.module.css';
+import { matchdayFont } from './font';
 
 type Summary={
  schemaVersion:number;matchId:string;revision:number;synthetic:boolean;readyForReview:boolean;outcome:string|null;checkedAt:string;
@@ -39,7 +40,7 @@ export function MatchdaySummaries(){
  },[]);
  const row=rows?.find(r=>r.match.id===selected)??rows?.[0],summary=row?.summary;
  const ready=Boolean(row?.confirmed&&!row.issue&&summary?.schemaVersion===1&&summary.matchId===row.match.id&&summary.revision===row.revision&&summary.readyForReview);
- return <div className={styles.wrap}>
+ return <div className={`${styles.shell} ${matchdayFont.variable}`}><div className={styles.wrap}>
   <header className={styles.heading}><div><Image src="/images/favicon.png" width={30} height={30} alt="LeedsWire" unoptimized/><div><p>LEEDSWIRE · ADMIN</p><h1>Match summaries</h1></div></div><Link href="/matchday">Matchday Centre ↗</Link></header>
   <p className={styles.adminIntro}>Read-only match briefs for The LeedsWire Review. Stored facts update automatically; no scripts or videos are published here.</p>
   {rows?.some(r=>r.match.synthetic)&&<p className={styles.demo} role="note"><strong>LOCAL DEMO · SYNTHETIC TEST MATCHES</strong><span>These invented matches and performances are for local testing only.</span></p>}
@@ -70,5 +71,5 @@ export function MatchdaySummaries(){
    </>}
    <p className={styles.footnote}>Last observed {kickoffLabel(row.checkedAt,'exact')} · Revision {row.revision}. <Link href={`/matchday/${row.match.id}`}>Open match details ↗</Link></p>
   </>}
- </div>;
+ </div></div>;
 }

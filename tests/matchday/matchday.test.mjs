@@ -77,7 +77,7 @@ test('worker imports fixtures, detailed events and standings using the same pipe
  const db=await database(),rpc=rpcFor(db);try{
   const get=async path=>{if(path.startsWith('/teams/'))return {matches:bundles.map(b=>b.match)};if(path.includes('/standings'))return demoTable(now);const [,id,part]=path.split('/').slice(1);const b=bundles.find(b=>String(b.match.match_id)===id);if(!b)throw Error('missing');return part==='events'?b.events:part==='stats'?b.stats:b.match;};
   const run=await runMatchday({rpc,source,get,now:()=>at});assert.equal(run.status,'updated');assert.ok(run.requests<=8);
-  const s=await rpc('admin',{source});assert.equal(s.matches.length,6);assert.equal(s.table.rows.length,6);
+  const s=await rpc('admin',{source});assert.equal(s.matches.length,6);assert.equal(s.table.rows.length,20);
   assert.equal((await db.query('select count(*) n from football.standings_snapshots')).rows[0].n,1);
  }finally{await db.close();}
 });
@@ -140,4 +140,22 @@ test('distant fixtures use weekly checks and approach kickoff gradually to limit
  for(const [ahead,interval] of [[30*86400000,7*86400000],[4*86400000,86400000],[86400000,6*3600000],[3600000,15*60000]]){
   m.kickoff=new Date(+now+ahead).toISOString();assert.equal(Date.parse(nextCheck(m,at))-(+now),interval);
  }
+});
+
+test('20-team demo standings, form, movement and next opponents are coherent and match the existing Leeds fixtures',()=>{
+ const raw=demoTable(now),table=standingsSnapshot(raw,at);assert.ok(table);assert.equal(raw.synthetic,true);assert.equal(raw.rows.length,20);
+ assert.equal(new Set(raw.rows.map(r=>r.team_id)).size,20);
+ assert.deepEqual(raw.rows.map(r=>r.position),Array.from({length:20},(_,i)=>i+1));
+ assert.deepEqual(raw.rows.map(r=>r.previousPosition).sort((a,b)=>a-b),Array.from({length:20},(_,i)=>i+1));
+ for(const r of raw.rows){
+  assert.equal(r.played,11);assert.equal(r.won+r.drawn+r.lost,r.played);assert.equal(r.points,3*r.won+r.drawn);
+  assert.equal(r.form.length,5);assert.equal(new Set(r.form.map(f=>f.opponent)).size,5);
+  for(const f of r.form)assert.equal(f.result,f.goals>f.conceded?'W':f.goals<f.conceded?'L':'D');
+  const next=raw.rows.find(n=>String(n.team_id)===r.nextOpponent.id);assert.ok(next);assert.equal(next.name,r.nextOpponent.name);assert.equal(next.nextOpponent.id,String(r.team_id));
+ }
+ for(const [a,b] of [['won','lost'],['goals_for','goals_against']])assert.equal(raw.rows.reduce((n,r)=>n+r[a],0),raw.rows.reduce((n,r)=>n+r[b],0));
+ const leeds=raw.rows.find(r=>r.team_id===193);
+ assert.deepEqual(leeds.form.slice(-3).map(f=>f.result),['L','D','W']);
+ assert.deepEqual(leeds.form.slice(-3).map(f=>[f.goals,f.conceded]),[[0,2],[1,1],[2,1]]);
+ assert.equal(leeds.nextOpponent.name,bundles[3].match.away_team.team_name);
 });

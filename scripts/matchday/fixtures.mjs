@@ -21,7 +21,4 @@ export function demoBundles(now=new Date()){
   {match:next},{match:later},{match:postponed}
  ];
 }
-export function demoTable(now=new Date()){
- const rows=[['Westhaven City',503,8,2,2],['Northbridge Athletic',501,7,1,4],['Leeds United',193,6,2,4],['Riverside Rovers',504,4,3,5],['Eastborough United',505,3,2,7],['Southbank Town',506,2,2,8]];
- return {synthetic:true,season_id:103535,complete:true,expectedTeams:6,basis:'official',as_of:now.toISOString(),rows:rows.map(([name,team_id,won,drawn,lost],i)=>({name,team_id,position:i+1,played:won+drawn+lost,won,drawn,lost,points:won*3+drawn,goals_for:25-i*2,goals_against:[12,16,18,22,25,27][i],adjustment:0}))};
-}
+export { demoLeague as demoTable } from './demo-league.mjs';

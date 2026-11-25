@@ -1,0 +1,26 @@
+
+> leedswire@0.1.0 test:e2e
+> node scripts/run-isolated-regression.mjs tests/e2e/matchday-premium.spec.ts
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-D53TE1
+
+added 383 packages in 3s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+
+Running 9 tests using 1 worker
+
+  ✓  1 [desktop] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (4.5s)
+  ✓  2 [desktop] › tests/e2e/matchday-premium.spec.ts:52:5 › missing movement, form and next opponents stay explicitly unavailable (741ms)
+  ✓  3 [desktop] › tests/e2e/matchday-premium.spec.ts:64:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (644ms)
+  ✓  4 [tablet] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (1.0s)
+  ✓  5 [tablet] › tests/e2e/matchday-premium.spec.ts:52:5 › missing movement, form and next opponents stay explicitly unavailable (789ms)
+  ✓  6 [tablet] › tests/e2e/matchday-premium.spec.ts:64:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (739ms)
+  ✓  7 [mobile] › tests/e2e/matchday-premium.spec.ts:16:5 › premium layout retains aligned rows, 20 clubs, local font and accessible full statistics at every review size (2.4s)
+  ✓  8 [mobile] › tests/e2e/matchday-premium.spec.ts:52:5 › missing movement, form and next opponents stay explicitly unavailable (880ms)
+  ✓  9 [mobile] › tests/e2e/matchday-premium.spec.ts:64:5 › section links work from detail pages and direct bookmarked URLs after asynchronous data loads (672ms)
+
+  9 passed (16.6s)

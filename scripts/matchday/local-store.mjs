@@ -26,4 +26,12 @@ export async function localMatchdayDatabase(){
  }).catch(e=>{holder.leedswireMatchdayDB=undefined;throw e;});
  return holder.leedswireMatchdayDB;
 }
-export async function localRpc(operation,payload){const db=await localMatchdayDatabase();return (await db.query('select public.leedswire_matchday($1,$2::jsonb) result',[operation,JSON.stringify(payload)])).rows[0].result;}
+export async function localRpc(operation,payload){
+ const db=await localMatchdayDatabase();const result=(await db.query('select public.leedswire_matchday($1,$2::jsonb) result',[operation,JSON.stringify(payload)])).rows[0].result;
+ // Presentation-only local demo metadata; no production schema or provider mapping changes.
+ if(['read','admin'].includes(operation)&&result.table?.synthetic){
+  const example=demoTable(new Date(result.table.as_of));
+  result.table.rows=result.table.rows.map(row=>{const demo=example.rows.find(r=>r.team_id===row.team_id);return demo?{...row,form:demo.form,previousPosition:demo.previousPosition,nextOpponent:demo.nextOpponent}:row;});
+ }
+ return result;
+}

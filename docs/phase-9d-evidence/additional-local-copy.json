@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-26T04:59:05.325Z",
+  "image": "/Users/brettinman/Desktop/LeedsWire Backups/LeedsWire-Recovery-2026-11-26.dmg",
+  "bytes": 190236160,
+  "sha256": "5991857e7986359d336e8a950889cd411f7b5bde5df52c9baa109fa77cd4e3e4",
+  "originalPreserved": true,
+  "encryption": "AES-256, preserved encrypted bytes",
+  "integrity": "PASS",
+  "readOnlyReopen": "PASS",
+  "storageObjectsVerified": 41,
+  "mount": "/Users/brettinman/Desktop/Clubwire_Leeds/phase9d-private/copied-image-mount",
+  "offDeviceRecovery": "OUTSTANDING; same Mac, not independent disaster recovery",
+  "ownerRiskAcceptance": "Owner explicitly approved local-only backup storage and removed off-device recovery as a mandatory release blocker; 26 November 2026",
+  "password": "Existing separate private password file reused; no secret included",
+  "mountedAfterVerification": false,
+  "applicationRestore": "PASS: exact application rows restored; all nine migrations rehearsed; second database restore verified"
+}

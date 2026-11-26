@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-11-26T04:59:08.886096+00:00",
+  "approvedCandidate": "65058bb",
+  "productionSchemaUnchanged": {
+    "server_version": true,
+    "migration_history_present": true,
+    "migration_versions": true,
+    "feature_objects": true,
+    "auth": true,
+    "columns": true,
+    "constraints": true,
+    "indexes": true,
+    "extensions": true,
+    "public_schema_create": true
+  },
+  "outstandingMigrations": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "migrationFilesUnchanged": true,
+  "originalEncryptedImageChecksum": "PASS",
+  "productionWritesPerformed": false,
+  "offDeviceRecovery": "OUTSTANDING, not independent disaster recovery",
+  "ownerAcceptedRisk": "Local-only backup storage explicitly approved; off-device recovery removed as a mandatory release blocker on 26 November 2026",
+  "backupFolder": "/Users/brettinman/Desktop/LeedsWire Backups",
+  "permissionsRecheckedInEarlierPhase9DPreflight": true,
+  "localRecoveryVerified": true,
+  "offDeviceRecoveryMandatoryBlocker": false
+}

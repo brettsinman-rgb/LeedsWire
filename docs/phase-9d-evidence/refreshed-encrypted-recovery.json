@@ -1,0 +1,18 @@
+{
+  "createdAt": "2026-11-26T05:01:16.334Z",
+  "encryption": "macOS encrypted disk image, AES-256",
+  "image": "/Users/brettinman/Desktop/LeedsWire Backups/LeedsWire-Pre-Migration-65058bb-2026-11-26.dmg",
+  "keyFile": "/Users/brettinman/Desktop/Clubwire_Leeds/phase9c-recovery-key/LeedsWire-Recovery-2026-11-26.password.txt",
+  "keyValue": "NEVER INCLUDED IN REPORT",
+  "archiveBytes": 189956608,
+  "archiveSha256": "ce2479537195d21839edb6aa55ab64fa34df96e5f09ecba7a278fc52f234009e",
+  "verifiedFiles": 93,
+  "verifiedPlaintextBytes": 188529207,
+  "readOnlyMount": "/Users/brettinman/Desktop/Clubwire_Leeds/phase9d-private/refreshed-image-mount",
+  "roundTrip": "PASS: every captured file matched after encrypted-image reopen",
+  "offDeviceCopy": "OUTSTANDING: owner accepts local-only recovery risk; not independent disaster recovery and not a mandatory release blocker",
+  "configuration": "Existing local environment reference only; complete deployed Vercel environment and account recovery NOT VERIFIED",
+  "mountedAfterVerification": false,
+  "applicationRestore": "PASS: exact application rows restored; all nine migrations rehearsed; second database restore verified",
+  "codeRestore": "PASS: cloned from reopened encrypted image; git fsck --full; commits 65058bb and 6819282 present"
+}

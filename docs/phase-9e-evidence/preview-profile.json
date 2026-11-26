@@ -1,0 +1,41 @@
+{
+  "status": "PREPARED ONLY; no environment changes or deployment",
+  "candidateApplicationCommit": "65058bb",
+  "productionRollback": "6819282",
+  "target": "Existing LeedsWire Vercel project, Preview environment only, protected branch deployment",
+  "settings": {
+    "LEEDSWIRE_ADMIN_AUTH_MODE": "supabase",
+    "LEEDSWIRE_MATCHDAY_MODE": "disabled",
+    "LEEDSWIRE_PREDICTOR_ENABLED": "false",
+    "LEEDSWIRE_PUSH_ENABLED": "false",
+    "LEEDSWIRE_FULLTIME_PUSH_ENABLED": "false",
+    "LEEDSWIRE_DAILY_BRIEF_PUSH_ENABLED": "false"
+  },
+  "absent": [
+    "LEEDSWIRE_ISOLATED_TEST",
+    "LEEDSWIRE_GAME_STORE",
+    "LEEDSWIRE_GAME_LOCAL_DIR",
+    "LEEDSWIRE_MATCHDAY_LOCAL_DIR",
+    "test NODE_OPTIONS preloads",
+    "test passwords and fixture API keys"
+  ],
+  "retainPrivately": [
+    "SUPABASE_URL",
+    "SUPABASE_SERVICE_ROLE_KEY",
+    "existing football provider configuration",
+    "existing media/YouTube configuration",
+    "existing ads and analytics configuration",
+    "CRON_SECRET"
+  ],
+  "hostManaged": [
+    "VERCEL_ENV=preview",
+    "Node.js 24.x"
+  ],
+  "prerequisites": [
+    "Explicit approval for hosted owner provisioning, enrollment and preview authentication/session writes",
+    "Verified owner account, MFA and recovery route",
+    "Explicit preview branch push/deployment approval and confirmed protection",
+    "Review exact preview-scoped environment values privately; do not modify Production scope"
+  ],
+  "url": "Assigned by the approved deployment; no existing historical preview is treated as the new candidate"
+}

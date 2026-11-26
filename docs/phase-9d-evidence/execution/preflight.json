@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-11-26T05:09:34.295833+00:00",
+  "schema": "PASS: unchanged",
+  "permissions": "PASS: unchanged",
+  "recovery": "PASS: encrypted image checksum matches verified restored checkpoint",
+  "data": "PASS: all rows unchanged except normal push_full_time_status.evaluation.evaluatedAt timestamp",
+  "storage": "PASS: 41 object catalogue records and bucket configuration unchanged",
+  "migrationHashes": "PASS: all nine match approval",
+  "ownerApproval": "Explicit production execution approval received; no Auth cutover or deployment"
+}

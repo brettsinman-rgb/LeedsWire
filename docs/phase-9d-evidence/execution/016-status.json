@@ -1,0 +1,11 @@
+{
+  "migration": "016",
+  "file": "016_matchday_centre.sql",
+  "sha256": "6cdde289ce18e6cb4ce3d9d9ad54a67fcd5104afc99440a8c3fcf00d8602b061",
+  "startedAt": "2026-11-26T05:13:59.020676+00:00",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "completedAt": "2026-11-26T05:14:11.829016+00:00",
+  "checks": "Expected tables/functions present; RLS and public denials; existing service CRUD/RPC permissions; original rows and storage catalogue preserved except routine monitor timestamp; Auth unchanged",
+  "tableCount": 47
+}

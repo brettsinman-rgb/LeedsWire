@@ -1,0 +1,11 @@
+{
+  "migration": "012",
+  "file": "012_bind_push_subscription_keys.sql",
+  "sha256": "328a083f5bd68bc29ff1ba4c635cad457c0289d9e89df35b7796a22a655ac9d9",
+  "startedAt": "2026-11-26T05:12:36.114953+00:00",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "completedAt": "2026-11-26T05:12:45.233673+00:00",
+  "checks": "Expected tables/functions present; RLS and public denials; existing service CRUD/RPC permissions; original rows and storage catalogue preserved except routine monitor timestamp; Auth unchanged",
+  "tableCount": 14
+}

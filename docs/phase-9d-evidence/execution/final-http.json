@@ -1,0 +1,288 @@
+{
+  "checkedAt": "2026-11-26T05:15:06.181Z",
+  "serviceReads": [
+    {
+      "table": "ad_creative_audit",
+      "status": 200
+    },
+    {
+      "table": "ad_creatives",
+      "status": 200
+    },
+    {
+      "table": "ad_settings",
+      "status": 200
+    },
+    {
+      "table": "ad_settings_audit",
+      "status": 200
+    },
+    {
+      "table": "article_rating_aggregates",
+      "status": 200
+    },
+    {
+      "table": "article_rating_articles",
+      "status": 200
+    },
+    {
+      "table": "article_ratings",
+      "status": 200
+    },
+    {
+      "table": "push_daily_brief_status",
+      "status": 200
+    },
+    {
+      "table": "push_full_time_status",
+      "status": 200
+    },
+    {
+      "table": "push_notification_events",
+      "status": 200
+    },
+    {
+      "table": "push_subscriptions",
+      "status": 200
+    }
+  ],
+  "publicPages": [
+    {
+      "path": "/",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/news",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/transfers",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/media",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/audio",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/admin/ads",
+      "status": 307,
+      "location": "/admin/login"
+    }
+  ],
+  "publicAssets": [
+    {
+      "object": 1,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 2,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 3,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 4,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 5,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 6,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 7,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 8,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 9,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 10,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 11,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 12,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 13,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 14,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 15,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 16,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 17,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 18,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 19,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 20,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 21,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 22,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 23,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 24,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 25,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 26,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 27,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 28,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 29,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 30,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 31,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 32,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 33,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 34,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 35,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 36,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 37,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 38,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 39,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 40,
+      "status": 200,
+      "checksum": "PASS"
+    },
+    {
+      "object": 41,
+      "status": 200,
+      "checksum": "PASS"
+    }
+  ]
+}

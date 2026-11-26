@@ -1,0 +1,11 @@
+{
+  "migration": "013",
+  "file": "013_football_foundation.sql",
+  "sha256": "d07d404ba051258926b45c53775b23db9790a58d4f24c7d683d98436733fab82",
+  "startedAt": "2026-11-26T05:12:54.047748+00:00",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "completedAt": "2026-11-26T05:13:03.481017+00:00",
+  "checks": "Expected tables/functions present; RLS and public denials; existing service CRUD/RPC permissions; original rows and storage catalogue preserved except routine monitor timestamp; Auth unchanged",
+  "tableCount": 39
+}

@@ -1,0 +1,11 @@
+{
+  "site_url": "http://localhost:3000",
+  "additional_redirect_urls": [],
+  "email_confirmations": true,
+  "totp": {
+    "enroll_enabled": true,
+    "verify_enabled": true
+  },
+  "custom_smtp_recorded": false,
+  "api_schemas": null
+}

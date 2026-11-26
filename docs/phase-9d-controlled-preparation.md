@@ -1,6 +1,6 @@
 # Phase 9D — Migration approval checkpoint
 
-26 November 2026 · Australia/Brisbane · Approved application candidate: **65058bb**. The Phase 9C report and release runbook have been read; Stage A preparation is approved. **Production migrations, hosted Auth changes and deployment have not been executed.**
+26 November 2026 · Australia/Brisbane · Approved application candidate: **65058bb**. The Phase 9C report and release runbook have been read; Stage A preparation is approved. The owner subsequently approved production migrations 010–018 only. See the [migration execution report](phase-9d-migration-completion.md) for current results. Hosted Auth cutover and deployment remain unauthorised.
 
 ## Owner-approved recovery decision
 
@@ -24,7 +24,7 @@ The existing recovery password stays in its separate private file outside the ba
 
 Evidence: [preflight](phase-9d-evidence/preflight.json), [additional encrypted copy](phase-9d-evidence/additional-local-copy.json), [restoration from that copy](phase-9d-evidence/additional-copy-rehearsal.json), [refreshed storage](phase-9d-evidence/refreshed-storage.json), [refreshed encrypted checkpoint](phase-9d-evidence/refreshed-encrypted-recovery.json), [refreshed-checkpoint rehearsal](phase-9d-evidence/refreshed-checkpoint-rehearsal.json).
 
-## Exact production migration proposal — awaiting explicit approval
+## Exact production migration sequence — owner approved 26 November 2026
 
 Target: existing Supabase project **`khpbulawzqhhnwvrsegs`**. Use the authenticated SQL interface to execute each complete transactional file individually, in this exact order. Verify file hashes against the attached rehearsal evidence before execution.
 
@@ -56,4 +56,4 @@ Preview profile remains `LEEDSWIRE_MATCHDAY_MODE=disabled`, `LEEDSWIRE_PREDICTOR
 
 Production **6819282** remains the intended application rollback target, subject to availability and compatibility. Use the [approved rollback procedure](phase-9c-release-runbook.md); do not undo tightened database permissions in an ordinary application rollback.
 
-**A$0 additional expenditure. Awaiting explicit approval for the nine production migrations.**
+**A$0 additional expenditure. Explicit owner approval received for these nine production migrations only; see the execution report for results.**

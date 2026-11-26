@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-11-26T05:29:00.682454+00:00",
+  "approval": "Owner explicitly approved Site URL change only in this conversation",
+  "project": "khpbulawzqhhnwvrsegs",
+  "changed": {
+    "auth.site_url": {
+      "before": "http://localhost:3000",
+      "after": "https://www.leedswire.com"
+    }
+  },
+  "diffReview": "One declared update; twelve remote-only properties preserved",
+  "postReadback": "PASS: full pulled configuration identical except Site URL",
+  "extraRedirectUrls": [],
+  "accountOrCredentialChanges": false,
+  "productionLoginCutover": false
+}

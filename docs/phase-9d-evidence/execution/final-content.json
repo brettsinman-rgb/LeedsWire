@@ -1,0 +1,63 @@
+{
+  "authSessions": 0,
+  "authUsers": 0,
+  "invalidIndexes": 0,
+  "newTableRows": {
+    "football.club_careers": 0,
+    "football.clubs": 0,
+    "football.competitions": 0,
+    "football.correction_history": 0,
+    "football.external_ids": 0,
+    "football.fixture_coverage": 0,
+    "football.fixtures": 0,
+    "football.ingestion_jobs": 0,
+    "football.ingestion_runs": 0,
+    "football.licences": 0,
+    "football.lineups": 0,
+    "football.match_events": 0,
+    "football.match_reviews": 0,
+    "football.match_statistics": 0,
+    "football.matchday_cache": 0,
+    "football.matchday_documents": 0,
+    "football.nationalities": 0,
+    "football.observations": 0,
+    "football.player_aliases": 0,
+    "football.player_facts": 0,
+    "football.player_nationalities": 0,
+    "football.player_positions": 0,
+    "football.player_statistics": 0,
+    "football.players": 0,
+    "football.positions": 4,
+    "football.predictions": 0,
+    "football.predictor_guests": 0,
+    "football.predictor_matches": 0,
+    "football.predictor_runs": 0,
+    "football.request_budgets": 0,
+    "football.results": 0,
+    "football.review_presenters": 0,
+    "football.seasons": 0,
+    "football.sources": 0,
+    "football.standings_rows": 0,
+    "football.standings_snapshots": 0,
+    "games.attempts": 0,
+    "games.challenges": 0,
+    "games.state": 0,
+    "public.admin_sessions": 0,
+    "public.leedswire_admins": 0,
+    "public.security_request_limits": 0
+  },
+  "privateSchemas": [
+    {
+      "anonUsage": false,
+      "authenticatedUsage": false,
+      "name": "games"
+    },
+    {
+      "anonUsage": false,
+      "authenticatedUsage": false,
+      "name": "football"
+    }
+  ],
+  "unvalidatedConstraints": 0,
+  "verifiedTOTP": 0
+}

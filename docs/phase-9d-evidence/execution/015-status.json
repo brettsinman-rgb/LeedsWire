@@ -1,0 +1,11 @@
+{
+  "migration": "015",
+  "file": "015_daily_player_game.sql",
+  "sha256": "0b88ab6ac784ee2cdf8adc1f924eefeebf5e021139a68c5e6efcb1085720e587",
+  "startedAt": "2026-11-26T05:13:41.984022+00:00",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "completedAt": "2026-11-26T05:13:51.922400+00:00",
+  "checks": "Expected tables/functions present; RLS and public denials; existing service CRUD/RPC permissions; original rows and storage catalogue preserved except routine monitor timestamp; Auth unchanged",
+  "tableCount": 45
+}

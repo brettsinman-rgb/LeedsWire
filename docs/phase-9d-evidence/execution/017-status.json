@@ -1,0 +1,11 @@
+{
+  "migration": "017",
+  "file": "017_match_reviews.sql",
+  "sha256": "ae50a529288acd1fa5e5a144df3c8141625ad3c1038595cb7b057a0d26f31a37",
+  "startedAt": "2026-11-26T05:14:19.980096+00:00",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "completedAt": "2026-11-26T05:14:31.413131+00:00",
+  "checks": "Expected tables/functions present; RLS and public denials; existing service CRUD/RPC permissions; original rows and storage catalogue preserved except routine monitor timestamp; Auth unchanged",
+  "tableCount": 49
+}

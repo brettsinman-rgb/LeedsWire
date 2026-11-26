@@ -1,0 +1,11 @@
+{
+  "migration": "018",
+  "file": "018_score_predictor.sql",
+  "sha256": "23ce07bed85db4729ac86a94027f5654e2fa3057fc3b2d7597bc5601a55e6785",
+  "startedAt": "2026-11-26T05:14:40.156724+00:00",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "completedAt": "2026-11-26T05:14:49.979404+00:00",
+  "checks": "Expected tables/functions present; RLS and public denials; existing service CRUD/RPC permissions; original rows and storage catalogue preserved except routine monitor timestamp; Auth unchanged",
+  "tableCount": 53
+}

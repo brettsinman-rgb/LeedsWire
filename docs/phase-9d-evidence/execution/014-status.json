@@ -1,0 +1,11 @@
+{
+  "migration": "014",
+  "file": "014_football_ingestion.sql",
+  "sha256": "1ece911bb4cce32025851c0608f7332962aaa2b1ed42c6a36bc1624715971518",
+  "startedAt": "2026-11-26T05:13:11.079232+00:00",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "completedAt": "2026-11-26T05:13:20.300092+00:00",
+  "checks": "Expected tables/functions present; RLS and public denials; existing service CRUD/RPC permissions; original rows and storage catalogue preserved except routine monitor timestamp; Auth unchanged",
+  "tableCount": 42
+}

@@ -1,0 +1,21 @@
+✔ YouTube watch, Shorts, embed and short URLs normalize to one safe ID (1.4185ms)
+✔ input limits, plain text and allowlisted fields prevent executable content and forged approval fields (0.307166ms)
+✔ presenter profile is bounded, configurable and cannot change the disclosure (0.119041ms)
+✔ public archive excludes scripts and drafts, joins exact match facts and sorts by match date (6.893125ms)
+✔ draft creation, explicit approval, publication and unpublication retain a single review per fixture (14.688791ms)
+✔ editing a published draft does not alter the live snapshot; explicit replacement is atomic (11.640125ms)
+✔ stale versions cannot overwrite drafts or duplicate a concurrent first save (8.691459ms)
+✔ missing video or script and unconfirmed match facts block publication (3.632459ms)
+✔ corrections flag and withhold a review until the current facts are explicitly saved and approved (7.851375ms)
+✔ permission withdrawal and source isolation fail closed while unpublication remains possible (7.050916ms)
+✔ presenter updates use optimistic versions and preserve original identity fields (2.617792ms)
+✔ anonymous and authenticated database roles cannot access review storage or execute the service RPC (5.179167ms)
+✔ local database recovery retains published snapshots, private scripts and presenter settings (609.247958ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2204.712041

@@ -1,0 +1,1069 @@
+{
+  "adsPublic": true,
+  "adsRestrictive": 1,
+  "authSessions": 0,
+  "authUsers": 0,
+  "functions": [
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public, pg_temp"
+      ],
+      "definer": false,
+      "identity": "target_article_id text",
+      "name": "refresh_article_rating_aggregate",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "identity": "subscription_id uuid",
+      "name": "increment_push_failure",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public, pg_temp"
+      ],
+      "definer": false,
+      "identity": "",
+      "name": "article_ratings_refresh_aggregate_trigger",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public, pg_temp"
+      ],
+      "definer": false,
+      "identity": "",
+      "name": "set_push_subscription_updated_at",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": true,
+      "identity": "",
+      "name": "audit_correction",
+      "schema": "football",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "",
+      "name": "check_match_participant",
+      "schema": "football",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "p_source text",
+      "name": "reserve_request",
+      "schema": "football",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "p_id uuid",
+      "name": "claim_job",
+      "schema": "football",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "p_id uuid, p_token uuid, p_success boolean, p_error text, p_next timestamp with time zone",
+      "name": "finish_job",
+      "schema": "football",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "",
+      "name": "check_observation_licence",
+      "schema": "football",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "",
+      "name": "check_statistics_season",
+      "schema": "football",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": true,
+      "identity": "input_operation text, input_payload jsonb",
+      "name": "leedswire_predictor",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": null,
+      "definer": false,
+      "identity": "m jsonb",
+      "name": "predictor_eligible",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "f uuid",
+      "name": "predictor_permitted",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": null,
+      "definer": false,
+      "identity": "m jsonb",
+      "name": "predictor_regulation",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": null,
+      "definer": false,
+      "identity": "ph integer, pa integer, rh integer, ra integer",
+      "name": "predictor_points",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": null,
+      "definer": false,
+      "identity": "m jsonb",
+      "name": "predictor_match_dto",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "f uuid, at timestamp with time zone",
+      "name": "predictor_sync",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": true,
+      "identity": "",
+      "name": "predictor_on_match",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "s text, at timestamp with time zone",
+      "name": "predictor_sync_source",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "s text, v text, e text, h integer, a integer, expected integer, deadline timestamp with time zone, at timestamp with time zone",
+      "name": "predictor_submit",
+      "schema": "football",
+      "serviceExecute": false
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "identity": "input_article_id text, input_canonical_url text, input_canonical_url_hash text, input_headline text, input_source_id text, input_detected_at timestamp with time zone, input_dispatch_date date",
+      "name": "reserve_daily_brief_event",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "identity": "input_event_id uuid",
+      "name": "record_daily_brief_click",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "identity": "",
+      "name": "claim_full_time_poll",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "identity": "input_event_id uuid",
+      "name": "record_full_time_click",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public, pg_temp"
+      ],
+      "definer": false,
+      "identity": "input_hash text, input_mode text, input_user_id uuid, input_auth_session_id uuid, input_assurance text, input_credential_version text",
+      "name": "issue_admin_session",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public, pg_temp"
+      ],
+      "definer": false,
+      "identity": "input_key text, input_limit integer, input_seconds integer",
+      "name": "consume_security_limit",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public, pg_temp"
+      ],
+      "definer": true,
+      "identity": "input_hash text, input_mode text, input_credential_version text",
+      "name": "read_admin_session",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public, pg_temp"
+      ],
+      "definer": false,
+      "identity": "input_hash text",
+      "name": "revoke_admin_session",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=public, pg_temp"
+      ],
+      "definer": false,
+      "identity": "input_subscription jsonb",
+      "name": "upsert_owned_push_subscription",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=games, public, pg_temp"
+      ],
+      "definer": true,
+      "identity": "input_operation text, input_payload jsonb",
+      "name": "leedswire_game",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": true,
+      "identity": "input_operation text, input_payload jsonb",
+      "name": "leedswire_matchday",
+      "schema": "public",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": false,
+      "identity": "s text, k text, e text, n text, o uuid, parent uuid, sy integer, ey integer",
+      "name": "matchday_entity",
+      "schema": "football",
+      "serviceExecute": true
+    },
+    {
+      "anonExecute": false,
+      "authenticatedExecute": false,
+      "config": [
+        "search_path=football, pg_temp"
+      ],
+      "definer": true,
+      "identity": "input_operation text, input_payload jsonb",
+      "name": "leedswire_reviews",
+      "schema": "public",
+      "serviceExecute": true
+    }
+  ],
+  "tables": [
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "club_careers",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "clubs",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "competitions",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "correction_history",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "external_ids",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "fixture_coverage",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "fixtures",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "ingestion_jobs",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "ingestion_runs",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "licences",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "lineups",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "match_events",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "match_reviews",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "match_statistics",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "matchday_cache",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "matchday_documents",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "nationalities",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "observations",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "player_aliases",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "player_facts",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "player_nationalities",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "player_positions",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "player_statistics",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "players",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "positions",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "predictions",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "predictor_guests",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "predictor_matches",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "predictor_runs",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "request_budgets",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "results",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "review_presenters",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "seasons",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "sources",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "standings_rows",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "standings_snapshots",
+      "rls": true,
+      "schema": "football",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "attempts",
+      "rls": true,
+      "schema": "games",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "challenges",
+      "rls": true,
+      "schema": "games",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "state",
+      "rls": true,
+      "schema": "games",
+      "serviceCrud": false
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "ad_creative_audit",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "ad_creatives",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "ad_settings",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "ad_settings_audit",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "admin_sessions",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "article_rating_aggregates",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "article_rating_articles",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "article_ratings",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "leedswire_admins",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "push_daily_brief_status",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "push_full_time_status",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "push_notification_events",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "push_subscriptions",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    },
+    {
+      "anonAny": false,
+      "authenticatedAny": false,
+      "name": "security_request_limits",
+      "rls": true,
+      "schema": "public",
+      "serviceCrud": true
+    }
+  ],
+  "triggers": [
+    {
+      "enabled": "O",
+      "name": "article_ratings_refresh_aggregate",
+      "schema": "public",
+      "table": "article_ratings"
+    },
+    {
+      "enabled": "O",
+      "name": "push_subscriptions_updated_at",
+      "schema": "public",
+      "table": "push_subscriptions"
+    },
+    {
+      "enabled": "O",
+      "name": "licence_gate",
+      "schema": "football",
+      "table": "observations"
+    },
+    {
+      "enabled": "O",
+      "name": "event_participant",
+      "schema": "football",
+      "table": "match_events"
+    },
+    {
+      "enabled": "O",
+      "name": "lineup_participant",
+      "schema": "football",
+      "table": "lineups"
+    },
+    {
+      "enabled": "O",
+      "name": "statistic_participant",
+      "schema": "football",
+      "table": "match_statistics"
+    },
+    {
+      "enabled": "O",
+      "name": "statistics_season",
+      "schema": "football",
+      "table": "player_statistics"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "sources"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "licences"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "observations"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "clubs"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "competitions"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "seasons"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "players"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "player_aliases"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "player_positions"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "player_nationalities"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "club_careers"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "player_statistics"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "player_facts"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "fixtures"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "results"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "match_events"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "lineups"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "match_statistics"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "fixture_coverage"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "standings_snapshots"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "standings_rows"
+    },
+    {
+      "enabled": "O",
+      "name": "audit_correction",
+      "schema": "football",
+      "table": "external_ids"
+    },
+    {
+      "enabled": "O",
+      "name": "matchday_corrections",
+      "schema": "football",
+      "table": "matchday_documents"
+    },
+    {
+      "enabled": "O",
+      "name": "predictor_match_changes",
+      "schema": "football",
+      "table": "matchday_documents"
+    }
+  ],
+  "views": [
+    {
+      "anonRead": false,
+      "authenticatedRead": false,
+      "name": "article_ratings_most_rated",
+      "options": [
+        "security_invoker=true"
+      ],
+      "serviceRead": true
+    },
+    {
+      "anonRead": false,
+      "authenticatedRead": false,
+      "name": "article_ratings_highest_rated",
+      "options": [
+        "security_invoker=true"
+      ],
+      "serviceRead": true
+    },
+    {
+      "anonRead": false,
+      "authenticatedRead": false,
+      "name": "article_ratings_lowest_rated",
+      "options": [
+        "security_invoker=true"
+      ],
+      "serviceRead": true
+    },
+    {
+      "anonRead": false,
+      "authenticatedRead": false,
+      "name": "article_ratings_by_source",
+      "options": [
+        "security_invoker=true"
+      ],
+      "serviceRead": true
+    },
+    {
+      "anonRead": false,
+      "authenticatedRead": false,
+      "name": "article_ratings_by_team",
+      "options": [
+        "security_invoker=true"
+      ],
+      "serviceRead": true
+    }
+  ]
+}

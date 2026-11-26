@@ -1,0 +1,11 @@
+begin read only;
+select jsonb_build_object(
+'columns',(select jsonb_agg(jsonb_build_object('schema',table_schema,'table',table_name,'name',column_name,'type',udt_name,'nullable',is_nullable,'default',column_default,'position',ordinal_position) order by table_schema,table_name,ordinal_position) from information_schema.columns where table_schema in ('public','football','games')),
+'constraints',(select jsonb_agg(jsonb_build_object('schema',n.nspname,'table',t.relname,'name',c.conname,'definition',pg_get_constraintdef(c.oid)) order by n.nspname,t.relname,c.conname) from pg_constraint c join pg_class t on t.oid=c.conrelid join pg_namespace n on n.oid=t.relnamespace where n.nspname in ('public','football','games')),
+'indexes',(select jsonb_agg(jsonb_build_object('schema',schemaname,'table',tablename,'name',indexname,'definition',indexdef) order by schemaname,tablename,indexname) from pg_indexes where schemaname in ('public','football','games')),
+'functions',(select jsonb_agg(jsonb_build_object('schema',n.nspname,'name',p.proname,'args',pg_get_function_identity_arguments(p.oid),'bodyHash',md5(p.prosrc),'definer',p.prosecdef,'config',p.proconfig,'result',pg_get_function_result(p.oid)) order by n.nspname,p.proname,pg_get_function_identity_arguments(p.oid)) from pg_proc p join pg_namespace n on n.oid=p.pronamespace where n.nspname in ('public','football','games') and not exists(select 1 from pg_depend d where d.objid=p.oid and d.deptype='e')),
+'policies',(select jsonb_agg(jsonb_build_object('schema',schemaname,'table',tablename,'name',policyname,'permissive',permissive,'roles',roles,'cmd',cmd,'qual',qual,'check',with_check) order by schemaname,tablename,policyname) from pg_policies where schemaname in ('public','football','games') or (schemaname='storage' and policyname='ads_server_only')),
+'views',(select jsonb_agg(jsonb_build_object('schema',schemaname,'name',viewname,'definition',definition) order by schemaname,viewname) from pg_views where schemaname in ('public','football','games')),
+'relations',(select jsonb_agg(jsonb_build_object('schema',n.nspname,'name',c.relname,'kind',c.relkind,'rls',c.relrowsecurity,'options',c.reloptions) order by n.nspname,c.relname) from pg_class c join pg_namespace n on n.oid=c.relnamespace where n.nspname in ('public','football','games') and c.relkind in ('r','v'))
+) as schema;
+rollback;

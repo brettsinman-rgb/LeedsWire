@@ -1,0 +1,11 @@
+{
+  "migration": "011",
+  "file": "011_admin_sessions_and_request_limits.sql",
+  "sha256": "ee092dbdc931a711e79d813b739be8f83eab53b4d9f50d15662163d61c52163b",
+  "startedAt": "2026-11-26T05:12:20.028528+00:00",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "completedAt": "2026-11-26T05:12:29.423906+00:00",
+  "checks": "Expected tables/functions present; RLS and public denials; existing service CRUD/RPC permissions; original rows and storage catalogue preserved except routine monitor timestamp; Auth unchanged",
+  "tableCount": 14
+}

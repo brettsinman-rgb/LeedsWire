@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-11-26T05:29:31.038Z",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/admin/ads",
+      "status": 307,
+      "location": "/admin/login"
+    },
+    {
+      "path": "/admin/login",
+      "status": 200,
+      "location": null,
+      "legacyPasswordForm": true
+    }
+  ],
+  "authenticatedSignInPerformed": false
+}

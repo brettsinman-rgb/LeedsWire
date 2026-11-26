@@ -2,7 +2,7 @@
   "project": "khpbulawzqhhnwvrsegs",
   "candidate": "65058bb",
   "productionBaseline": "6819282",
-  "state": "AWAITING EXPLICIT OWNER APPROVAL",
+  "state": "MIGRATIONS COMPLETE: 010\u2013018 PASS; stopped after final additional read-only CLI connection error",
   "execution": "Individual complete transactional files, stop on first failure or unexpected drift",
   "authorisesAuthChanges": false,
   "authorisesDeployment": false,
@@ -52,5 +52,8 @@
       "file": "018_score_predictor.sql",
       "sha256": "23ce07bed85db4729ac86a94027f5654e2fa3057fc3b2d7597bc5601a55e6785"
     }
-  ]
+  ],
+  "approvedOn": "2026-11-26",
+  "completionReport": "../phase-9d-migration-completion.md",
+  "remainingVerification": "Final aggregate schema comparison NOT VERIFIED: CLI temporary-role authentication SQLSTATE 28P01; no retry"
 }

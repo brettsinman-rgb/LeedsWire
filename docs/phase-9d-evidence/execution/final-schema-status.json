@@ -1,0 +1,10 @@
+{
+  "status": "NOT VERIFIED",
+  "check": "Final aggregate comparison of existing columns, constraints and indexes",
+  "error": "Supabase CLI temporary login-role connection authentication failed",
+  "sqlstate": "28P01",
+  "databaseStatementsExecuted": false,
+  "action": "Stopped database activity immediately; no retry or credential change",
+  "migrationResults": "010\u2013018 individually committed and verified PASS before this additional check",
+  "cause": "Not independently established"
+}

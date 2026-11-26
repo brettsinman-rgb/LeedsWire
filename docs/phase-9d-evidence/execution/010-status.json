@@ -1,0 +1,9 @@
+{
+  "order": 1,
+  "file": "010_restrict_application_permissions.sql",
+  "sha256": "f7e11b795451f91db8dbb13c31168fd1c43d6ca906c65ecffd18ff1f4b595344",
+  "migration": "010",
+  "status": "PASS",
+  "transaction": "COMMITTED",
+  "checks": "11 existing tables RLS/service CRUD; 5 invoker views; private RPCs; data preserved except normal monitor timestamp; Auth unchanged; 6 production routes; all 41 public asset checksums"
+}

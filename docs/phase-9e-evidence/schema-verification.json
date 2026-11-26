@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-11-26T05:25:39.317531+00:00",
+  "project": "khpbulawzqhhnwvrsegs",
+  "productionMutations": false,
+  "completedMigrationsRerun": false,
+  "connection": "Existing authorised Supabase CLI; queries executed sequentially",
+  "originalColumnsConstraintsIndexes": "PASS: every pre-migration entry preserved",
+  "approvedSchemaComparison": {
+    "views": {
+      "status": "PASS",
+      "entries": 6
+    },
+    "columns": {
+      "status": "PASS",
+      "entries": 480
+    },
+    "indexes": {
+      "status": "PASS",
+      "entries": 94
+    },
+    "policies": {
+      "status": "PASS",
+      "entries": 1
+    },
+    "functions": {
+      "status": "PASS",
+      "entries": 34
+    },
+    "relations": {
+      "status": "PASS",
+      "entries": 59
+    },
+    "constraints": {
+      "status": "PASS",
+      "entries": 259
+    }
+  },
+  "permissions": "PASS: unchanged from verified 018 result; 53 RLS tables; public role denials; service access preserved",
+  "approvedMigrationHashes": "PASS",
+  "reviewServiceRoleReads": {
+    "adminMatches": 0,
+    "publicReviews": 0
+  },
+  "authUsers": 0,
+  "authSessions": 0,
+  "verifiedTOTP": 0,
+  "limitations": "Exact schema comparison covers application schemas and ads storage policy; managed Auth/Storage internals are not recreated locally. No hosted login or writes performed."
+}

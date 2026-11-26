@@ -1,0 +1,34 @@
+[
+  {
+    "path": "/api/matchday",
+    "result": "PASS: production rejects demo flags, empty response, no guest cookie"
+  },
+  {
+    "path": "/api/reviews",
+    "result": "PASS: production rejects demo flags, empty response, no guest cookie"
+  },
+  {
+    "path": "/api/predictor",
+    "result": "PASS: production rejects demo flags, empty response, no guest cookie"
+  },
+  {
+    "path": "/sitemap.xml",
+    "result": "PASS: game and Play hub not advertised"
+  },
+  {
+    "check": "Direct local seeder invocation",
+    "result": "PASS: refused in production"
+  },
+  {
+    "check": "Parked game local store",
+    "result": "PASS: production refuses local store even with copied isolation flags"
+  },
+  {
+    "path": "/api/play/daily",
+    "result": "PASS: production cannot fall back to local test store/key"
+  },
+  {
+    "path": "/review",
+    "result": "PASS: staged production displays empty review state with no demonstration video"
+  }
+]

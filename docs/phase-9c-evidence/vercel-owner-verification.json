@@ -1,0 +1,30 @@
+{
+  "ownerVerifiedDate": "2026-11-26",
+  "productionCommit": "68192825f19d704ed274af8cac4a017a27ff8b66",
+  "deploymentId": "dpl_Md2SCN5SnbMZPaBaBqvHphy4d9jF",
+  "idVerification": "Owner matched dashboard ID prefix to retained Phase 2C reference",
+  "status": "Ready, Latest, Current Production",
+  "branch": "main",
+  "domain": "https://www.leedswire.com",
+  "plan": "Pro",
+  "framework": "Next.js",
+  "node": "24.x",
+  "rootDirectory": "./",
+  "commandOverrides": false,
+  "outputDirectoryOverride": false,
+  "ignoredBuildStep": "Automatic",
+  "buildMachine": "Elastic: next allocation 4 vCPU / 8 GB",
+  "rollingReleases": false,
+  "prioritiseProductionBuilds": true,
+  "lastVerified2026_11_25": {
+    "fluidCompute": true,
+    "region": "iad1",
+    "deploymentProtection": "Standard",
+    "skewProtectionHours": 12
+  },
+  "previousDeploymentsRetained": true,
+  "rollbackTarget": "6819282 - active now; confirm Instant Rollback eligibility immediately after superseding",
+  "apiAccess": "HTTP 403; no bypass attempted",
+  "deployedEnvironmentValues": "NOT VERIFIED; no secrets requested or retrieved",
+  "ownerReportsNoSettingsChanges": true
+}

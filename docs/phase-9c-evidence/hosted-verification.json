@@ -1,0 +1,192 @@
+{
+  "capturedAt": "2026-11-26T03:22:49.299677+00:00",
+  "databaseVersion": "17.6",
+  "region": "ap-southeast-1",
+  "migrationHistoryPresent": false,
+  "featureObjects": {
+    "admins": null,
+    "football": null,
+    "games": null,
+    "limits": null,
+    "push_binding": null,
+    "sessions": null
+  },
+  "outstandingMigrations": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "historicalPermissionInventoryUnchanged": true,
+  "auth": {
+    "sessions": 0,
+    "users": 0,
+    "verified_totp": 0,
+    "siteUrl": "http://localhost:3000",
+    "emailConfirmations": true,
+    "totp": {
+      "enroll_enabled": true,
+      "verify_enabled": true
+    },
+    "customSMTPInPulledConfig": false
+  },
+  "buckets": [
+    {
+      "allowed_mime_types": null,
+      "file_size_limit": null,
+      "id": "ads",
+      "public": true
+    }
+  ],
+  "tableRls": [
+    {
+      "forceRls": false,
+      "name": "ad_settings",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "ad_settings_audit",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "ad_creative_audit",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "push_full_time_status",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "ad_creatives",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_rating_aggregates",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_most_rated",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_highest_rated",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_lowest_rated",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_by_source",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings_by_team",
+      "options": null,
+      "rls": false,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_rating_articles",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "article_ratings",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "push_subscriptions",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "push_notification_events",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    },
+    {
+      "forceRls": false,
+      "name": "push_daily_brief_status",
+      "options": null,
+      "rls": true,
+      "schema": "public"
+    }
+  ],
+  "boundaries": {
+    "exposed_schemas_setting": [],
+    "roles": [
+      {
+        "bypass_rls": false,
+        "role": "authenticated",
+        "superuser": false
+      },
+      {
+        "bypass_rls": false,
+        "role": "anon",
+        "superuser": false
+      },
+      {
+        "bypass_rls": true,
+        "role": "service_role",
+        "superuser": false
+      }
+    ]
+  },
+  "backups": {
+    "count": 7,
+    "latest": {
+      "id": 2376335363,
+      "inserted_at": "2026-11-25T18:00:44.934Z",
+      "is_physical_backup": true,
+      "status": "COMPLETED"
+    },
+    "pitr": false,
+    "storageBytesIncluded": false
+  },
+  "productionWritesPerformed": false
+}

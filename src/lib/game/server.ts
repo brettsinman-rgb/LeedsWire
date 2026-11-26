@@ -11,7 +11,7 @@ type Snapshot=ReturnType<typeof makeChallenge>;
 type History={id:string;day:string;version:number;active:boolean;snapshot:Snapshot;reason:string;disabledReason?:string};
 type Context={epoch:string;generation:number;eligible:number;excluded:number;lastSuccess:string|null;lastError:string|null;history:History[];participation:{attempts:number;correct:number;withdrawn:number}};
 type Stored={snapshot:Snapshot|null;active:boolean;attempt:{choice:string;correct:boolean}|null;exists:boolean;withdrawnIds:string[];stale?:boolean;invalid?:boolean;unavailable?:boolean};
-const local=()=>process.env.LEEDSWIRE_GAME_STORE==='local';
+const local=()=>process.env.VERCEL_ENV!=='production'&&process.env.LEEDSWIRE_GAME_STORE==='local';
 export function gameKey() {
   if(local() && (process.env.VERCEL!=='1'||process.env.LEEDSWIRE_ISOLATED_TEST==='1'))return 'local-review-game-key-never-hosted-2026';
   const key=process.env.SUPABASE_SERVICE_ROLE_KEY;

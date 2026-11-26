@@ -1,0 +1,35 @@
+{
+  "at": "2026-11-26T03:28:13.607Z",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/news",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/transfers",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/media",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/audio",
+      "status": 200,
+      "location": null
+    },
+    {
+      "path": "/admin/ads",
+      "status": 307,
+      "location": "/admin/login"
+    }
+  ]
+}

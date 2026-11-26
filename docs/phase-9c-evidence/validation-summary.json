@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-26",
+  "node": "24.22.3",
+  "productionBuild": "PASS",
+  "typescript": "PASS",
+  "targetedLint": "PASS, no warnings",
+  "gameRegression": {
+    "passed": 12,
+    "failed": 0
+  },
+  "builtProductionChecks": {
+    "passed": 8,
+    "failed": 0
+  },
+  "actualProductionRowsRestored": 368,
+  "migrationsRehearsed": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "storageObjectsVerified": 41,
+  "encryptedRecoveryRoundTrip": "PASS",
+  "offDeviceRecovery": "OUTSTANDING, owner chose local only",
+  "hostedAuthCutover": "NOT EXECUTED / NOT VERIFIED",
+  "productionMigrations": "NOT EXECUTED",
+  "productionDeployment": "NOT EXECUTED",
+  "newFootballRequests": 0,
+  "additionalSpendAUD": 0
+}

@@ -1,0 +1,17 @@
+{
+  "createdAt": "2026-11-26T03:29:38.064Z",
+  "encryption": "macOS encrypted disk image, AES-256",
+  "image": "/Users/brettinman/Desktop/Clubwire_Leeds/phase9c-recovery/LeedsWire-Recovery-2026-11-26.dmg",
+  "keyFile": "/Users/brettinman/Desktop/Clubwire_Leeds/phase9c-recovery-key/LeedsWire-Recovery-2026-11-26.password.txt",
+  "keyValue": "NEVER INCLUDED IN REPORT",
+  "archiveBytes": 190236160,
+  "archiveSha256": "5991857e7986359d336e8a950889cd411f7b5bde5df52c9baa109fa77cd4e3e4",
+  "verifiedFiles": 95,
+  "verifiedPlaintextBytes": 188570224,
+  "readOnlyMount": "/Users/brettinman/Desktop/Clubwire_Leeds/phase9c-recovery/verified-mount",
+  "roundTrip": "PASS: every captured file matched after encrypted-image reopen",
+  "offDeviceCopy": "OUTSTANDING: owner explicitly chose to keep the encrypted image local on 26 November 2026",
+  "configuration": "Existing local environment reference only; complete deployed Vercel environment and account recovery NOT VERIFIED",
+  "mountedAfterRehearsal": false,
+  "codeRestore": "PASS: cloned from encrypted image; git fsck --full passed; a139bed and 6819282 present"
+}

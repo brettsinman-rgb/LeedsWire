@@ -1,0 +1,65 @@
+{
+  "status": "PASS: compatible for protected preview using existing hardened legacy mode",
+  "checkedAt": "2026-11-26T05:52:51.620451+00:00",
+  "metadata": {
+    "adminSessions": 0,
+    "authUsers": 0,
+    "enabledAdministrators": 0,
+    "securityFunctions": [
+      {
+        "anonExecute": false,
+        "authenticatedExecute": false,
+        "bodyHash": "2321e9cf8fa2ff4fd7546a64115b8804",
+        "name": "consume_security_limit",
+        "serviceExecute": true
+      },
+      {
+        "anonExecute": false,
+        "authenticatedExecute": false,
+        "bodyHash": "b24954c6f8e9e22c4abbd9b6d3d60bdd",
+        "name": "issue_admin_session",
+        "serviceExecute": true
+      },
+      {
+        "anonExecute": false,
+        "authenticatedExecute": false,
+        "bodyHash": "caff8cd25cea3839733eca6eb11152bb",
+        "name": "read_admin_session",
+        "serviceExecute": true
+      },
+      {
+        "anonExecute": false,
+        "authenticatedExecute": false,
+        "bodyHash": "f0a97ecf87127b9fa17e825bc5092352",
+        "name": "revoke_admin_session",
+        "serviceExecute": true
+      }
+    ],
+    "sessionTables": [
+      {
+        "anonAccess": false,
+        "authenticatedAccess": false,
+        "name": "admin_sessions",
+        "rls": true,
+        "serviceCrud": true
+      },
+      {
+        "anonAccess": false,
+        "authenticatedAccess": false,
+        "name": "security_request_limits",
+        "rls": true,
+        "serviceCrud": true
+      }
+    ],
+    "verifiedTotp": 0
+  },
+  "invalidSessionRejectedAsServiceRole": true,
+  "approvedFunctionBodies": "PASS: all four unchanged",
+  "browserTests": "12 passed across desktop/tablet/mobile with mocked services and fake test-only credentials",
+  "priorUnchangedTests": "51 security checks; 335 database/session checks; approved Node 24 build",
+  "hostedPasswordLogin": "NOT VERIFIED: owner acceptance through protected preview still required",
+  "productionWritesThisAssessment": false,
+  "codeChangesRequired": false,
+  "requiredConfiguration": "LEEDSWIRE_ADMIN_AUTH_MODE=legacy plus the unchanged existing LEEDSWIRE_ADMIN_PASSWORD and real Supabase URL/service key",
+  "supabaseOwnerMFA": "DEFERRED by owner; no allowance granted or protection weakened"
+}

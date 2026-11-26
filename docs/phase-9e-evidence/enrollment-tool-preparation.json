@@ -1,0 +1,18 @@
+{
+  "preparedAt": "2026-11-26T05:40:35.592597+00:00",
+  "status": "PASS: offline preparation only",
+  "serverSha256": "7782cdde84a8f829cc55a6b08ee843a2360dc82388d8e34d48e37956e69cab6f",
+  "tests": "PASS: mocked Auth only; no hosted calls",
+  "binding": "127.0.0.1 only; proposed port 43821; not yet started",
+  "requires": "Private configured owner UUID and confirmed email",
+  "protections": [
+    "Exact Host and Origin checks",
+    "HttpOnly SameSite=Strict local session cookie",
+    "No CORS; CSP; no-store; no-referrer",
+    "Service key/auth tokens stay server-side; passwords, codes and QR seeds are not logged; QR is shown only in the owner local browser",
+    "Exact owner identity checked before enrollment",
+    "No account creation, password-reset, factor-deletion or allowlist endpoint"
+  ],
+  "limitations": "Real identity, TOTP and recovery still pending owner actions; no hosted preview deployed",
+  "currentDisposition": "PARKED: owner deferred identity/MFA setup; tool never started against hosted Auth"
+}

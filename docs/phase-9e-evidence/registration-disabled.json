@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-11-26T05:37:57.368478+00:00",
+  "approval": "Owner explicitly authorised disabling public registration and owner-only administrator setup",
+  "changed": {
+    "auth.enable_signup": false
+  },
+  "otherCapturedProperties": "UNCHANGED",
+  "administratorAuthorization": "Private leedswire_admins allowlist; no public role write permissions",
+  "hostedOwnerAccount": "DEFERRED by subsequent owner decision; fresh read-only check confirms zero Auth users",
+  "productionLoginCutover": false
+}

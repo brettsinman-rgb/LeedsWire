@@ -1,0 +1,25 @@
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-Lc5NCx
+
+added 383 packages in 4s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: [32m'Leeds United Official'[39m,
+[WebServer]   ingestionType: [32m'html'[39m,
+[WebServer]   reason: [32m'HTML ingestion is not implemented for the official Leeds United site.'[39m
+[WebServer] }
+
+Running 12 tests using 1 worker
+
+  ✓   1 [desktop] › tests/e2e/private-beta.spec.ts:130:7 › LeedsWire private beta QA › advertising admin requires login and accepts valid password (1.4s)
+  ✓   2 [desktop] › tests/e2e/private-beta.spec.ts:147:7 › LeedsWire private beta QA › advertising admin update API blocks unauthenticated writes (696ms)
+  ✓   3 [desktop] › tests/e2e/security.spec.ts:3:5 › administrative APIs reject missing and forged sessions (603ms)
+  ✓   4 [desktop] › tests/e2e/security.spec.ts:32:5 › logout revokes a copied cookie and administrator writes reject cross-site requests (652ms)
+  ✓   5 [tablet] › tests/e2e/private-beta.spec.ts:130:7 › LeedsWire private beta QA › advertising admin requires login and accepts valid password (912ms)
+  ✓   6 [tablet] › tests/e2e/private-beta.spec.ts:147:7 › LeedsWire private beta QA › advertising admin update API blocks unauthenticated writes (332ms)
+  ✓   7 [tablet] › tests/e2e/security.spec.ts:3:5 › administrative APIs reject missing and forged sessions (92ms)
+  ✓   8 [tablet] › tests/e2e/security.spec.ts:32:5 › logout revokes a copied cookie and administrator writes reject cross-site requests (687ms)
+  ✓   9 [mobile] › tests/e2e/private-beta.spec.ts:130:7 › LeedsWire private beta QA › advertising admin requires login and accepts valid password (832ms)
+  ✓  10 [mobile] › tests/e2e/private-beta.spec.ts:147:7 › LeedsWire private beta QA › advertising admin update API blocks unauthenticated writes (370ms)
+  ✓  11 [mobile] › tests/e2e/security.spec.ts:3:5 › administrative APIs reject missing and forged sessions (71ms)
+  ✓  12 [mobile] › tests/e2e/security.spec.ts:32:5 › logout revokes a copied cookie and administrator writes reject cross-site requests (846ms)
+
+  12 passed (12.4s)

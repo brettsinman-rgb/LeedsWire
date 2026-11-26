@@ -50,6 +50,8 @@ Do not use blind `db push`, rerun 001–009, reverse security improvements, drop
 
 ## After migration approval and verification
 
+**Superseded authentication prerequisite:** the owner subsequently deferred new Auth/MFA setup and approved temporary hardened legacy mode for initial release. Use the [current Phase 9E preview plan](phase-9e-administrator-preview-preparation.md). The original Supabase-mode steps below are retained for when identity setup resumes.
+
 Continue one owner action at a time: approve exact hosted Auth URL changes; privately provision the named owner and TOTP; verify recovery; approve preview-only configuration/workflow and necessary session writes; prove owner access and staged public flows through the protected preview. The current production administrator login remains unchanged until replacement access is verified and cutover is separately approved.
 
 Preview profile remains `LEEDSWIRE_MATCHDAY_MODE=disabled`, `LEEDSWIRE_PREDICTOR_ENABLED=false`, all preview push-send flags false, no isolation/demo flags or test credentials, and Supabase administrator mode only after verified enrollment. Production notification flags/schedules remain unchanged. Review displays its existing empty state; Guess the Player stays off the homepage/navigation/sitemap. No redesign or feature addition is proposed.

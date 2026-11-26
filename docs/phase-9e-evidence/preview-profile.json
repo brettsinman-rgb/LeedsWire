@@ -4,7 +4,7 @@
   "productionRollback": "6819282",
   "target": "Existing LeedsWire Vercel project, Preview environment only, protected branch deployment",
   "settings": {
-    "LEEDSWIRE_ADMIN_AUTH_MODE": "supabase",
+    "LEEDSWIRE_ADMIN_AUTH_MODE": "legacy",
     "LEEDSWIRE_MATCHDAY_MODE": "disabled",
     "LEEDSWIRE_PREDICTOR_ENABLED": "false",
     "LEEDSWIRE_PUSH_ENABLED": "false",
@@ -22,6 +22,7 @@
   "retainPrivately": [
     "SUPABASE_URL",
     "SUPABASE_SERVICE_ROLE_KEY",
+    "LEEDSWIRE_ADMIN_PASSWORD (existing value unchanged; never a test password)",
     "existing football provider configuration",
     "existing media/YouTube configuration",
     "existing ads and analytics configuration",
@@ -32,10 +33,12 @@
     "Node.js 24.x"
   ],
   "prerequisites": [
-    "Explicit approval for hosted owner provisioning, enrollment and preview authentication/session writes",
-    "Verified owner account, MFA and recovery route",
+    "Owner-approved temporary legacy/password-only handover: accepted in this conversation",
     "Explicit preview branch push/deployment approval and confirmed protection",
-    "Review exact preview-scoped environment values privately; do not modify Production scope"
+    "Review exact Preview-scoped environment values privately; do not modify Production scope",
+    "Owner acceptance of existing password login/logout on the protected preview; normal login writes only session/rate-limit state"
   ],
-  "url": "Assigned by the approved deployment; no existing historical preview is treated as the new candidate"
+  "url": "Assigned by the approved deployment; no existing historical preview is treated as the new candidate",
+  "deferred": "Supabase owner identity, TOTP and hosted identity recovery; not a prerequisite for the owner-approved temporary legacy preview",
+  "riskAcceptance": "Password-only administration retained for initial release at owner request; no claim of MFA protection"
 }

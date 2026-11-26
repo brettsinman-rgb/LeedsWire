@@ -2,6 +2,9 @@
 
 Prepared 26 November 2026. **Future execution requires owner approval.** Phase 9C itself made no production database/configuration changes, Auth enrollment, merge, push or deployment. Work from the approved Phase 9C commit; record its full hash before any release action.
 
+
+> **Current owner decision — 26 November 2026:** Phase 9E permits the existing password for the initial release using the already-hardened `LEEDSWIRE_ADMIN_AUTH_MODE=legacy` implementation. Owner Auth provisioning/MFA is deferred and is not a gate for this temporary profile. Preserve the password, session security and disabled public sign-ups. Follow the [current compatibility/preview sequence](phase-9e-administrator-preview-preparation.md); production deployment still needs approval. Historical Supabase-mode steps below apply only when that work resumes.
+
 ## Release profiles
 
 | Configuration | Stage A: website/security release | Later expanded football activation |

@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-26T05:55:08.005824+00:00",
+  "ownerDecision": "Retain existing administrator password login for initial release; defer Supabase administrator identity and MFA enrollment",
+  "assessment": "Compatible with approved application and migrated database using existing hardened legacy mode",
+  "requiredCodeChanges": [],
+  "requiredPreviewMode": "LEEDSWIRE_ADMIN_AUTH_MODE=legacy",
+  "preserve": [
+    "Current administrator password",
+    "Eight-hour revocable server-side sessions",
+    "RLS and private service RPC permissions",
+    "Rate limiting and same-origin protections",
+    "Disabled public sign-ups",
+    "Production commit 6819282 and retained recovery checkpoints"
+  ],
+  "risks": [
+    "Password-only administrator access without MFA",
+    "Shared legacy-owner audit identity",
+    "Password strength/custody not independently verified",
+    "Named-account and MFA recovery not demonstrated",
+    "Security-service outages/throttling deny administrator access"
+  ],
+  "authorisesProductionDeployment": false,
+  "authorisesCredentialRotation": false,
+  "additionalExpenditureAUD": 0,
+  "nextGate": "Exact protected preview environment/protection and deployment workflow, followed by owner login acceptance"
+}

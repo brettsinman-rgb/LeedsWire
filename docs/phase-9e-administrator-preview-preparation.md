@@ -1,61 +1,87 @@
-# Phase 9E — Administrator and protected-preview preparation
+# Phase 9E — Initial-release authentication and protected preview
 
-26 November 2026 · Application code unchanged from approved **65058bb**; production baseline/rollback target **6819282**.
+26 November 2026 · Application code unchanged from approved **65058bb** · Production/rollback baseline **6819282**.
 
-## Outstanding schema verification — PASS
+**GO for protected-preview preparation using the existing password login. No application code change, permission relaxation or credential rotation is required.** The owner explicitly accepts retaining password-only administration for the initial release and has deferred the new Supabase owner account and TOTP enrollment. This decision supersedes earlier owner-account setup instructions and preview prerequisites.
+
+Actual hosted preview login and owner acceptance remain outstanding. This is not production deployment approval or a claim of MFA protection.
+
+## Completed schema verification — PASS
 
 The normal authorised Supabase CLI connection succeeded. No production migration was rerun. All original columns, constraints and indexes remain intact. An isolated local database built from the unchanged approved SQL matched the hosted application schema exactly: **480 columns, 259 constraints, 94 indexes, 34 function definitions/signatures/security settings, six views, 59 relations (53 tables plus six views), and the restrictive ads policy**. Current grants/RLS match the successful 018 checks. No schema drift was found.
 
 Read-only service-role calls to the Review `public` and `admin` operations both succeeded and returned zero records. Zero Auth users/sessions/verified TOTP factors were present at preflight. [Verification evidence](phase-9e-evidence/schema-verification.json) and [exact read-only schema SQL](phase-9e-evidence/read-only-schema-verification.sql). The prior Phase 9D CLI connection error is resolved; its original error record is preserved.
 
-## Auth configuration and approval boundary
 
-Read-only configuration pull found Site URL `http://localhost:3000`, no extra redirect URLs, email confirmation enabled, and TOTP enrollment/verification already enabled. No custom SMTP configuration was recorded by the pull. The owner explicitly approved **only** changing Site URL to `https://www.leedswire.com`; [execution and read-back verification passed](phase-9e-evidence/site-url-change.json). Every other captured hosted property remained identical. No other Auth setting or identity change is included in that approval. After the change, the homepage, admin redirect and original password-only production login form passed fresh public HTTP checks; no authenticated sign-in was performed.
+## Compatibility with the existing password — PASS
 
-The approved login makes server-side email/password and TOTP requests and uses a host-only application cookie. It does not depend on a Supabase browser redirect for ordinary sign-in, and has **no enrollment, invitation completion or password-reset callback screen**. Do not invent an `/auth/callback` or `/admin/reset-password` route, or send a recovery link to `/admin/login` and claim a complete recovery flow. Supabase's [reset workflow requires a password-update step after the redirect](https://supabase.com/docs/reference/javascript/auth-resetpasswordforemail).
+The approved application already supports explicit `LEEDSWIRE_ADMIN_AUTH_MODE=legacy`. Preserve the existing `LEEDSWIRE_ADMIN_PASSWORD` value and real server-only Supabase URL/service key. Legacy mode validates that password and uses the migrated session/rate-limit RPCs; it does not require an Auth user, an administrator allowlist row or an MFA factor. Disabling public Supabase sign-ups does not prevent this password login.
 
-For production, retain the approved Site URL. For preview password/TOTP sign-in, no additional redirect is currently necessary. If an owner-operated enrollment/recovery client requires a redirect, approve its exact implemented URL after choosing that client; allow only that URL. The protected preview URL is not yet assigned. Do not whitelist all `vercel.app` sites or reuse a historical deployment as the new preview. This follows [Supabase's redirect configuration guidance](https://supabase.com/docs/guides/auth/redirect-urls).
+Fresh read-only checks confirm the four session/rate-limit functions match the approved definitions, service execution/CRUD remains granted, both private tables have RLS, and public roles lack access. A service-role call rejects an invalid legacy session. Current counts: zero Auth users, verified TOTP factors, enabled allowlist identities and application sessions. No account, factor, session or privilege row was created during this assessment.
 
-## Owner account, MFA and recovery — prepared, not provisioned
+The new application retains the hardened controls already approved:
 
-Work through these actions individually, with explicit approval for each hosted change:
+- Random 256-bit session tokens, with only SHA-256 hashes stored server-side.
+- Eight-hour absolute session expiry, revocation on logout, and rejection of copied logged-out cookies.
+- HttpOnly, Secure on deployed builds, SameSite=Lax, host-only cookies.
+- Login limits of 10 attempts/IP and 20 attempts for the shared owner identity per 15 minutes; authenticated-write limits remain active.
+- Same-origin mutation checks, private RPC permissions and RLS.
+- Fail-closed behavior if the database/security service is unavailable; no fallback to the old cookie validator or a Supabase-authentication bypass.
 
-1. Privately create the owner Auth account in the existing project's Authentication → Users screen using the owner's confirmed email and an owner-chosen unique password. Prefer the existing organisation-member email if testing default Auth email delivery. Do not share the password, a recovery link or session token through chat. The new account alone does not grant LeedsWire administrator access.
-2. Enroll and verify TOTP in an owner-controlled client using the supported [enroll → challenge → verify process](https://supabase.com/docs/guides/auth/auth-mfa/totp). The existing login only verifies an already-enrolled factor; a one-time local operator/client step is required for enrollment. Never record its QR seed, codes or session tokens in chat, screenshots, logs or Git. Confirm `aal2` and a verified TOTP factor before allowing administrator access.
-3. Privately verify the new user's UUID and confirmed email. After separate allowlist approval, insert only that UUID into `public.leedswire_admins` with `enabled=true, require_mfa=true`. Reject an unconfirmed, anonymous or unexpected account. Do not use editable user metadata as authorization. No allowlist row has been inserted by this preparation.
-4. Demonstrate account recovery before cutover: owner access to the Supabase organisation/dashboard and mailbox; private authenticator recovery arrangements; and a controlled password/factor recovery method with a successful fresh TOTP login afterward. Recovery must revoke old application/upstream sessions, verify the owner's identity, and re-enroll a factor before access is restored. Never permanently disable MFA to resolve lockout. Do not rotate the existing production administrator password.
+The existing password is retained, **not the old session format**. A cookie from the older production application will be rejected by the hardened application, requiring a fresh sign-in with the same password. This is expected and preserves session security.
 
-Default Supabase email is restricted to organisation-team addresses, currently limited to two messages/hour and best-effort. It is not a reliable production recovery guarantee. Test delivery only after approval; do not create an SMTP subscription. Use an existing authorised mail arrangement or an explicitly demonstrated owner-operated recovery procedure. [Official SMTP limitations](https://supabase.com/docs/guides/auth/auth-smtp). No account email was sent in this preparation.
+Fresh targeted browser validation: **12 tests passed across desktop, tablet and mobile** for incorrect/correct password handling, admin controls, unauthenticated/forged access rejection, cross-site mutation rejection and logout replay rejection. All browser operations used an isolated local copy, synthetic credentials and mocked services. Existing unchanged evidence remains applicable: 51 security checks, 335 database/session checks, 13 Review tests and the approved Node 24 production build. No real notifications or advertising mutations were tested in production.
 
-## Session security
+Evidence: [hosted compatibility](phase-9e-evidence/legacy-preview/compatibility.json), [browser results](phase-9e-evidence/legacy-preview/browser-tests.log).
 
-The approved code stores only a SHA-256 hash of a random 256-bit application session token; its cookie is HttpOnly, Secure on deployed builds, SameSite=Lax and host-only. Absolute expiry is eight hours. Each protected request checks the server session, allowlist, confirmed user, ban state, upstream session and MFA assurance. Logout revokes the application session; its cookie cannot be replayed. Application logout does not claim to globally sign out every Supabase session. Login throttling and same-origin mutation checks remain in place.
+## Outstanding authentication risks — explicitly deferred
 
-Fresh isolated validation: TypeScript compilation; **51 security checks**, **335 database/session/restore checks**, **13 Review tests**, all passed. These verify failure handling, expiry/revocation and MFA logic locally. Actual hosted password/TOTP sign-in, logout and recovery remain **NOT VERIFIED** until the owner setup and preview tests are authorised and completed.
+| Risk | Present protection / remaining limitation |
+|---|---|
+| No MFA | A stolen, phished or reused administrator password can grant full administrator access. Throttling does not protect against a known valid password. Owner retains this risk for the initial release. |
+| Shared identity | Actions are attributed to `legacy-owner`, not an independently verified person. Keep the password owner-only; this is unsuitable for multiple named administrators. |
+| Password quality and custody | Actual strength, uniqueness and password-manager recovery were not inspected. Preserve the existing value; no rotation has been authorised. |
+| Recovery | No self-service email recovery or TOTP recovery has been verified. Infrastructure/project access is needed for operator recovery; logout/database revocation can invalidate sessions without a password rotation. The backup's correspondence to current deployed secrets remains unverified. |
+| Availability | Supabase/security-service failure intentionally blocks login/admin access. The shared owner rate-limit bucket can also temporarily block legitimate attempts. Do not disable these protections to regain access. |
+| Hosted acceptance | The real password, Preview environment values, deployed cookie behavior and Vercel protection still need owner testing on the actual protected preview. Local tests do not replace that check. |
 
-## Protected preview profile — prepared only
+Named Supabase identity, TOTP and demonstrated identity recovery remain follow-up security priorities after the initial release, and before giving administrative access to additional people. No completion date was invented. The owner may resume them later; they are no longer a mandatory prerequisite for this owner-approved initial legacy release.
 
-[Exact profile](phase-9e-evidence/preview-profile.json): existing Vercel project, Preview scope, Node 24.x; administrator mode `supabase` after owner setup; Matchday `disabled`; Predictor `false`; all three push flags `false`. Preserve actual private Supabase/service, media, provider and advertising configuration. No test credentials, demo/local-store flags or test network preload may be uploaded. Keep Vercel's own environment identity intact.
+## Preserved hosted configuration
 
-No app/source/configuration changes were needed. Reuse the approved 65058bb Node 24 production build and production-isolation evidence because the candidate code is identical. Those checks reject production demo data/local game stores and show the Review empty state with no video. The migrated database contains no football dataset, demo reviews or game challenges. Guess the Player remains absent from homepage/navigation/sitemap; its underlying route/storage remain retained.
+- Auth Site URL remains `https://www.leedswire.com`, as separately approved and read-back verified.
+- Public Auth sign-ups remain **disabled**, as approved. Do not re-enable registration to use legacy mode.
+- Existing TOTP availability, email confirmation and all other captured settings remain unchanged.
+- No Supabase owner account, allowlist permission or MFA factor was created. The private local enrollment tool remains parked and was never started against hosted Auth. The previous request to create an account is withdrawn under the owner's deferral.
+- No production login mode, secret, Vercel environment, database schema or notification schedule was changed by this compatibility assessment.
 
-Keep the approved navy design, news/transfers, advertising, media/audio and fixture tile. Preserve production push flags and cron schedules; disable sends only in Preview. No cron endpoint or real supporter notification is a test. Current production public routes, ads and service-role reads passed the immediately preceding Phase 9D verification; no application deployment/settings changed since that check.
+## Protected preview — configuration prepared
 
-**Staged Review limitation:** with Matchday disabled, the public Review page is empty and Review administration correctly reports unavailable. The underlying hosted read RPCs work and are empty; the Review studio's authorized save/publish behavior passed isolated tests. A live hosted video cannot be published through this match-based workflow until real eligible match data and the relevant activation permissions exist. Do not enable ingestion just to demonstrate editing, seed demo content or claim hosted publishing was tested.
+[Exact proposed profile](phase-9e-evidence/preview-profile.json):
 
-## Preview acceptance sequence and remaining gates
+| Preview setting | Value |
+|---|---|
+| `LEEDSWIRE_ADMIN_AUTH_MODE` | `legacy` explicitly |
+| `LEEDSWIRE_ADMIN_PASSWORD` | Existing real owner password, unchanged and kept private |
+| `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | Existing real backend; server-only values |
+| `LEEDSWIRE_MATCHDAY_MODE` | `disabled` |
+| `LEEDSWIRE_PREDICTOR_ENABLED` | `false` |
+| `LEEDSWIRE_PUSH_ENABLED` | `false` |
+| `LEEDSWIRE_FULLTIME_PUSH_ENABLED` | `false` |
+| `LEEDSWIRE_DAILY_BRIEF_PUSH_ENABLED` | `false` |
+| Runtime | Node 24.x; Vercel-managed `VERCEL_ENV=preview` |
 
-1. Finish approved owner setup, TOTP and recovery verification; keep the existing production login untouched.
-2. Obtain explicit approval for the exact preview branch push/deployment and preview Auth/app-session/rate-limit writes. The saved Vercel API login previously returned 403; use normal restored access or the owner's dashboard, with no protection bypass. Do not push/merge `main`.
-3. Privately confirm the proposed variables are Preview-scoped, existing Standard protection is active, and deployed source matches the approved candidate. Record the resulting URL and deployment reference. Production remains **6819282**.
-4. Owner tests correct password/TOTP, missing/wrong code rejection, access to advertising controls, logout and replay denial. Check the Review studio's staged unavailable state, protected admin endpoints, and the public empty state. Keep controls read-only; no uploads, ad changes, review publication or notifications.
-5. Verify approved homepage/no Daily Challenge or Play link, news/transfers, advertising/assets, fixture tile, disabled Predictor/Matchday states, media/audio and responsive layouts. Inspect preview error logs. Complete controlled hosted expiry/revocation/recovery tests without changing production login mode.
-6. Record owner acceptance of the exact preview. Production cutover/deployment remain separate approvals. Preserve retained **6819282** and the encrypted recovery checkpoints. Ordinary rollback keeps migrated schemas and tightened RLS.
+Preserve existing media/provider/advertising configuration and `CRON_SECRET` privately. Do not include test credentials, `LEEDSWIRE_ISOLATED_TEST`, local game/Matchday store flags, or test network preloads. Make changes only in the proposed **Preview** environment scope. Production settings remain untouched.
 
-Expanded football licensing/retention permission and quota-reset confirmation remain feature activation gates. The effective Data API exposed-schema dashboard setting remains unverified; do not add `football` or `games`. Privilege checks already deny public access to both schemas. Off-device backup remains outstanding under the owner's accepted local-only risk; it is not reinstated as a mandatory blocker.
+No application/source changes are required. Preserve the approved navy homepage, news/transfers, ads, fixture tile, media and audio. Guess the Player remains parked with no homepage/navigation/sitemap link. The migrated database has no demonstration records; approved production-isolation checks reject demo/local stores. Review keeps its public empty state. With expanded football disabled, Review editing correctly reports unavailable; its underlying read RPCs work and return empty results. Do not enable ingestion or insert synthetic content to demonstrate publishing.
 
-**A$0 additional expenditure. No repeat production migrations, new features, redesign, production login cutover or deployment.**
+## Controlled preview sequence
 
-## Current owner action
+1. Preserve the current local checkpoint and encrypted backups. No migration rerun is needed. Existing 6819282 remains production and the intended application rollback target; retain the additive schemas/RLS on an ordinary code rollback.
+2. Before a separately approved preview push/deployment, privately apply/confirm the profile above in the existing project's Preview scope. Confirm Standard protection remains active and access is limited to the owner. The saved Vercel API previously returned 403; use normal restored access or owner dashboard operation, never a protection bypass.
+3. Use a dedicated non-production branch, proposed `preview/phase9e-legacy`, pointing to the accepted local checkpoint. Do not merge/push `main`. Review any branch/environment overrides before triggering a build. No preview was pushed or deployed during this preparation; no new preview URL exists yet.
+4. Owner opens the protected preview in a fresh browser, enters the existing password privately, verifies advertising controls, logs out, then confirms the controls require login again. Verify cookie attributes and no errors. Normal login writes only rate-limit/session records. Avoid repeated hosted failure attempts: preview and future production can share the owner throttle bucket. Thorough brute-force/replay/expiry tests already ran locally.
+5. Check homepage/no Daily Challenge or Play link, news/transfers, advertising/assets, fixture tile, disabled Predictor/Matchday, Review empty/unavailable states, media/audio and desktop/mobile layout. Keep live controls read-only: no ad uploads/changes, review publication, cron triggering or supporter notification sends. Confirm browser/server logs contain no secrets.
+6. Record acceptance of the exact preview commit and configuration. Production release remains separately approved. If login fails, stop promotion, inspect private configuration and session RPC availability, and fix the precise issue; never weaken RLS, skip throttling or restore the old cookie scheme.
 
-Site URL correction is complete and verified. Explicit approval for creating one owner Auth account has been requested and is pending. No account, factor or allowlist row has been created; preview deployment is not yet authorised.
+Expanded football licensing/retention and quota-reset requirements remain activation gates. Off-device recovery remains outstanding under the owner's accepted local-only risk, not a reinstated blocker. **A$0 additional expenditure. No new features, redesign, production deployment or credential rotation.**

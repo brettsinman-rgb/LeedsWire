@@ -48,6 +48,7 @@ const commands = all ? [
   ["scripts/validate-ad-assets.mjs"],
   ["node_modules/next/dist/bin/next", "build"],
   ["tests/production-smoke.mjs"],
+  ["tests/production-demo-isolation.mjs"],
   ["node_modules/@playwright/test/cli.js", "test", ...args.slice(1)],
 ] : identity ? [["node_modules/@playwright/test/cli.js", "test", "tests/e2e/admin-identity.spec.ts", ...args.slice(1)]] : [args[0] === "--build" ? ["node_modules/next/dist/bin/next", "build"] : ["node_modules/@playwright/test/cli.js", "test", ...args]];
 for (const command of commands) {

@@ -3,8 +3,6 @@ export const socialSharingImageUrl = `${siteUrl}/images/OG-Img.jpg`;
 
 export const publicRoutes = [
   { path: "/matchday", priority: 0.8 },
-  { path: "/play", priority: 0.7 },
-  { path: "/play/guess-the-player", priority: 0.8 },
   {
     path: "/",
     priority: 1,

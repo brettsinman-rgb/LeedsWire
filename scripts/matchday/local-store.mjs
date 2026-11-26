@@ -5,7 +5,7 @@ import { normaliseDetails,standingsSnapshot } from './domain.mjs';
 import { demoBundles,demoTable } from './fixtures.mjs';
 import { persistMatch } from './worker.mjs';
 const holder=globalThis;
-export function isLocalMatchday(){return process.env.LEEDSWIRE_MATCHDAY_MODE==='demo'&&process.env.LEEDSWIRE_ISOLATED_TEST==='1';}
+export function isLocalMatchday(){return process.env.VERCEL_ENV!=='production'&&process.env.LEEDSWIRE_MATCHDAY_MODE==='demo'&&process.env.LEEDSWIRE_ISOLATED_TEST==='1';}
 export async function localMatchdayDatabase(){
  if(!isLocalMatchday())throw Error('Isolated Matchday store only');
  const dir=process.env.LEEDSWIRE_MATCHDAY_LOCAL_DIR||`/tmp/leedswire-matchday-${createHash('sha256').update(process.cwd()).digest('hex').slice(0,12)}`;

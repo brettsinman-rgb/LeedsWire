@@ -38,7 +38,7 @@ export function ScorePredictor({fixtureId='',compact=false,popupFixture}:{fixtur
  const confirmation=notice.startsWith('Prediction submitted')||notice.startsWith('Prediction updated');
  if(compact&&data?.mode==='disabled')return popup?<p role="status" className="py-2 text-xs text-slate-300">Predictions are currently unavailable.</p>:null;
  return <div className={`${styles.shell} ${styles.widget} ${matchdayFont.variable} ${compact?styles.compact:styles.page} ${popup?styles.popup:''}`}>
- {!compact&&<header className={styles.heading}><div><Image src="/images/favicon.png" alt="LeedsWire" width={32} height={32} unoptimized/><div><p>LeedsWire Play</p><h1>Score Predictor</h1></div></div><Link href="/play">More games ↗</Link></header>}
+ {!compact&&<header className={styles.heading}><div><Image src="/images/favicon.png" alt="LeedsWire" width={32} height={32} unoptimized/><div><p>LeedsWire Play</p><h1>Score Predictor</h1></div></div></header>}
  {data?.mode==='demo'&&<p className={styles.demo} role="note"><b>Synthetic match demo.</b> Local testing only.</p>}
  {error&&<div className={styles.warning} role="alert" aria-label="Predictor error">{error} <button type="button" onClick={()=>void load()}>Refresh</button></div>}
  {notice&&!confirmation&&<p className={styles.notice} role="status">{notice}</p>}

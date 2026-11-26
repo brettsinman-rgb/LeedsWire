@@ -5,7 +5,6 @@ import { AdPlacementSet } from "@/components/AdPlacementSet";
 import { NextFixtureTrigger } from "@/components/NextFixturePopup";
 import { Hero } from "@/components/Hero";
 import Link from "next/link";
-import { DailyGame } from "@/components/game/DailyGame";
 import { HomeReview } from "@/components/home/HomeReview";
 import homeStyles from "@/components/home/home.module.css";
 import { MediaChannelNav } from "@/components/MediaChannelNav";
@@ -55,7 +54,6 @@ export default async function Home({ searchParams }: {
             mobileColumns={1}
           />
           <div className={homeStyles.features}>
-            <DailyGame compact />
             <HomeReview />
           </div>
           <ArticleGrid articles={latest.slice(3, 6)} layout="uniform" mobileColumns={1} />

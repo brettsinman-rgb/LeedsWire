@@ -1,5 +1,7 @@
 # Phase 8B — Original design integration
 
+> Subsequent owner refinement: the homepage Daily Challenge has been removed. See [homepage refinement](phase-8b-homepage-refinement.md) for the current preview and checks. The integration report and screenshots below record the earlier state.
+
 26 November 2026 · Local owner acceptance · `phase-8b/original-design-integration`
 
 Phase 8B starts directly from approved **013e0f1**. The unapproved Phase 8 design at **d5b10a0** remains a separate creative exploration. Neither preserved worktree has been overwritten. No merge, push, deployment, production database change, new provider, subscription or additional expenditure has occurred. **A$0.**

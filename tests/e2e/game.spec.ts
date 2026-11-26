@@ -50,9 +50,9 @@ test('public game and admin endpoints reject forged, oversized, cross-site and d
  expect((await request.post('/api/play/answer',{data:{},headers:{origin:'http://localhost:3200',cookie:'leedswire_player=forged'}})).status()).toBe(401);
  for(let i=0;i<13;i++){const r=await request.post('/api/play/answer',{data:{},headers:{origin:'http://localhost:3200'}});expect(r.status()).toBe(i<12?400:429);}
 });
-test('homepage challenge and administration preserve dedicated game routes',async({page},info)=>{
- await page.goto('/');await expect(page.getByRole('region',{name:'Daily Guess the Player',exact:true})).toBeVisible();
- await page.getByRole('link',{name:'Your daily game & progress',exact:false}).click();await expect(page).toHaveURL(/\/play\/guess-the-player$/);await page.goto('/play');
+test('game routes and administration remain available without the homepage challenge',async({page},info)=>{
+ await page.goto('/');await expect(page.getByRole('region',{name:'Daily Guess the Player',exact:true})).toHaveCount(0);
+ await page.goto('/play');
  await page.getByRole('link',{name:'Play today’s challenge'}).click();await expect(page).toHaveURL(/\/play\/guess-the-player$/);
  await admin(page);await page.goto('/admin/games');await expect(page.getByText('104 eligible players',{exact:true})).toBeVisible();
  await page.screenshot({path:`docs/phase-4-evidence/admin-${info.project.name}.png`,fullPage:true});

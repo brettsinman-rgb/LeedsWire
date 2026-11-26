@@ -1,7 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { event as trackEvent } from "@/lib/analytics";
+import { ScorePredictor } from "@/components/predictor/ScorePredictor";
+import type { Matchday } from "@/lib/matchday/types";
 import type { NextFixture, NextFixtureResponse } from "@/types/fixture";
 
 const SEEN_KEY = "leedswire-next-fixture-seen";
@@ -49,10 +52,22 @@ function TeamCrest({ src, team }: { src: string; team: string }) {
   );
 }
 
-export function NextFixturePopup() {
+export function NextFixtureTrigger() {
+  const [unavailable,setUnavailable]=useState(false);
+  useEffect(()=>{const missing=()=>setUnavailable(true);window.addEventListener('leedswire:next-fixture-unavailable',missing);return()=>window.removeEventListener('leedswire:next-fixture-unavailable',missing);},[]);
+  return <div><button type="button" onClick={()=>{setUnavailable(false);window.dispatchEvent(new Event('leedswire:open-next-fixture'));}} className="min-h-11 text-xs font-semibold text-[#ffdd00] underline decoration-white/20 underline-offset-4">Up Next · predict ↗</button>{unavailable&&<p role="status" className="pb-2 text-xs text-slate-300">Next fixture unavailable. Visit Matchday for updates.</p>}</div>;
+}
+
+export function NextFixturePopup({demo=false}:{demo?:boolean}) {
   const [fixture, setFixture] = useState<NextFixture | null>(null);
   const [phase, setPhase] = useState<PopupPhase>("hidden");
   const [isPaused, setIsPaused] = useState(false);
+  const [hasFocus, setHasFocus] = useState(false);
+  const [predictionOpen, setPredictionOpen] = useState(false);
+  const [openRequest, setOpenRequest] = useState(0);
+  const [synthetic, setSynthetic] = useState(false);
+  const returnFocus=useRef<HTMLElement|null>(null);
+  useEffect(()=>{const open=()=>{returnFocus.current=document.activeElement instanceof HTMLElement?document.activeElement:null;setOpenRequest(n=>n+1);};window.addEventListener('leedswire:open-next-fixture',open);return()=>window.removeEventListener('leedswire:open-next-fixture',open);},[]);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const remainingMs = useRef(DISPLAY_DURATION_MS);
   const timerStartedAt = useRef(0);
@@ -67,6 +82,11 @@ export function NextFixturePopup() {
 
     setPhase("hidden");
     setFixture(null);
+    setPredictionOpen(false);
+    setHasFocus(false);
+    setIsPaused(false);
+    returnFocus.current?.focus({preventScroll:true});
+    returnFocus.current=null;
   }, []);
 
   const dismiss = useCallback(
@@ -108,7 +128,7 @@ export function NextFixturePopup() {
     const controller = new AbortController();
 
     try {
-      if (window.sessionStorage.getItem(SEEN_KEY) === "true") {
+      if (!openRequest && window.sessionStorage.getItem(SEEN_KEY) === "true") {
         return () => controller.abort();
       }
     } catch {
@@ -123,17 +143,34 @@ export function NextFixturePopup() {
         });
 
         if (!response.ok) {
+          if(openRequest)window.dispatchEvent(new Event('leedswire:next-fixture-unavailable'));
           return;
         }
 
         const result = (await response.json()) as NextFixtureResponse;
-        const nextFixture = result.fixture;
+        let nextFixture = result.fixture;
+        let isSynthetic = false;
+        // Only the existing isolated demo mode may supply synthetic popup content.
+        // The live official-fixture lookup and its six-hour cache are unchanged.
+        if (!nextFixture && demo) {
+          const response = await fetch('/api/matchday', {cache:'no-store', signal:controller.signal});
+          if (response.ok) {
+            const data = await response.json() as Matchday;
+            const row = data.mode==='demo' ? data.matches.filter(r=>r.match.synthetic && r.match.status==='scheduled' && r.match.precision==='exact' && !r.issue && Date.parse(r.match.kickoff??'')>Date.now()).sort((a,b)=>Date.parse(a.match.kickoff!)-Date.parse(b.match.kickoff!))[0] : null;
+            if (row) {
+              const m=row.match, isHome=m.home.id==='193';
+              nextFixture={homeTeam:m.home.name,awayTeam:m.away.name,opponent:isHome?m.away.name:m.home.name,competition:m.competition.name,kickoffAt:m.kickoff!,venue:m.venue,isHome,leedsCrestUrl:null,opponentCrestUrl:null,matchCentreUrl:`/matchday/${m.id}`,sourceUrl:'/matchday',lastFetchedAt:data.serverNow};
+              isSynthetic=true;
+            }
+          }
+        }
 
         if (
           !nextFixture ||
           !Number.isFinite(Date.parse(nextFixture.kickoffAt)) ||
           Date.parse(nextFixture.kickoffAt) <= Date.now()
         ) {
+          if(openRequest)window.dispatchEvent(new Event('leedswire:next-fixture-unavailable'));
           return;
         }
 
@@ -144,6 +181,8 @@ export function NextFixturePopup() {
             }
 
             setFixture(nextFixture);
+            setSynthetic(isSynthetic);
+            setPredictionOpen(false);
             setPhase("entering");
             remainingMs.current = DISPLAY_DURATION_MS;
             animationFrame = window.requestAnimationFrame(() => {
@@ -162,7 +201,8 @@ export function NextFixturePopup() {
         }
       } catch (error) {
         if (!(error instanceof DOMException && error.name === "AbortError")) {
-          // Fixture failures intentionally remain invisible to visitors.
+          if(openRequest)window.dispatchEvent(new Event('leedswire:next-fixture-unavailable'));
+          // Automatic fixture failures remain invisible; explicit requests get feedback.
         }
       }
     }
@@ -182,7 +222,7 @@ export function NextFixturePopup() {
         window.clearTimeout(removalTimer.current);
       }
     };
-  }, []);
+  }, [demo, openRequest]);
 
   useEffect(() => {
     if (!fixture || phase !== "visible" || hasRecordedView.current) {
@@ -201,7 +241,7 @@ export function NextFixturePopup() {
   }, [fixture, phase]);
 
   useEffect(() => {
-    if (phase !== "visible" || isPaused) {
+    if (phase !== "visible" || isPaused || hasFocus || predictionOpen) {
       return;
     }
 
@@ -218,7 +258,7 @@ export function NextFixturePopup() {
         remainingMs.current - (Date.now() - timerStartedAt.current),
       );
     };
-  }, [dismiss, isPaused, phase]);
+  }, [dismiss, isPaused, hasFocus, predictionOpen, phase]);
 
   useEffect(() => {
     if (phase !== "visible") {
@@ -322,6 +362,8 @@ export function NextFixturePopup() {
             ? "translate-x-0 translate-y-0 opacity-0"
             : "-translate-y-[calc(100%+env(safe-area-inset-top)+var(--lw-header-offset)+1.5rem+1px)] opacity-0 sm:translate-x-[calc(100%+1.5rem+1px)] sm:translate-y-0",
       ].join(" ")}
+      onFocusCapture={()=>setHasFocus(true)}
+      onBlurCapture={event=>{if(!event.currentTarget.contains(event.relatedTarget))setHasFocus(false);}}
       onMouseEnter={() => {
         if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
           setIsPaused(true);
@@ -342,8 +384,8 @@ export function NextFixturePopup() {
       }}
       data-testid="next-fixture-popup"
     >
-      <div className="relative overflow-hidden rounded-[1.15rem] bg-[radial-gradient(circle_at_88%_0%,rgba(255,221,0,0.1),transparent_36%),linear-gradient(145deg,rgba(14,29,48,0.98),rgba(7,24,39,0.98))] p-4 shadow-[0_8px_28px_rgba(0,0,0,0.14)] ring-1 ring-white/[0.12] backdrop-blur-xl sm:p-5">
-        <div className="mb-4 flex items-center justify-between gap-4">
+      <div className="relative max-h-[calc(100dvh-var(--lw-header-offset)-2rem)] overflow-y-auto overscroll-contain rounded-[1.15rem] bg-[radial-gradient(circle_at_88%_0%,rgba(255,221,0,0.1),transparent_36%),linear-gradient(145deg,rgba(14,29,48,0.98),rgba(7,24,39,0.98))] p-4 shadow-[0_8px_28px_rgba(0,0,0,0.14)] ring-1 ring-white/[0.12] backdrop-blur-xl sm:p-5">
+        <div className="sticky -top-4 z-10 -mx-1 mb-3 flex items-center justify-between gap-4 rounded-lg bg-[#0e1d30] px-1 sm:-top-5">
           <p className="text-[0.65rem] font-black uppercase tracking-[0.22em] text-[#ffdd00]">
             Up next
           </p>
@@ -351,16 +393,17 @@ export function NextFixturePopup() {
             type="button"
             aria-label="Close next fixture"
             onClick={() => dismiss("close")}
-            className="flex size-8 items-center justify-center rounded-full text-xl leading-none text-zinc-400 transition hover:bg-white/[0.08] hover:text-white focus:outline-none focus:ring-2 focus:ring-[#ffdd00]/70"
+            className="flex size-11 items-center justify-center rounded-full text-xl leading-none text-zinc-400 transition hover:bg-white/[0.08] hover:text-white focus:outline-none focus:ring-2 focus:ring-[#ffdd00]/70"
           >
             ×
           </button>
         </div>
 
+        {synthetic&&<p className="mb-3 text-[10px] text-[#e9d589]">Synthetic match demo · local testing only.</p>}
         {fixture.matchCentreUrl ? (
           <a
             href={fixture.matchCentreUrl}
-            target="_blank"
+            target={fixture.matchCentreUrl.startsWith("/")?undefined:"_blank"}
             rel="noopener noreferrer"
             onClick={() =>
               trackEvent(
@@ -376,6 +419,11 @@ export function NextFixturePopup() {
         ) : (
           cardContent
         )}
+        <details className="mt-3 border-t border-white/10 pt-1" open={predictionOpen} onToggle={event=>setPredictionOpen(event.currentTarget.open)}>
+          <summary className="flex min-h-11 cursor-pointer items-center justify-between text-xs font-bold text-[#ffdd00]">Make a prediction <span aria-hidden="true">{predictionOpen?'−':'+'}</span></summary>
+          {predictionOpen&&<ScorePredictor compact popupFixture={fixture}/>}
+        </details>
+        <Link href="/matchday" className="inline-flex min-h-11 items-center text-[11px] font-semibold text-slate-300">Matchday Centre · fixtures & results ↗</Link>
       </div>
     </aside>
   );

@@ -38,5 +38,5 @@ test('automatic refresh updates status while cron and summary APIs require autho
  await page.route('**/api/matchday',r=>{calls++;if(calls>1){const row=data.matches.find(r=>r.match.id==='900004')!;row.match.status='postponed';row.match.kickoff=null;}return r.fulfill({json:data});});
  await page.clock.install();await page.goto('/matchday/900004');await expect(page.getByLabel('Match countdown')).toBeVisible();await page.clock.runFor(61000);await expect(page.getByText('Postponed',{exact:true})).toBeVisible();await expect(page.getByLabel('Match countdown')).toHaveCount(0);
  expect((await page.request.get('/api/cron/matchday')).status()).toBe(401);expect((await page.request.get('/api/admin/matchday')).status()).toBe(401);
- await page.clock.resume();await page.goto('/');await page.getByRole('link',{name:/Matchday Centre/}).click();await expect(page).toHaveURL(/\/matchday$/);
+ await page.clock.resume();await page.goto('/');await page.locator('header').first().getByRole('link',{name:'Matchday',exact:true}).click();await expect(page).toHaveURL(/\/matchday$/);
 });

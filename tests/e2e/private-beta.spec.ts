@@ -90,7 +90,7 @@ test.describe("LeedsWire private beta QA", () => {
       await page.goto(route, { waitUntil: "domcontentloaded" });
       await page.waitForTimeout(750);
 
-      await expect(page.locator("header")).toBeVisible();
+      await expect(page.locator("header").first()).toBeVisible();
       await expect(page.getByRole("link", { name: /Premier League News/i })).toBeVisible();
       await expect(page.getByRole("link", { name: /^Media$/i })).toBeVisible();
       await expectNoHorizontalOverflow(page);
@@ -269,7 +269,7 @@ test.describe("LeedsWire private beta QA", () => {
     await expect(page.getByText("The Leeds View").first()).toBeVisible();
 
     await page.getByTestId("video-card").first().click();
-    await expect(page.getByRole("dialog")).toBeVisible();
+    await expect(page.getByRole("dialog").filter({has:page.getByRole("button",{name:"Close video",exact:true})})).toBeVisible();
     await expect(page.getByRole("link", { name: /Watch on YouTube/i })).toBeVisible();
   });
 

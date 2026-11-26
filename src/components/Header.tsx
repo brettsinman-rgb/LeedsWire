@@ -8,9 +8,12 @@ import { PwaInstallCta } from "@/components/PwaInstallCta";
 import { event } from "@/lib/analytics";
 
 const navItems = [
+  { label: "News", href: "/news" },
+  { label: "Transfers", href: "/transfers" },
   { label: "Premier League News", href: "/premier-league-news" },
+  { label: "Matchday", href: "/matchday" },
+  { label: "The Review", href: "/review" },
   { label: "Media", href: "/media" },
-  { label: "Play", href: "/play" },
 ];
 
 export function Header() {
@@ -171,15 +174,16 @@ export function Header() {
             </span>
           </span>
         </Link>
-        <nav className="flex w-full flex-col items-center gap-2 whitespace-nowrap border-t border-black/[0.08] pt-1.5 sm:pt-2 lg:w-auto lg:border-t-0 lg:pt-0 xl:flex-row xl:gap-4">
-          <div className="flex max-w-full items-center justify-center gap-2 min-[375px]:gap-3 sm:gap-6 lg:gap-4">
+        <nav aria-label="Main navigation" className="flex w-full flex-col items-center gap-2 whitespace-nowrap border-t border-black/[0.08] pt-1.5 sm:pt-2 lg:w-auto lg:border-t-0 lg:pt-0 xl:gap-3">
+          <div style={{scrollbarWidth:"none"}} className="flex w-full max-w-[610px] items-center justify-start gap-x-3 gap-y-0 overflow-x-auto overscroll-x-contain sm:gap-x-5 lg:flex-wrap lg:justify-end lg:gap-x-4 lg:overflow-visible">
             {navItems.map((item) => {
-              const isActive = pathname === item.href || (item.href === "/play" && pathname.startsWith("/play/"));
+              const isActive = pathname === item.href || pathname.startsWith(`${item.href}/`);
 
               return (
                 <span key={item.href} className="flex shrink-0 items-center gap-4">
                   <Link
                     href={item.href}
+                    aria-current={isActive ? "page" : undefined}
                     className={
                       isActive
                         ? "inline-flex h-11 shrink-0 items-center border-y-2 border-t-transparent border-b-[#EFBF04] lg:h-9 text-[0.62rem] min-[375px]:text-[0.72rem] font-extrabold uppercase tracking-[0.13em] text-[#EFBF04] transition duration-300"

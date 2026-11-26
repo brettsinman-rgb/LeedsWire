@@ -3,12 +3,12 @@
 :root {
   --background: #06111f;
   --foreground: #f8fafc;
-  --lw-header-offset: 180px;
+  --lw-header-offset: 199px;
 }
 
 @media (min-width: 640px) {
   :root {
-    --lw-header-offset: 222px;
+    --lw-header-offset: 241px;
   }
 }
 

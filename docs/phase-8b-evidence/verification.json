@@ -1,0 +1,90 @@
+{
+  "reviewDate": "2026-11-26",
+  "timezone": "Australia/Brisbane",
+  "branch": "phase-8b/original-design-integration",
+  "base": "013e0f1c42629bbf03180a09ec72f0dfd9dd18c3",
+  "testedCopy": "/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-gPlb9h",
+  "preservedVersions": {
+    "leedswire-phase7b": {
+      "commit": "013e0f1c42629bbf03180a09ec72f0dfd9dd18c3",
+      "clean": true
+    },
+    "leedswire-phase8": {
+      "commit": "d5b10a094109d5324c59accae862e0f595b870a4",
+      "clean": true
+    }
+  },
+  "sourceHashesMatchTestedCopy": {
+    "src/app/globals.css": "5bc8d03f08badaf92a97950aa7ce4c06de121bf8e9637e64fdc12d518492486b",
+    "src/app/page.tsx": "85f52e7c61142b26838307d3081e6150c34fc1c4f7a450953e86c2ac727d2774",
+    "src/components/Header.tsx": "9791c38ed4bd5a86426d913b2b436c95f173a9e66057f3081c91f04190b4d02a",
+    "src/components/NextFixturePopup.tsx": "100406eb14d5c416531647145a404e4ad4850b0bf4226e3c731da80f2f90762b",
+    "src/components/PageShell.tsx": "6efde33e02de808273cf4b3732ad480bd9d1d41e65fbcb5e8c29fd6f7439757f",
+    "src/components/game/DailyGame.tsx": "5973ca39a378661eccca80cf3bc2acd4f52c26631346ff677eda7e8ffdfe5542",
+    "src/components/game/game.module.css": "e54d8eb1c271cda732f4700c9f3794ec4d97c2ba77b28556f1d37cf981353b84",
+    "src/components/home/HomeReview.tsx": "564b4abf09b174ce45c8f16ea8fd4cc6ff4a14fe5199eb17990c240ff7183ac4",
+    "src/components/home/home.module.css": "bd6dac45e54190e01be1f4b86fc056599c357651d5a2c8eaca58f4c74b81d9b6",
+    "src/components/predictor/ScorePredictor.tsx": "ec8475e8316bfa54450498ae560abca4a6474d05d0f102d9a7a94170cd35e634",
+    "src/components/predictor/popupFixture.ts": "ebc791fae7272bddda6f88a8f9875c06170c57a136e1c43579355ad8ce3011c0",
+    "src/components/predictor/predictor.module.css": "90e94b1ccad36a079863eddbd8fe5171649a1bb37454018fd56f7bb3ae734cb0",
+    "tests/e2e/game.spec.ts": "fa2c39a3c6db2807bcb22f5e7ae37bda4abf2d7f452f78e19f8e13b5aa3b2e04",
+    "tests/e2e/home-integration.spec.ts": "6288eb051fc2511725452c23409851585e0ef3a7d9a3597387a7d0df09d390e4",
+    "tests/e2e/hydration.spec.ts": "4e0c47664ecb545b25ad72661003868d83760132122d4ff169e998a42d949c3a",
+    "tests/e2e/matchday.spec.ts": "4889a1ed09c40f129eecba816636d66c4f7583d5489114b59524c3b2ffd01e61",
+    "tests/e2e/private-beta.spec.ts": "7b08b05b833b0ad732cf8def2ee6474ca5bf405740502571e4b561f252b2cc94"
+  },
+  "unchangedPaths": [
+    "src/lib",
+    "src/app/api",
+    "supabase",
+    "scripts",
+    "public",
+    "package.json",
+    "package-lock.json",
+    "vercel.json",
+    "next.config.ts",
+    "src/components/admin",
+    "src/components/matchday",
+    "src/components/reviews",
+    "src/app/matchday",
+    "src/app/review",
+    "src/app/layout.tsx",
+    "src/components/AdSlot.tsx",
+    "src/components/AdPlacementSet.tsx",
+    "src/config",
+    "src/components/Hero.tsx",
+    "src/components/ArticleCard.tsx",
+    "src/components/ArticleGrid.tsx",
+    "src/components/MediaChannelNav.tsx",
+    "src/components/VideoChannelRows.tsx",
+    "src/components/game/PlayerCard.tsx"
+  ],
+  "results": {
+    "browser": {
+      "passed": 237,
+      "failed": 0,
+      "skipped": 6,
+      "skipReason": "Existing fixture-popup animation tests only run on applicable viewports"
+    },
+    "newIntegrationCases": 27,
+    "focusedMobileTests": 19,
+    "domainTests": 94,
+    "securityBoundaryChecks": 51,
+    "databaseSecurityAndIsolatedRestoreChecks": 335,
+    "productionSmokeChecks": 17,
+    "buildTypeScript": "PASS under Node.js 24",
+    "lint": "Zero errors; one pre-existing unused hash warning in tests/matchday/matchday.test.mjs"
+  },
+  "recoveryBundle": "../phase8-approved-recovery.bundle",
+  "recoveryBundleVerified": true,
+  "productionChanges": false,
+  "databaseChanges": false,
+  "mergePushDeployment": false,
+  "newDependencies": false,
+  "expenditureAUD": 0,
+  "screenshots": {
+    "count": 49,
+    "popupCapture": "Same-source isolated local preview on port 3312; only the Next.js development badge is hidden. Locked popup states are simulated synthetic UI states.",
+    "otherCaptures": "Final isolated browser suite; original comparison images from preserved Phase 7B."
+  }
+}

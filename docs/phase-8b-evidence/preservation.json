@@ -1,0 +1,25 @@
+{
+  "recordedBeforePhase8BCommit": true,
+  "versions": [
+    {
+      "worktree": "/Users/brettinman/Desktop/Clubwire_Leeds/leedswire-phase7b",
+      "preview": "http://localhost:3310/",
+      "commit": "013e0f1c42629bbf03180a09ec72f0dfd9dd18c3",
+      "branch": "phase-7b/compact-predictor"
+    },
+    {
+      "worktree": "/Users/brettinman/Desktop/Clubwire_Leeds/leedswire-phase8",
+      "preview": "http://localhost:3311/",
+      "commit": "d5b10a094109d5324c59accae862e0f595b870a4",
+      "branch": "phase-8/premium-website"
+    },
+    {
+      "worktree": "/Users/brettinman/Desktop/Clubwire_Leeds/leedswire-phase8b",
+      "preview": "http://localhost:3312/",
+      "commit": "013e0f1c42629bbf03180a09ec72f0dfd9dd18c3",
+      "branch": "phase-8b/original-design-integration"
+    }
+  ],
+  "originalBundleVerified": true,
+  "explorationPreservedInSeparateWorktreeAndRecoveryRef": true
+}

@@ -1,0 +1,63 @@
+{
+  "reviewDate": "2026-11-26",
+  "timezone": "Australia/Brisbane",
+  "baseline": "3828f2a",
+  "phase7Baseline": "bf45c7a",
+  "isolatedTestCopy": "/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-rCQj2l",
+  "results": {
+    "fullBrowser": {
+      "passed": 210,
+      "failed": 0,
+      "skipped": 6,
+      "skipReason": "Existing viewport-specific fixture-popup animation cases; no new skips"
+    },
+    "targetedPredictorBrowser": {
+      "passed": 24,
+      "failed": 0
+    },
+    "domainAndDatabase": {
+      "passed": 94,
+      "failed": 0
+    },
+    "securityBoundaryChecks": 51,
+    "databaseSecurityAndRecoveryChecks": 335,
+    "productionSmokeChecks": 17,
+    "productionBuild": "PASS",
+    "lint": "PASS with one existing unused hash warning in tests/matchday/matchday.test.mjs"
+  },
+  "sourceHashes": {
+    "src/components/predictor/ScorePredictor.tsx": {
+      "sha256": "3cffd55cb005c5140b34143977c485495a844ee7c53a1190d5111449dd602079",
+      "matchesTestedCopy": true
+    },
+    "src/components/predictor/predictor.module.css": {
+      "sha256": "f6d14c981601813ce29484a118ff2b7acc7a110cf20bc9b98817741f45f31cfa",
+      "matchesTestedCopy": true
+    },
+    "tests/e2e/predictor.spec.ts": {
+      "sha256": "f30ca2a7707d17f3983b89765db5381babdcd7f82134ac0d268796ff95667cc6",
+      "matchesTestedCopy": true
+    },
+    "tests/e2e/predictor-design.spec.ts": {
+      "sha256": "464103e8c937bdd08264bbc611bb1a48906362611f423ae95bf85427e3e49e6b",
+      "matchesTestedCopy": true
+    }
+  },
+  "matchStatsUnchangedFromBaseline": [
+    "src/components/matchday/MatchStats.tsx",
+    "src/components/matchday/match-stats.module.css"
+  ],
+  "protectedPathsUnchanged": [
+    "src/app",
+    "src/lib",
+    "supabase",
+    "scripts",
+    "package.json",
+    "package-lock.json",
+    "vercel.json"
+  ],
+  "productionChanges": false,
+  "mergePushOrDeployment": false,
+  "additionalExpenditureAUD": 0,
+  "screenshotNotice": "Synthetic isolated examples. Locked UI response is browser-mocked; scored UI uses retained output from Phase 7 season simulation. Submitted and community examples use actual isolated server records."
+}

@@ -1,0 +1,29 @@
+{
+  "notice": "Same unsubmitted synthetic fixture, fresh browser identities; header excluded.",
+  "measurements": [
+    {
+      "name": "phase7",
+      "width": 1440,
+      "cardHeight": 751.53125,
+      "widgetHeight": 1122.40625
+    },
+    {
+      "name": "phase7b",
+      "width": 1440,
+      "cardHeight": 395.09375,
+      "widgetHeight": 766.875
+    },
+    {
+      "name": "phase7",
+      "width": 390,
+      "cardHeight": 792.03125,
+      "widgetHeight": 1821.046875
+    },
+    {
+      "name": "phase7b",
+      "width": 390,
+      "cardHeight": 429.09375,
+      "widgetHeight": 840.53125
+    }
+  ]
+}

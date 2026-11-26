@@ -23,6 +23,6 @@ export function ReviewsPage(){
    {featured?<ReviewFeature review={featured} presenter={data.presenter}/>:<section className={view.empty}><h2>The next verdict is on its way.</h2><p>Approved match reviews will appear here after the final whistle.</p></section>}
    <section className={view.archive} aria-label="Review archive"><div className={view.sectionHeading}><h2>Previous reviews</h2><span>{previous.length?`${previous.length} more ${previous.length===1?'review':'reviews'}`:'More after the next match'}</span></div>{previous.length?<div className={view.archiveGrid}>{previous.map(review=><ReviewCard key={review.id} review={review} presenter={data.presenter} onSelect={()=>selectReview(review.id)}/>)}</div>:<p className={view.archiveEmpty}>You’re all caught up. The next verdict lands here once it’s approved.</p>}</section>
   </>}
-  <p className={view.footer}>Original LeedsWire commentary. Fictional AI-generated presenter. Match facts linked to the Matchday Centre.</p>
+  <p className={view.footer}>Original LeedsWire commentary. Fictional AI-generated presenter. Match facts linked to the Matchday Centre. {data?.mode==='provider'&&<>Match data: <a href="https://footballdata.io/" rel="noopener noreferrer" target="_blank">Footballdata.io</a>.</>}</p>
  </div></div>;
 }

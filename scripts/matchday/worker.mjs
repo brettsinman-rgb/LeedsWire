@@ -22,11 +22,19 @@ export async function runMatchday({rpc,get,source='footballdata-io',now=()=>new 
   const scheduleClaim=discover?await rpc('claim',{source,key:'matchday-schedule'}):{};
   // One daily schedule sweep (bounded pagination). Partial lists do not delete stored fixtures.
   if(scheduleClaim.token){
-   const list=await call('/teams/193/matches?limit=100&page=1');
+   let scope='';
+   if(source==='footballdata-io'){
+    const date=new Date(now()),year=date.getUTCFullYear()-(date.getUTCMonth()<6?1:0);
+    const seasons=await call('/leagues/15/seasons');
+    const current=seasons.seasons?.filter(s=>s.year===Number(`${year}${year+1}`));
+    if(current?.length!==1)throw Error('provider_season_ambiguous');
+    scope=`league_id=15&season_id=${current[0].season_id}&`;
+   }
+   const list=await call(`/teams/193/matches?${scope}limit=100&page=1`);
    if(!Array.isArray(list.matches))throw Error('malformed_schedule');
    const pages=list.pagination?.total_pages??1;
    if(!Number.isInteger(pages)||pages<1||pages>3)throw Error('schedule_pagination_requires_review');
-   for(let page=2;page<=pages;page++){const more=await call(`/teams/193/matches?limit=100&page=${page}`);if(!Array.isArray(more.matches))throw Error('malformed_schedule');list.matches.push(...more.matches);}
+   for(let page=2;page<=pages;page++){const more=await call(`/teams/193/matches?${scope}limit=100&page=${page}`);if(!Array.isArray(more.matches))throw Error('malformed_schedule');list.matches.push(...more.matches);}
    list.matches=[...new Map(list.matches.map(m=>[String(m.match_id),m])).values()];
    const known=new Set(state.matchIds??state.matches.map(r=>r.match.id));
    const unseen=list.matches.filter(raw=>!known.has(String(raw.match_id)));let discovered=0;
@@ -40,14 +48,13 @@ export async function runMatchday({rpc,get,source='footballdata-io',now=()=>new 
    if(season){try{table=standingsSnapshot(await call(`/seasons/${season}/standings`),now());if(table)await rpc('standings',{source,table,hash:hash(table)});}catch{/* Optional: absent standings never create league claims. */}}
    await rpc('finish',{source,...scheduleClaim,ok:true,requests,accepted:discovered,next:new Date(Date.parse(now())+(discovered<unseen.length?5*60000:24*3600000)).toISOString()});
    ids=(await rpc('due',{source})).map(r=>r.match.id).slice(0,2);
-   if(!ids.length)ids=list.matches.filter(m=>m.status==='complete').slice(-2).map(m=>String(m.match_id));
   }
   for(const id of ids){
    const detail=await call(`/matches/${id}`);
-   let events=null,stats=null;
+   let events=null,stats=detail.statistics_payload??null;
    if(['complete','live','half_time'].includes(detail.status)){
     try{events=await call(`/matches/${id}/events`);}catch{error='events_unavailable';}
-    try{stats=await call(`/matches/${id}/stats`);}catch{error='statistics_unavailable';}
+    if(!stats)try{stats=await call(`/matches/${id}/stats`);}catch{error='statistics_unavailable';}
    }
    const match=normaliseDetails(detail,events,stats);
    const saved=await persistMatch(rpc,match,{source,checkedAt:now(),...claim,table});if(saved.quarantined)error='match_conflict';else accepted++;

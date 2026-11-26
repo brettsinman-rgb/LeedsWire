@@ -82,7 +82,8 @@ export function MatchdayCentre({matchId}:{matchId?:string}){
  {data&&!data.unavailable&&(matchId?selected?<Details row={{...selected,stale:selected.stale||Boolean(error)}} now={now}/>:<section className={styles.panel}><h1>Match unavailable</h1><Link href="/matchday">Return to Matchday Centre</Link></section>:<>
  <div className={styles.features} id="overview">{next?<Feature row={next} title="Next fixture" now={now}/>:<section className={styles.panel}><h2>Next fixture</h2><p className={styles.empty}>No confirmed upcoming kickoff is available.</p></section>}{latest&&<Feature row={latest} title="Latest result" now={now}/>}</div>
  <FixtureRows rows={upcoming} title="Upcoming fixtures" id="fixtures"/><FixtureRows rows={results} title="Previous results" id="results"/><LeagueTable table={data.table} demo={data.mode==='demo'}/>
- <p className={styles.footnote}>Times are shown in your device’s local timezone. Information updates automatically; postponed and incomplete matches remain labelled. {data.mode==='provider'?'Match data: Footballdata.io.':''}</p>
+ <p className={styles.footnote}>Times are shown in your device’s local timezone. Information updates automatically; postponed and incomplete matches remain labelled.</p>
  </>)}
+ {data?.mode==='provider'&&<p className={styles.footnote}>Match data: <a href="https://footballdata.io/" rel="noopener noreferrer" target="_blank">Footballdata.io</a>.</p>}
  </div></div>;
 }

@@ -17,7 +17,8 @@ export function normaliseDetails(raw,eventsPayload=null,statsPayload=null){
  if(![base.homeExternalId,base.awayExternalId].includes('193'))throw Error('not_leeds');
  const home={id:base.homeExternalId,name:text(raw.home_team?.team_name)},away={id:base.awayExternalId,name:text(raw.away_team?.team_name)};
  if(!home.name||!away.name||!text(raw.league?.name))throw Error('missing_identity');
- const warnings=[];
+ if(eventsPayload?.match_id!=null&&eventsPayload.match_id!==raw.match_id||statsPayload?.match_id!=null&&statsPayload.match_id!==raw.match_id)throw Error('detail_identity_conflict');
+ const warnings=(raw.mapping_warnings??[]).filter(w=>['kickoff_source_conflict','kickoff_not_cross_checked'].includes(w));
  const competition={id:base.competitionExternalId,name:text(raw.league.name),format:['league','cup'].includes(raw.league.format)?raw.league.format:'other'};
  const scope=raw.score?.scope;
  const score=base.homeGoals===null?null:{home:base.homeGoals,away:base.awayGoals,scope:['regular_time','after_extra_time','awarded'].includes(scope)?scope:base.scoreScope,regulation:null,penalties:null};

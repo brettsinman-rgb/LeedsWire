@@ -1,0 +1,54 @@
+✔ win, draw and loss summaries use reconciled facts and no inferred tactical claims (4.210166ms)
+✔ stoppage time, invalid sentinel, own goal, duplicate penalty, unused bench and overturned goals (0.889167ms)
+✔ unknown fields, missing values, conflicts and unsupported statuses fail closed (1.2435ms)
+✔ partial starting XI never appears as a confirmed eleven (0.227375ms)
+✔ postponed, abandoned, extra time and shootout scores remain separate (0.621459ms)
+✔ standings require complete, coherent, fresh rows and matching season (1.583541ms)
+✔ durable confirmation, idempotence, correction audit, stale/conflicting revisions and private permissions (1514.680834ms)
+✔ jobs are leased; concurrent calls, provider failure and retries are bounded and observable (880.597459ms)
+✔ worker imports fixtures, detailed events and standings using the same pipeline without network (985.374917ms)
+(node:57408) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/brettinman/Desktop/Clubwire_Leeds/leedswire-phase8b/src/lib/matchday/display.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/brettinman/Desktop/Clubwire_Leeds/leedswire-phase8b/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ quota reservations count failures, protect notification reserve, deduplicate and block unlicensed use (724.327875ms)
+✔ localised kickoff handles London DST, Brisbane and date-only fixtures without changing stored time (31.740833ms)
+✔ no league implications without a known finish time; shared lineup identities are rejected (0.56925ms)
+✔ schedule pagination is bounded and an elapsed batch stops before another provider call (780.394125ms)
+✔ future completed matches cannot produce a ready review; key substitutes are evidenced by later goals (0.809333ms)
+✔ Matchday reuses an existing Phase 3 fixture identity instead of creating a duplicate (675.084791ms)
+✔ distant fixtures use weekly checks and approach kickoff gradually to limit request usage (0.42225ms)
+✔ 20-team demo standings, form, movement and next opponents are coherent and match the existing Leeds fixtures (0.4715ms)
+✔ epoch establishes UTC and mismatched clock text is rejected (3.438083ms)
+✔ scheduled zero placeholders and negative stats are never published (1.300334ms)
+✔ cross-feed exact kickoff is required; a 30-minute disagreement pauses predictions (0.472833ms)
+✔ stoppage time and penalty marker count once; unused substitutes do not become appearances (0.535917ms)
+✔ substitution direction is outgoing then incoming; unknown own-goal credit fails closed (0.294333ms)
+✔ mismatched event identity and season pagination cannot be combined (0.330833ms)
+✔ club aliases are narrow and retain provider identity (0.08275ms)
+✔ worker scopes current season and uses embedded statistics without a third detail request (1.424458ms)
+✔ server validation rejects forged points/identity/time and invalid scores (1.263041ms)
+✔ SQL exact/outcome scoring is non-cumulative for wins, draws and losses (2.337416ms)
+✔ first submissions, amendments and concurrent stale versions preserve one row per supporter/fixture (16.429541ms)
+✔ database deadline rejects exact kickoff and ignores forged public RPC clocks (9.813959ms)
+✔ a public submission delayed across kickoff uses the clock after scoring locks (712.476708ms)
+✔ early starts lock immediately; a later kickoff cannot reopen an observed start (37.546292ms)
+✔ postponement before kickoff pauses, verified rescheduling reopens and stale kickoff requests fail (38.300166ms)
+✔ an earlier corrected kickoff excludes an entry submitted after the new deadline (13.569875ms)
+✔ cancelled, abandoned and awarded results are void, and replay after play does not reopen (37.091417ms)
+✔ unconfirmed, disputed and unknown-period results cannot score; cup eligibility remains off (23.490458ms)
+✔ confirmed final results score automatically, repeat jobs are idempotent, corrections withhold and replace points (18.647042ms)
+✔ community totals require own submission and five distinct guest records; guest histories remain private (37.031541ms)
+✔ source separation and withdrawn permissions remove public predictions and points (11.085916ms)
+✔ statistics define correct outcomes inclusively and recompute streaks after corrections (0.286833ms)
+✔ anonymous/authenticated roles cannot read any guest data or call private clock/scoring functions (7.519ms)
+✔ a scoring failure does not block Matchday ingestion; admin sees it and public reads fail closed (9.796167ms)
+✔ local snapshot recovery preserves server guest identity, predictions and scoring state (743.59225ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5729.749542

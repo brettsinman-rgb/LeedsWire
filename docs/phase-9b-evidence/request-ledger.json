@@ -1,0 +1,139 @@
+{
+  "cap": 30,
+  "requestsMade": 19,
+  "requests": [
+    {
+      "number": 1,
+      "path": "/account/usage",
+      "at": "2026-11-26T02:54:37.828Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 2,
+      "path": "/leagues/15/seasons",
+      "at": "2026-11-26T02:54:38.572Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 3,
+      "path": "/teams/193/matches?league_id=15&season_id=103535&limit=100&page=1",
+      "at": "2026-11-26T02:54:38.838Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 4,
+      "path": "/seasons/103535/standings",
+      "at": "2026-11-26T02:55:10.287Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 5,
+      "path": "/matches/740745801",
+      "at": "2026-11-26T02:55:11.130Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 6,
+      "path": "/matches/740745801/events",
+      "at": "2026-11-26T02:55:11.353Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 7,
+      "path": "/matches/740745801/stats",
+      "at": "2026-11-26T02:55:11.594Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 8,
+      "path": "/matches/1000023055",
+      "at": "2026-11-26T02:55:11.839Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 9,
+      "path": "/matches/1000023055/events",
+      "at": "2026-11-26T02:55:12.104Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 10,
+      "path": "/matches/1000023055/stats",
+      "at": "2026-11-26T02:55:12.384Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 11,
+      "path": "/matches/905082997",
+      "at": "2026-11-26T02:55:12.757Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 12,
+      "path": "/matches/905082997/events",
+      "at": "2026-11-26T02:55:12.992Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 13,
+      "path": "/matches/905082997/stats",
+      "at": "2026-11-26T02:55:13.231Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 14,
+      "path": "/matches/994840701",
+      "at": "2026-11-26T02:55:13.483Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 15,
+      "path": "/matches/1007804585",
+      "at": "2026-11-26T03:02:44.123Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 16,
+      "path": "/matches/740745801",
+      "at": "2026-11-26T03:02:45.020Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 17,
+      "path": "/matches/1000023055",
+      "at": "2026-11-26T03:02:45.545Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 18,
+      "path": "/matches/905082997",
+      "at": "2026-11-26T03:02:45.842Z",
+      "httpStatus": 200,
+      "status": "success"
+    },
+    {
+      "number": 19,
+      "path": "/account/usage",
+      "at": "2026-11-26T03:11:14.117Z",
+      "httpStatus": 200,
+      "status": "success"
+    }
+  ]
+}

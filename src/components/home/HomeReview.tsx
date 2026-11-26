@@ -38,6 +38,7 @@ export function HomeReview() {
     </Link>
     <h3>{review?.content.title ?? 'Our take. After the final whistle.'}</h3>
     {match ? <><div className={styles.score}><span>{match.home.name}</span><b>{match.score ? `${match.score.home}–${match.score.away}` : '—'}</b><span>{match.away.name}</span></div><p className={styles.date}>{date}{match.score?.scope === 'after_extra_time' ? ' · After extra time' : match.score?.scope === 'as_reported' ? ' · Score period unconfirmed' : ''}{match.score?.penalties ? ' · Penalties: see full review' : ''}</p></> : <p className={styles.date}>{failed ? 'Reviews are temporarily unavailable.' : data ? 'The latest published review will appear here.' : 'Loading the latest review…'}</p>}
+    {match && data?.mode === 'provider' && <p className={styles.date}>Match data: <a href="https://footballdata.io/" rel="noopener noreferrer" target="_blank">Footballdata.io</a>.</p>}
     {data?.mode === 'demo' && <p className={styles.demo}>Synthetic match & sample commentary.</p>}
     <Link className={styles.reviewLink} href="/review">{review?.content.videoId && !review.content.demoVideo ? 'Watch the full review' : 'Read the full review'} <span aria-hidden="true">↗</span></Link>
   </section>;

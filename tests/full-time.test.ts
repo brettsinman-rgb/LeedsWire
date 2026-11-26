@@ -67,6 +67,10 @@ async function main() {
   assert.equal(matchFullTimeFixture(fixture, [match], 123).reason, "provider_fixture_changed");
   const brighton = { ...fixture, homeTeam: "Brighton & Hove Albion", awayTeam: "Leeds United", opponent: "Brighton & Hove Albion", isHome: false };
   assert.ok(matchFullTimeFixture(brighton, [{ ...match, home_team: { team_id: 180, team_name: "Brighton &amp; Hove Albion" }, away_team: { team_id: 193, team_name: "Leeds United" } }], null).match);
+  const coventry = { ...fixture, awayTeam: "Coventry", opponent: "Coventry" };
+  const coventryMatch = { ...match, away_team: { team_id: 209, team_name: "Coventry City FC" } };
+  assert.ok(matchFullTimeFixture(coventry, [coventryMatch], null).match);
+  assert.equal(matchFullTimeFixture(coventry, [{ ...coventryMatch, away_team: { team_id: 999, team_name: "Coventry City FC" } }], null).match, null);
   assert.deepEqual(fullTimeSearchRange("2026-10-01T19:00:00Z"), { from: "2026-09-29", to: "2026-10-03" });
   assert.deepEqual(fullTimeSearchRange("2027-01-01T19:00:00Z"), { from: "2026-12-30", to: "2027-01-03" });
   // Real observed schedule discrepancies: identity is exact, official time stays authoritative.

@@ -1,3 +1,4 @@
+import {providerTeamMatchesName} from '../../scripts/football/club-identity.mjs';
 import { createHash } from "node:crypto";
 import { normalizeDecodedText } from "./text";
 import type { NextFixture } from "../types/fixture";
@@ -81,7 +82,7 @@ export function matchFullTimeFixture(
     const leeds = known.isHome ? match.home_team : match.away_team;
     const opponent = known.isHome ? match.away_team : match.home_team;
     const homeAwayMatched = leeds?.team_id === 193 && typeof leeds.team_name === "string" && teamName(leeds.team_name) === "leedsunited" && opponent?.team_id !== 193;
-    const opponentMatched = typeof opponent?.team_name === "string" && teamName(opponent.team_name) === teamName(known.opponent) &&
+    const opponentMatched = typeof opponent?.team_name === "string" && providerTeamMatchesName(opponent,known.opponent) &&
       Number.isSafeInteger(opponent.team_id) && opponent.team_id! > 0 &&
       (context.opponentId === undefined || opponent.team_id === context.opponentId);
     const competitionMatched = /^(?:England )?Premier League$/i.test(known.competition ?? "") && match.league?.league_id === 15;

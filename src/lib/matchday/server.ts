@@ -1,5 +1,7 @@
 import 'server-only';
 import { matchdayMode,matchdayRpc } from './store';
+import {getFullTimeFixtureList} from '../fixtures';
+import {mapFootballResponse} from '../../../scripts/matchday/footballdata.mjs';
 import { footballDataRequest } from '../footballDataIo';
 import { runMatchday } from '../../../scripts/matchday/worker.mjs';
 import { standingsSnapshot } from '../../../scripts/matchday/domain.mjs';
@@ -15,5 +17,6 @@ export async function matchdayData():Promise<Matchday>{
 }
 export async function updateMatchday(){
  if(matchdayMode()!=='provider')return {status:'disabled',requests:0};
- return runMatchday({rpc:matchdayRpc,get:async(path:string)=>(await footballDataRequest(path,true)).data});
+ const officialFixtures=await getFullTimeFixtureList();
+ return runMatchday({rpc:matchdayRpc,get:async(path:string)=>mapFootballResponse(path,await footballDataRequest(path,true),new Date().toISOString(),{officialFixtures})});
 }

@@ -1,0 +1,97 @@
+{
+  "requests": 19,
+  "lastUsage": 133,
+  "remaining": 1867,
+  "usageMetadata": 132,
+  "usageBody": 133,
+  "fixtures": 30,
+  "completed": 11,
+  "upcoming": 19,
+  "exactUpcoming": 14,
+  "table": {
+    "teams": 20,
+    "leeds": {
+      "position": 7,
+      "played": 11,
+      "won": 4,
+      "drawn": 5,
+      "lost": 2,
+      "goals_for": 14,
+      "goals_against": 9,
+      "points": 17
+    }
+  },
+  "details": [
+    {
+      "id": 740745801,
+      "result": "Chelsea FC 1–4 Leeds United FC",
+      "goals": [
+        "Emanuel Esseh Emegha 25′",
+        "Noah Okafor 28′",
+        "Dominic Nathaniel Calvert-Lewin 53′",
+        "Noah Okafor 58′",
+        "Brenden Russell Aaronson 90+1′"
+      ],
+      "starters": 22,
+      "statistics": 9,
+      "confirmed": true
+    },
+    {
+      "id": 1000023055,
+      "result": "Leeds United FC 1–0 Tottenham Hotspur FC",
+      "goals": [
+        "Noah Okafor 79′"
+      ],
+      "starters": 22,
+      "statistics": 9,
+      "confirmed": true
+    },
+    {
+      "id": 905082997,
+      "result": "Leeds United FC 0–0 Crystal Palace FC",
+      "goals": [],
+      "starters": 22,
+      "statistics": 9,
+      "confirmed": true
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "3714516839",
+      "match": "Coventry City v Leeds United",
+      "provider": "2027-01-30T15:00:00.000Z",
+      "official": "2027-01-31T14:00:00.000Z"
+    },
+    {
+      "id": "3714516922",
+      "match": "Leeds United v Chelsea",
+      "provider": "2027-01-23T15:00:00.000Z",
+      "official": "2027-01-25T20:00:00.000Z"
+    },
+    {
+      "id": "3714516889",
+      "match": "Tottenham Hotspur v Leeds United",
+      "provider": "2027-01-16T15:00:00.000Z",
+      "official": "2027-01-17T16:30:00.000Z"
+    },
+    {
+      "id": "740745820",
+      "match": "Aston Villa v Leeds United",
+      "provider": "2026-12-26T15:00:00.000Z",
+      "official": "2026-12-26T12:30:00.000Z"
+    },
+    {
+      "id": "1007804585",
+      "match": "Manchester City v Leeds United",
+      "provider": "2026-12-02T20:00:00.000Z",
+      "official": "2026-12-02T19:30:00.000Z"
+    }
+  ],
+  "predictor": {
+    "realResultPoints": "3/1/0 PASS",
+    "realUpcomingSubmitAmend": "PASS",
+    "simulatedKickoffLock": "PASS",
+    "conflictingKickoffsBlocked": 5
+  },
+  "permission": "Disposable test assumption only; commercial and retention permissions remain unverified"
+}

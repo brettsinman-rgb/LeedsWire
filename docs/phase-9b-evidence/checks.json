@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-26",
+  "node": "24.22.3",
+  "nativeAndDomainTests": {
+    "passed": 42,
+    "failed": 0
+  },
+  "browser": {
+    "passed": 18,
+    "failed": 0,
+    "viewports": [
+      "desktop",
+      "tablet",
+      "mobile"
+    ]
+  },
+  "productionBuild": "PASS - isolated dummy credentials and blocked application network",
+  "typescript": "PASS",
+  "targetedLint": "PASS - no warnings",
+  "fullTimeRegression": "PASS - compiled full-time and adapter tests, mocked provider and sends",
+  "localCaptureReplay": "PASS - disposable database through migration 018; permission model is test-only",
+  "liveNotificationDelivery": "NOT VERIFIED - no sends authorised or attempted",
+  "productionChanges": false,
+  "expenditureAUD": 0
+}

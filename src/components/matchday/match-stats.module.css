@@ -1,0 +1,39 @@
+.comparison {
+ font-family:var(--font-matchday),Arial,sans-serif;
+ color:#123957;
+ background:#f7f9fb;
+ border:1px solid #e0e6eb;
+ border-radius:14px;
+ padding:18px 20px 6px;
+ margin-top:16px;
+ min-width:0;
+}
+.teams {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding-bottom:17px;border-bottom:1px solid #dce4eb;}
+.teams>div:last-child {text-align:right;}
+.teams span {display:block;font-size:9px;font-weight:750;text-transform:uppercase;letter-spacing:.1em;color:#536575;margin-bottom:6px;}
+.teams strong {display:block;font-size:13px;line-height:1.5;font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere;}
+.teams strong::before {content:'';display:inline-block;width:6px;height:6px;background:#194c72;border-radius:50%;margin:0 7px 2px 0;}
+.teams>div:last-child strong::before {background:#d5ad24;}
+.list {margin:0;}
+.stat {padding:15px 0 17px;border-bottom:1px solid #e5eaee;}
+.stat:last-child {border:0;}
+.stat dt {text-align:center;font-size:11px;font-weight:700;line-height:1.5;letter-spacing:.01em;color:#536575;margin-bottom:4px;}
+.stat dd {display:grid;grid-template-columns:minmax(38px,auto) minmax(0,1fr) minmax(38px,auto);align-items:center;gap:13px;margin:0;}
+.value {font-size:23px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2;letter-spacing:-.035em;white-space:nowrap;}
+.value:last-child {text-align:right;}
+.bars {display:grid;grid-template-columns:1fr 1fr;gap:5px;align-items:center;}
+.track {height:7px;border-radius:3px;background:#e3e9ee;display:flex;overflow:hidden;}
+.track:first-child {justify-content:flex-end;}
+.track i {display:block;background:#194c72;height:100%;border-radius:3px;}
+.track:last-child i {background:#d5ad24;}
+.bars[data-complete=false] {opacity:0;}
+.empty {font-size:12px;line-height:1.7;color:#536575;padding:16px 0;}
+@media(max-width:700px){
+ .comparison{padding:15px 13px 3px;border-radius:12px;}
+ .teams{gap:16px;padding-bottom:14px;}
+ .teams strong{font-size:12px;}
+ .stat{padding:13px 0 15px;}
+ .stat dd{gap:9px;grid-template-columns:minmax(33px,auto) minmax(0,1fr) minmax(33px,auto);}
+ .value{font-size:21px;}
+ .track{height:6px;}
+}

@@ -41,11 +41,11 @@ test('premium layout retains aligned rows, 20 clubs, local font and accessible f
    await region.evaluate(el=>el.scrollLeft=el.scrollWidth);await page.screenshot({path:`docs/phase-5c-evidence/table-expanded-${width}.png`,scale:'css',style:'nextjs-portal{display:none}'});
    await page.getByRole('button',{name:'Key statistics',exact:true}).click();
   }
-  await page.goto('/matchday/900001');await expect(page.getByRole('region',{name:'Match statistics'})).toBeVisible();
+  await page.goto('/matchday/900001');await expect(page.getByRole('region',{name:'Match stats'})).toBeVisible();
   await expect(page.locator('[class*="lineups"] li')).toHaveCount(22);
   await expect(page.getByText('58%',{exact:true})).toBeVisible();await expect(page.getByText('Substitution · Leeds United · off → on')).toBeVisible();
   await capture(page,`match-${width}`);
-  await page.getByRole('region',{name:'Match statistics'}).screenshot({path:`docs/phase-5c-evidence/statistics-${width}.png`,scale:'css'});
+  await page.getByRole('region',{name:'Match stats'}).screenshot({path:`docs/phase-5c-evidence/statistics-${width}.png`,scale:'css'});
  }
  expect(fontRequests.length).toBeGreaterThan(0);expect(fontRequests.every(url=>['localhost','127.0.0.1'].includes(new URL(url).hostname))).toBe(true);
 });
@@ -62,7 +62,7 @@ test('missing movement, form and next opponents stay explicitly unavailable',asy
  await expect(table.getByLabel('Next opponent:',{exact:false})).toHaveCount(0);
 });
 test('section links work from detail pages and direct bookmarked URLs after asynchronous data loads',async({page})=>{
- await page.goto('/matchday/900001');await expect(page.getByRole('region',{name:'Match statistics'})).toBeVisible();
+ await page.goto('/matchday/900001');await expect(page.getByRole('region',{name:'Match stats'})).toBeVisible();
  await page.getByRole('navigation',{name:'Matchday sections'}).getByRole('link',{name:'League Table',exact:true}).click();
  await expect(page).toHaveURL(/\/matchday#league-table$/);await expect(page.locator('#league-table')).toBeInViewport();
  await expect(page.getByRole('navigation',{name:'Matchday sections'}).getByRole('link',{name:'League Table',exact:true})).toHaveAttribute('aria-current','location');

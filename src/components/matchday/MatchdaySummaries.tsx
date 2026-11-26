@@ -5,6 +5,7 @@ import Image from 'next/image';
 import type { Incident,MatchRow,Statistic } from '@/lib/matchday/types';
 import { kickoffLabel } from '@/lib/matchday/display';
 import styles from './matchday.module.css';
+import {MatchStats} from './MatchStats';
 import { matchdayFont } from './font';
 
 type Summary={
@@ -63,7 +64,7 @@ export function MatchdaySummaries(){
       <h3>Key substitutions</h3>{summary!.keySubstitutions.length?<Incidents events={summary!.keySubstitutions} row={row}/>:<p className={styles.tableNote}>No key substitution established by these match facts.</p>}
       <h3>Recorded player contributions</h3>{summary!.playerPerformances.length?<ul className={styles.summaryFacts}>{summary!.playerPerformances.map(p=><li key={p.playerId}>{p.name} · {p.goals} {p.goals===1?'goal':'goals'}</li>)}</ul>:<p className={styles.tableNote}>No Leeds scoring contribution recorded.</p>}
      </section>
-     <section className={`${styles.panel} ${styles.statistics}`} aria-label="Summary statistics"><h2>Match statistics</h2><div className={styles.statLegend}><span>{row.match.home.name}</span><span>{row.match.away.name}</span></div>{summary!.statistics.map(s=>{const total=s.home+s.away;return <div className={styles.stat} key={s.key}><div><strong>{s.home}{s.unit==='percent'?'%':''}</strong><span>{s.label}</span><strong>{s.away}{s.unit==='percent'?'%':''}</strong></div><div className={styles.bars} aria-hidden="true"><span style={{width:`${total?s.home/total*100:50}%`}}/><span style={{width:`${total?s.away/total*100:50}%`}}/></div></div>;})}{!summary!.statistics.length&&<p className={styles.empty}>Verified statistics are unavailable.</p>}</section>
+     <section className={`${styles.panel} ${styles.statistics}`} aria-label="Summary statistics"><h2>Match stats</h2><MatchStats home={row.match.home.name} away={row.match.away.name} stats={summary!.statistics}/></section>
     </div>
     <section className={`${styles.panel} ${styles.summaryContent}`}><h2>Supported talking points</h2><ul className={styles.summaryFacts}>{summary!.talkingPoints.map((p,i)=><li key={i}>{p.fact??(p.type==='late_goal'?`${p.player} scored at ${p.time}.`:`${summary!.statistics.find(s=>s.key===p.metric)?.label??p.metric}: ${p.home}–${p.away} (home–away).`)}<small>{p.basis}</small></li>)}</ul>
      <h3>League snapshot</h3>{summary!.leaguePosition?<p className={styles.tableNote}>Position {summary!.leaguePosition.position} · {summary!.leaguePosition.points} points · {kickoffLabel(summary!.leaguePosition.asOf,'exact')}. {summary!.leaguePosition.claim}</p>:<p className={styles.tableNote}>No verified league-position implications.</p>}

@@ -14,7 +14,7 @@ test('Matchday shows labelled fixtures, local time, countdown, latest result and
  await mkdir('docs/phase-5-evidence',{recursive:true});await page.screenshot({path:`docs/phase-5-evidence/matchday-${info.project.name}.png`,fullPage:true,scale:'css',style:'nextjs-portal{display:none}'});
 });
 test('detail pages render scorers, stoppage time, starting XIs, substitutions, cards and comparison bars',async({page},info)=>{
- await page.goto('/matchday/900001');await expect(page.getByRole('heading',{name:'Match statistics',exact:true})).toBeVisible();
+ await page.goto('/matchday/900001');await expect(page.getByRole('heading',{name:'Match stats',exact:true})).toBeVisible();
  await expect(page.getByText('90+2′',{exact:true})).toBeVisible();await expect(page.getByText('Substitution · Leeds United · off → on')).toBeVisible();
  await expect(page.getByText('Yellow card · Northbridge Athletic')).toBeVisible();
  await expect(page.getByRole('heading',{name:'Starting lineups',exact:true})).toBeVisible();expect(await page.locator('[class*="lineups"] li').count()).toBe(22);

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import type {Match} from '@/lib/matchday/types';
 import type {Presenter,PublicReview,ReviewContent} from '@/lib/reviews/types';
 import {kickoffLabel} from '@/lib/matchday/display';
+import {MatchStats} from '@/components/matchday/MatchStats';
 import {ClubCrest} from '@/components/matchday/ClubCrest';
 import styles from './review.module.css';
 import view from './review-presentation.module.css';
@@ -37,12 +38,12 @@ function GoalList({match,side}:{match:Match;side:'home'|'away'}){
  const goals=match.events.filter(e=>['goal','own_goal','penalty_goal'].includes(e.kind)&&e.side===side);
  return <>{goals.length?goals.map(g=><p key={g.key}>{g.player.name} <b>{g.time.label}</b>{g.kind==='own_goal'?' (OG)':g.kind==='penalty_goal'?' (pen)':''}</p>):<p>{match.coverage.events==='complete'?'No goals recorded':'Scorers unavailable'}</p>}</>;
 }
-function MatchFigures({match}:{match:Match}){
- return match.stats.length>0?<details className={styles.statDetails}><summary>Match figures</summary><dl>{match.stats.map(s=><div key={s.key}><dt>{s.label}</dt><dd>{s.home}{s.unit==='percent'?'%':''} – {s.away}{s.unit==='percent'?'%':''}</dd></div>)}</dl><small>Home – away</small></details>:null;
+function ReviewMatchStats({match}:{match:Match}){
+ return match.stats.length>0?<details className={styles.statDetails}><summary>Match stats</summary><MatchStats home={match.home.name} away={match.away.name} stats={match.stats}/></details>:null;
 }
 export function MatchFacts({match,compact=false}:{match:Match;compact?:boolean}){
  return <div className={styles.matchFacts}><p className={styles.metadata}>{match.competition.name} · {match.season.label}</p><div className={styles.scoreboard}><strong>{match.home.name}</strong><b>{match.score?`${match.score.home}–${match.score.away}`:'—'}</b><strong>{match.away.name}</strong></div><p className={styles.matchDate}>{kickoffLabel(match.kickoff,match.precision)} · {match.status==='awarded'?'Awarded result':'Full time'}</p><ScoreNotes match={match}/>
- {!compact&&<><div className={styles.scorers}>{(['home','away'] as const).map(side=><div key={side}><h3>{match[side].name}</h3><GoalList match={match} side={side}/></div>)}</div><MatchFigures match={match}/><Link className={styles.textLink} href={`/matchday/${match.id}`}>Full match details & statistics ↗</Link></>}
+ {!compact&&<><div className={styles.scorers}>{(['home','away'] as const).map(side=><div key={side}><h3>{match[side].name}</h3><GoalList match={match} side={side}/></div>)}</div><ReviewMatchStats match={match}/><Link className={styles.textLink} href={`/matchday/${match.id}`}>Full match details & statistics ↗</Link></>}
  </div>;
 }
 function ReviewScoreboard({match}:{match:Match}){
@@ -55,7 +56,7 @@ function ReviewScoreboard({match}:{match:Match}){
    <div className={view.homeGoals} aria-label={`${match.home.name} goalscorers`}><GoalList match={match} side="home"/></div>
    <div className={view.awayGoals} aria-label={`${match.away.name} goalscorers`}><GoalList match={match} side="away"/></div>
   </div>
-  <ScoreNotes match={match}/><MatchFigures match={match}/>
+  <ScoreNotes match={match}/><ReviewMatchStats match={match}/>
   <Link className={view.matchLink} href={`/matchday/${match.id}`}>Full match details & statistics ↗</Link>
  </div>;
 }

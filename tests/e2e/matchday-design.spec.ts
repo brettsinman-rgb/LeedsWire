@@ -26,14 +26,14 @@ test('editorial overview retains readable light surfaces, table, keyboard focus 
  if(info.project.name==='mobile'){await page.setViewportSize({width:320,height:720});await capture(page,'matchday-narrow',info);}
 });
 test('detail and statistics retain all figures; positive colour only marks a confirmed Leeds win',async({page},info)=>{
- await page.goto('/matchday/900001');await expect(page.getByRole('region',{name:'Match statistics'})).toBeVisible();
+ await page.goto('/matchday/900001');await expect(page.getByRole('region',{name:'Match stats'})).toBeVisible();
  await expect(page.locator('[class*="positive"]')).toHaveText('Full time');
  await expect(page.getByText('58%',{exact:true})).toBeVisible();await expect(page.getByText('1.84',{exact:true})).toBeVisible();
- await capture(page,'detail',info);await page.getByRole('region',{name:'Match statistics'}).screenshot({path:`docs/phase-5b-evidence/stats-${info.project.name}.png`,scale:'css'});
+ await capture(page,'detail',info);await page.getByRole('region',{name:'Match stats'}).screenshot({path:`docs/phase-5b-evidence/stats-${info.project.name}.png`,scale:'css'});
  for(const [id,name] of [['900002','draw'],['900003','loss'],['900004','upcoming'],['900006','postponed']]){
   await page.goto(`/matchday/${id}`);await expect(page.getByRole('heading',{name:'Starting lineups',exact:true})).toBeVisible();await expect(page.locator('[class*="positive"]')).toHaveCount(0);await capture(page,name,info);
  }
- if(info.project.name==='mobile'){await page.setViewportSize({width:320,height:720});await page.goto('/matchday/900001');await expect(page.getByRole('region',{name:'Match statistics'})).toBeVisible();await capture(page,'detail-narrow',info);}
+ if(info.project.name==='mobile'){await page.setViewportSize({width:320,height:720});await page.goto('/matchday/900001');await expect(page.getByRole('region',{name:'Match stats'})).toBeVisible();await capture(page,'detail-narrow',info);}
 });
 test('warning, unconfirmed, empty and failed-data states remain legible on the revised surfaces',async({page},info)=>{
  const data=await (await page.request.get('/api/matchday')).json() as Matchday;

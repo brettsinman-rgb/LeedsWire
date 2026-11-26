@@ -4,6 +4,6 @@
 @media(max-width:360px){.wrap{padding-inline:12px}.masthead h1{font-size:35px}.sectionHeading h2{font-size:18px}.feature{padding:17px 13px}.scoreboard{gap:10px}.scoreboard>strong{font-size:13px}.featureBody>h2{font-size:28px}.brand>div{gap:8px}.brand b{max-width:115px}.archiveCard{grid-template-columns:85px minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.shell *{scroll-behavior:auto}}
 
-.statDetails{margin-top:14px;color:var(--muted);font-size:11px}.statDetails summary{cursor:pointer;min-height:35px;display:list-item;padding-top:7px;font-weight:750;color:var(--ink)}.statDetails dl>div{display:flex;justify-content:space-between;gap:15px;padding:7px 0;border-bottom:1px solid var(--line)}.statDetails dd{font-weight:750;color:var(--ink);font-variant-numeric:tabular-nums}.statDetails small{display:block;margin:7px 0;font-size:10px}
+.statDetails{margin-top:14px;color:var(--muted);font-size:11px}.statDetails summary{cursor:pointer;min-height:35px;display:list-item;padding-top:7px;font-weight:750;color:var(--ink)}
 
 .seasonFilter{display:flex;align-items:center;gap:9px}.seasonFilter label{font-size:12px;color:var(--muted)}

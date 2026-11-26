@@ -1,0 +1,23 @@
+
+> leedswire@0.1.0 test:e2e
+> node scripts/run-isolated-regression.mjs tests/e2e/match-stats.spec.ts
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-EIz6Ce
+
+added 383 packages in 5s
+[WebServer] [LeedsWire news] live RSS disabled for source {
+[WebServer]   source: 'Leeds United Official',
+[WebServer]   ingestionType: 'html',
+[WebServer]   reason: 'HTML ingestion is not implemented for the official Leeds United site.'
+[WebServer] }
+
+Running 6 tests using 1 worker
+
+  ✓  1 [desktop] › tests/e2e/match-stats.spec.ts:17:5 › shared Match stats retains supplied values, home/away orientation and responsive comparison graphics (6.4s)
+  ✓  2 [desktop] › tests/e2e/match-stats.spec.ts:33:5 › additional supplied metrics render without fabricated values or nonempty zero bars (913ms)
+  ✓  3 [tablet] › tests/e2e/match-stats.spec.ts:17:5 › shared Match stats retains supplied values, home/away orientation and responsive comparison graphics (2.1s)
+  ✓  4 [tablet] › tests/e2e/match-stats.spec.ts:33:5 › additional supplied metrics render without fabricated values or nonempty zero bars (975ms)
+  ✓  5 [mobile] › tests/e2e/match-stats.spec.ts:17:5 › shared Match stats retains supplied values, home/away orientation and responsive comparison graphics (3.7s)
+  ✓  6 [mobile] › tests/e2e/match-stats.spec.ts:33:5 › additional supplied metrics render without fabricated values or nonempty zero bars (902ms)
+
+  6 passed (20.3s)

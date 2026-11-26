@@ -23,7 +23,7 @@ test('public reviews show linked verified facts, disclosure, reverse chronology 
  for(const[width,height]of sizes){await page.setViewportSize({width,height});await page.goto('/review');await expect(page.getByRole('region',{name:'Featured match review'})).toBeVisible();await expect(page.getByText('90 minutes of football. 60 seconds of Aussie banter.')).toBeVisible();
  await expect(page.locator('iframe')).toHaveCount(0);await expect(page.getByRole('note')).toContainText('Synthetic matches');await expect(page.getByText('Fictional AI-generated presenter. Videos created and approved by LeedsWire.')).toBeVisible();await expect(page.getByRole('link',{name:'Full match details & statistics ↗'})).toHaveAttribute('href','/matchday/900001');
  const box=await page.locator('[class*="videoFrame"]').boundingBox();expect(box!.width/box!.height).toBeCloseTo(9/16,2);if(width>1000)expect(box!.height).toBeLessThan(550);
- await page.getByText('Match figures',{exact:true}).click();await expect(page.getByText('58% – 42%',{exact:true})).toBeVisible();await page.getByText('Match figures',{exact:true}).click();
+ await page.getByText('Match stats',{exact:true}).click();await expect(page.getByRole('group',{name:'Possession',exact:true})).toContainText('58%');await expect(page.getByRole('group',{name:'Possession',exact:true})).toContainText('42%');await page.getByText('Match stats',{exact:true}).click();
  await capture(page,`review-${width}`);
  }
  const data=await(await page.request.get('/api/reviews')).json() as PublicReviews;expect(data.reviews.map(r=>r.id)).toEqual(['900001','900002']);expect(JSON.stringify(data)).not.toContain('DEMONSTRATION SCRIPT');

@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Australia/Brisbane",
+  "baseline": "bf45c7a70e3b3a72ed853fa565d9c701962bdddb",
+  "branch": "ui/match-stats",
+  "scope": "UI presentation only",
+  "productionChanged": false,
+  "additionalExpenditureAUD": 0,
+  "results": {
+    "build": "PASS",
+    "fullBrowser": {
+      "passed": 204,
+      "failed": 0,
+      "existingViewportSkips": 6
+    },
+    "finalComparisonBrowser": {
+      "passed": 6,
+      "failed": 0
+    },
+    "domainTests": 94,
+    "securityChecks": 51,
+    "databaseSecurityAndRestoreChecks": 335,
+    "productionSmokeChecks": 17,
+    "lintErrors": 0,
+    "unchangedLintWarnings": 1
+  },
+  "screenshots": 20,
+  "viewportWidths": [
+    1920,
+    1440,
+    834,
+    390,
+    320
+  ],
+  "unchangedProtectedPaths": [
+    "scripts",
+    "src/lib",
+    "supabase",
+    "package.json",
+    "package-lock.json",
+    "vercel.json",
+    "src/app"
+  ],
+  "testCopies": {
+    "full": "/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-MmSPuY",
+    "finalComparison": "/var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-EIz6Ce"
+  },
+  "note": "All final application files match the successful full build/regression copy. Only screenshot filename, crop height and header masking changed in the new test helper afterward; final comparison tests and lint pass. Module crops keep the tested width and use extra capture height to avoid clipping by the fixed header.",
+  "sourceFiles": {
+    "src/components/matchday/MatchStats.tsx": {
+      "sha256": "5e463f546a91429e680a1a2305d069ef44c633e25d623490d9bd4b94bb9d2f47",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "src/components/matchday/MatchdayCentre.tsx": {
+      "sha256": "750816d26b388f66c4e2f9d359964dc418b9e1edbca6b8be8bf363121eafed95",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "src/components/matchday/MatchdaySummaries.tsx": {
+      "sha256": "b941bcee0003236874a2e39113d3c2bd7d248da6c5c987de872a60c3c3ca8d25",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "src/components/matchday/match-stats.module.css": {
+      "sha256": "36d8802f0a1da48e35fb7be9d22adb99809a500f4e94e32aeab3437f979bc448",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "src/components/reviews/ReviewShared.tsx": {
+      "sha256": "ab8906e8fba1cff293293a3b40a967dc363517aebac941754a7b5bcd6b1856cb",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "src/components/reviews/review.module.css": {
+      "sha256": "efbd3e9debeabc832148f164c9621ee737bfe944f183ba20ccc0e4f056961a1a",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "tests/e2e/match-stats.spec.ts": {
+      "sha256": "1f368efe7c7ebb857021ece036a2287199ded60939df240d71b502e0436a1747",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": false
+    },
+    "tests/e2e/matchday-design.spec.ts": {
+      "sha256": "ba7fc1369a81238c963b848e24a26836f904156addbafadd50385cb0f440b11d",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "tests/e2e/matchday-premium.spec.ts": {
+      "sha256": "419b9ac4b6fcfc43bec4f162fb60919f05ba70366e5b5efc96dc80d8dc867e54",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "tests/e2e/matchday.spec.ts": {
+      "sha256": "4bf06f33ffa6387666cddc5fa2e330bfb904a00cd519d54267426532a09d8b3e",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    },
+    "tests/e2e/reviews.spec.ts": {
+      "sha256": "d05974d2a401f80d421e5ff827f87fb489d2e56fd707f5748e541f6ba43f4785",
+      "matchesFinalBrowserCopy": true,
+      "matchesFullBuildCopy": true
+    }
+  }
+}

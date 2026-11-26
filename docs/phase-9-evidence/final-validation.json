@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-26",
+  "node": "24.22.3",
+  "build": "PASS",
+  "browser": {
+    "passed": 15,
+    "failed": 0,
+    "skipped": 0
+  },
+  "productionDemoIsolation": {
+    "passed": 5,
+    "failed": 0
+  },
+  "sourceHashesMatchingBuiltCopy": {
+    "src/lib/matchday/store.ts": "aaca7a5950e63ec74f36b88435b9f898d070bac5408c6e616dbefd61f9e36657",
+    "scripts/matchday/local-store.mjs": "67e99cec294b512ba24337cbbc81e95dff6b6b147242b1198fa8069896a857d2",
+    "src/components/predictor/ScorePredictor.tsx": "14cdfe98f2ac59bf466c6e30f541b9e0ef1afcc6693d1d20a1c1d4ec0e9dd6be",
+    "src/config/site.ts": "569a8d89945a7b28e30d1ffa6057f45a3c19f0ff2b714c833d60eb788a03f265",
+    "tests/e2e/home-integration.spec.ts": "bbec05cbaa75dbfa791fc9c176f1f475d5614f231be9f5ebdf7a39cdc8200c34",
+    "tests/production-demo-isolation.mjs": "de700495a044e82b656e0b825d86f35c1d6b836715ce27d72adb5f965115a612"
+  },
+  "runnerChange": "Existing full regression sequence now invokes the passing demo-isolation check after production smoke; no application change.",
+  "releaseCodeCommit": "acb3c2c"
+}

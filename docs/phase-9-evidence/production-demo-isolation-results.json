@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/api/matchday",
+    "result": "PASS: production rejects demo flags, empty response, no guest cookie"
+  },
+  {
+    "path": "/api/reviews",
+    "result": "PASS: production rejects demo flags, empty response, no guest cookie"
+  },
+  {
+    "path": "/api/predictor",
+    "result": "PASS: production rejects demo flags, empty response, no guest cookie"
+  },
+  {
+    "path": "/sitemap.xml",
+    "result": "PASS: game and Play hub not advertised"
+  },
+  {
+    "check": "Direct local seeder invocation",
+    "result": "PASS: refused in production"
+  }
+]

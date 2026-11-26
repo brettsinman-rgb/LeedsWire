@@ -1,0 +1,46 @@
+{
+  "candidate": "eac33a23c7e9f895068ae98552fb736a3057b9e0",
+  "migrationSha256": {
+    "001_ad_settings.sql": "809ba08db32557397de19713d2fc8f3c9ace05c9db47877d2c070eeff3bb2542",
+    "002_ad_creatives.sql": "bc711000405a0243d99018e2bce4164ad6f0847ab8a8a83294e5e72e176c0b72",
+    "003_ad_creative_variants.sql": "64afd36507aa35161ec2e9e833a62a4aa8dae18242ace4dcb29ad9f928468949",
+    "004_html5_creatives.sql": "e1a7037d7334c1338da44782360a43f2af0fd90216743258acfad4d4db47cd36",
+    "005_article_ratings.sql": "c78eec0fdac9d070f2e902e272923c1a7b7ccf1b0ef049e13cbb31f4f0fb9606",
+    "006_push_notifications.sql": "772ceee7bcebf1b0c8a7dcfaaec33f93eb6d63ea9f881a9f3e78a9cb290a44a2",
+    "007_daily_leeds_brief.sql": "55037a2fe340e0e8c4fb2f629d6bb60b033476d30fdfdc33fc40a5bfd518f438",
+    "008_daily_brief_observability.sql": "e3942cf864e84d815809d45896294432ee3a214bd5ba0bc2da01d9181218555a",
+    "009_full_time_monitor.sql": "9220fb226290e2dce51336fe5bb81e380dc67c3b9d3b0b00a7795db4ed04e448",
+    "010_restrict_application_permissions.sql": "f7e11b795451f91db8dbb13c31168fd1c43d6ca906c65ecffd18ff1f4b595344",
+    "011_admin_sessions_and_request_limits.sql": "ee092dbdc931a711e79d813b739be8f83eab53b4d9f50d15662163d61c52163b",
+    "012_bind_push_subscription_keys.sql": "328a083f5bd68bc29ff1ba4c635cad457c0289d9e89df35b7796a22a655ac9d9",
+    "013_football_foundation.sql": "d07d404ba051258926b45c53775b23db9790a58d4f24c7d683d98436733fab82",
+    "014_football_ingestion.sql": "1ece911bb4cce32025851c0608f7332962aaa2b1ed42c6a36bc1624715971518",
+    "015_daily_player_game.sql": "0b88ab6ac784ee2cdf8adc1f924eefeebf5e021139a68c5e6efcb1085720e587",
+    "016_matchday_centre.sql": "6cdde289ce18e6cb4ce3d9d9ad54a67fcd5104afc99440a8c3fcf00d8602b061",
+    "017_match_reviews.sql": "ae50a529288acd1fa5e5a144df3c8141625ad3c1038595cb7b057a0d26f31a37",
+    "018_score_predictor.sql": "23ce07bed85db4729ac86a94027f5654e2fa3057fc3b2d7597bc5601a55e6785"
+  },
+  "preservedWorktrees": {
+    "leedswire-phase7b": {
+      "commit": "013e0f1c42629bbf03180a09ec72f0dfd9dd18c3",
+      "clean": true
+    },
+    "leedswire-phase8": {
+      "commit": "d5b10a094109d5324c59accae862e0f595b870a4",
+      "clean": true
+    }
+  },
+  "recoveryRefs": [
+    "recovery/phase8-approved-013e0f1 013e0f1c42629bbf03180a09ec72f0dfd9dd18c3",
+    "recovery/phase8-live-6819282 68192825f19d704ed274af8cac4a017a27ff8b66",
+    "recovery/phase8b-exploration-d5b10a0 d5b10a094109d5324c59accae862e0f595b870a4",
+    "recovery/phase8b-original-013e0f1 013e0f1c42629bbf03180a09ec72f0dfd9dd18c3",
+    "recovery/phase9-approved-homepage eac33a23c7e9f895068ae98552fb736a3057b9e0"
+  ],
+  "newRecoveryBundle": {
+    "file": "/Users/brettinman/Desktop/Clubwire_Leeds/phase9-approved-eac33a2.bundle",
+    "bytes": 163857759,
+    "sha256": "17be3140068a6099c4f5d16c2ae3c9bee526eea052064f3d3fa2eb840304e283",
+    "gitBundleVerify": "PASS, complete history"
+  }
+}

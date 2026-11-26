@@ -1,0 +1,280 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Australia/Brisbane",
+  "candidate": "eac33a23c7e9f895068ae98552fb736a3057b9e0",
+  "ancestry": {
+    "6819282": true,
+    "e09453b": true,
+    "c85f1df": true,
+    "1a02063": true,
+    "8ab3752": true,
+    "929ab44": true,
+    "4da7cc5": true,
+    "dd38bc0": true,
+    "88a3df8": true,
+    "224f68f": true,
+    "b505170": true,
+    "68c8eae": true,
+    "bf45c7a": true,
+    "3828f2a": true,
+    "013e0f1": true,
+    "efbf11c": true
+  },
+  "changedSincePriorFullRegression": [
+    "src/app/page.tsx",
+    "src/components/home/home.module.css",
+    "tests/e2e/game.spec.ts",
+    "tests/e2e/home-integration.spec.ts"
+  ],
+  "environmentChecks": {
+    "productionDefault": "disabled",
+    "productionProvider": "provider",
+    "productionDemoFlagOnly": "disabled",
+    "productionWithAccidentallyCopiedTestFlags": "demo"
+  },
+  "migrations": {
+    "appliedInOrder": "001–018, fresh isolated PGlite database; managed auth/storage stand-ins",
+    "tables": [
+      {
+        "schema": "football",
+        "name": "club_careers",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "clubs",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "competitions",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "correction_history",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "external_ids",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "fixture_coverage",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "fixtures",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "ingestion_jobs",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "ingestion_runs",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "licences",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "lineups",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "match_events",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "match_reviews",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "match_statistics",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "matchday_cache",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "matchday_documents",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "nationalities",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "observations",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "player_aliases",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "player_facts",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "player_nationalities",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "player_positions",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "player_statistics",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "players",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "positions",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "predictions",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "predictor_guests",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "predictor_matches",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "predictor_runs",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "request_budgets",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "results",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "review_presenters",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "seasons",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "sources",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "standings_rows",
+        "rls": true
+      },
+      {
+        "schema": "football",
+        "name": "standings_snapshots",
+        "rls": true
+      },
+      {
+        "schema": "games",
+        "name": "attempts",
+        "rls": true
+      },
+      {
+        "schema": "games",
+        "name": "challenges",
+        "rls": true
+      },
+      {
+        "schema": "games",
+        "name": "state",
+        "rls": true
+      }
+    ],
+    "publicRpcGrants": [
+      {
+        "routine_name": "leedswire_game",
+        "grantee": "postgres",
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "routine_name": "leedswire_game",
+        "grantee": "service_role",
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "routine_name": "leedswire_matchday",
+        "grantee": "postgres",
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "routine_name": "leedswire_matchday",
+        "grantee": "service_role",
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "routine_name": "leedswire_predictor",
+        "grantee": "postgres",
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "routine_name": "leedswire_predictor",
+        "grantee": "service_role",
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "routine_name": "leedswire_reviews",
+        "grantee": "postgres",
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "routine_name": "leedswire_reviews",
+        "grantee": "service_role",
+        "privilege_type": "EXECUTE"
+      }
+    ]
+  },
+  "productionAccess": false,
+  "providerRequests": 0,
+  "expenditureAUD": 0
+}

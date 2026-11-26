@@ -1,0 +1,85 @@
+
+> leedswire@0.1.0 test:build:isolated
+> node scripts/run-isolated-regression.mjs --build
+
+Isolated test copy: /var/folders/_l/4qb4zk6168ngg2zqxnd54vbm0000gn/T/leedswire-regression-bf3HOz
+
+added 383 packages in 3s
+▲ Next.js 16.4.5 (Turbopack)
+✓ Running next.config.ts took 802ms
+⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.7s
+  Running TypeScript ...
+  Finished TypeScript in 2.5s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/19) ...
+  Generating static pages using 11 workers (4/19) 
+  Generating static pages using 11 workers (9/19) 
+  Generating static pages using 11 workers (14/19) 
+✓ Generating static pages using 11 workers (19/19) in 140ms
+  Finalizing page optimization ...
+
+Route (app)                                Revalidate  Expire
+┌ ƒ /
+├ ○ /_not-found
+├ ○ /ad-preview                                   45s      1y
+├ ƒ /admin/ads
+├ ƒ /admin/games
+├ ƒ /admin/login
+├ ƒ /admin/matchday
+├ ƒ /admin/matchday/reviews
+├ ƒ /admin/predictor
+├ ƒ /api/admin/ads/creatives/update
+├ ƒ /api/admin/ads/creatives/upload
+├ ƒ /api/admin/ads/update
+├ ƒ /api/admin/games
+├ ƒ /api/admin/matchday
+├ ƒ /api/admin/predictor
+├ ƒ /api/admin/reviews
+├ ƒ /api/ads/html5/[creativeId]/[...path]
+├ ƒ /api/article-ratings
+├ ƒ /api/cron/daily-brief
+├ ƒ /api/cron/full-time-monitor
+├ ƒ /api/cron/games
+├ ƒ /api/cron/matchday
+├ ƒ /api/debug/api-football
+├ ƒ /api/debug/footballdata-io
+├ ƒ /api/debug/push/daily-brief
+├ ƒ /api/debug/push/full-time
+├ ƒ /api/debug/push/full-time/test
+├ ƒ /api/debug/push/test
+├ ƒ /api/debug/sources
+├ ƒ /api/fixtures/next
+├ ƒ /api/matchday
+├ ƒ /api/play/answer
+├ ƒ /api/play/daily
+├ ƒ /api/predictor
+├ ƒ /api/push/daily-brief/click
+├ ƒ /api/push/full-time/click
+├ ƒ /api/push/status
+├ ƒ /api/push/subscribe
+├ ƒ /api/push/unsubscribe
+├ ƒ /api/reviews
+├ ƒ /audio
+├ ○ /manifest.webmanifest
+├ ○ /matchday
+├ ƒ /matchday/[id]
+├ ƒ /media
+├ ƒ /news
+├ ○ /play
+├ ○ /play/guess-the-player
+├ ƒ /play/score-predictor
+├ ƒ /premier-league-news
+├ ○ /review
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+└ ƒ /transfers
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

@@ -47,8 +47,8 @@ globalThis.fetch = async (input, init = {}) => {
         const id = existing?.id || "00000000-0000-4000-8000-000000000004";
         subscriptions.set(input.endpoint, { ...input, id }); return json(id);
       }
-      if (name === "issue_admin_session") { sessions.set(args.input_hash, args); return json(null); }
-      if (name === "revoke_admin_session") { sessions.delete(args.input_hash); return json(null); }
+      if (name === "issue_admin_session") { sessions.set(args.input_hash, args); return new Response(null, { status: 204 }); }
+      if (name === "revoke_admin_session") { sessions.delete(args.input_hash); return new Response(null, { status: 204 }); }
       if (name === "read_admin_session") {
         const s = sessions.get(args.input_hash);
         return json(s && s.input_mode === args.input_mode && s.input_credential_version === args.input_credential_version ? { actor: "legacy-owner" } : null);

@@ -29,19 +29,28 @@ test('push preferences and removal require subscription proof', async ({ request
   expect((await (await request.get(statusUrl,{headers:{'x-leedswire-push-auth':keys.auth}})).json()).subscribed).toBe(false);
 });
 
-test('logout revokes a copied cookie and administrator writes reject cross-site requests', async ({ page }) => {
+test('administrator session persists across reload and new tabs; logout revokes it and cross-site writes fail', async ({ page }) => {
   await page.goto('/admin/login');
   await page.getByLabel('Password',{exact:true}).fill('e2e-admin');
   await page.getByRole('button',{name:'Sign in'}).click();
   await expect(page).toHaveURL(/\/admin\/ads$/);
   const cookie=(await page.context().cookies()).find(c=>c.name==='leedswire_admin')!;
   expect(cookie.httpOnly).toBe(true);expect(cookie.sameSite).toBe('Lax');
+  await page.reload();
+  await expect(page.getByRole('heading',{name:'Advertising Controls',exact:true})).toBeVisible();
+  const otherTab=await page.context().newPage();
+  await otherTab.goto('/admin/ads');
+  await expect(otherTab.getByRole('heading',{name:'Advertising Controls',exact:true})).toBeVisible();
+  expect((await page.context().cookies()).find(c=>c.name==='leedswire_admin')?.value).toBe(cookie.value);
   expect((await page.context().request.post('/api/admin/ads/update',{data:{settingKey:'POPUP_ENABLED',settingValue:false},headers:{origin:'https://attacker.invalid'}})).status()).toBe(403);
   for (const data of [null,{creativeId:123,action:'delete'},{creativeId:'malformed',action:'activate'}]) {
     expect((await page.context().request.post('/api/admin/ads/creatives/update',{data:JSON.stringify(data),headers:{'content-type':'application/json'}})).status()).toBe(400);
   }
   await page.getByRole('button',{name:'Logout'}).click();
   await expect(page).toHaveURL(/loggedOut=1/);
+  await otherTab.reload();
+  await expect(otherTab).toHaveURL(/\/admin\/login$/);
+  await otherTab.close();
   expect((await page.context().request.post('/api/admin/ads/update',{data:{},headers:{cookie:`${cookie.name}=${cookie.value}`}})).status()).toBe(401);
 });
 

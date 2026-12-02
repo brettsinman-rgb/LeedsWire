@@ -15,6 +15,8 @@ export async function securityRpc<T>(name: string, body: Record<string, unknown>
     body: JSON.stringify(body),
   }).catch(() => { throw new RequestSecurityError(503, "Security service unavailable."); });
   if (!response.ok) throw new RequestSecurityError(503, "Security service unavailable.");
+  // PostgREST returns no body for successful void RPCs (session issue/revoke).
+  if (response.status === 204) return undefined as T;
   return response.json() as Promise<T>;
 }
 

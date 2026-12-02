@@ -35,6 +35,20 @@ delete process.env.VERCEL; check(()=>assert.equal(security.clientAddress(new Hea
 process.env.VERCEL='1'; check(()=>assert.equal(security.clientAddress(new Headers({'x-forwarded-for':'1.2.3.4'})),'1.2.3.4'));delete process.env.VERCEL;
 globalThis.fetch=async()=>Response.json(false);await rejects(()=>security.enforceRateLimit('test','test',3,60),/Too many/);
 globalThis.fetch=async()=>new Response('',{status:503});await rejects(()=>security.enforceRateLimit('test','test',3,60),/unavailable/);
+// PostgREST returns an empty 204 for void session RPCs, not JSON null.
+globalThis.fetch=async()=>new Response(null,{status:204});
+for(const name of ['issue_admin_session','revoke_admin_session']) {
+  assert.equal(await security.securityRpc(name,{}),undefined);checks++;
+}
+// No-content must never be mistaken for permission to log in or skip throttling.
+await rejects(()=>security.enforceRateLimit('test','test',3,60),/Too many/);
+assert.equal(await readAdminSessionValue(createAdminSessionCookieValue()),null);checks++;
+globalThis.fetch=async()=>Response.json(true);
+await security.enforceRateLimit('test','test',3,60);checks++;
+globalThis.fetch=async()=>new Response('not-json',{status:200});
+await rejects(()=>security.securityRpc('read_admin_session',{}),SyntaxError);
+globalThis.fetch=async()=>new Response(null,{status:401});
+await rejects(()=>security.securityRpc('issue_admin_session',{}),/unavailable/);
 const visitor=ratingVisitor(new Request('https://www.leedswire.com/api/article-ratings'));
 check(()=>assert.equal(ratingVisitor(new Request('https://www.leedswire.com/api/article-ratings',{headers:{cookie:`leedswire_rating_visitor=${visitor.value}`}})).id,visitor.id));
 check(()=>assert.notEqual(ratingVisitor(new Request('https://www.leedswire.com/api/article-ratings',{headers:{cookie:`leedswire_rating_visitor=${visitor.value.slice(0,-1)}z`}})).id,visitor.id));
